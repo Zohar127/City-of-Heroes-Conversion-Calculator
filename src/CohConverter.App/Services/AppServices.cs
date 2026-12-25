@@ -25,7 +25,7 @@ public sealed class AppServices
         {
             Timeout = TimeSpan.FromSeconds(60),
         };
-        Http.DefaultRequestHeaders.UserAgent.ParseAdd("CohConverterCalc/0.13.0");
+        Http.DefaultRequestHeaders.UserAgent.ParseAdd("CohConverterCalc/0.14.0");
 
         Settings = LoadSettings();
         if (Settings.VaultToken?.StartsWith("plain:", StringComparison.Ordinal) == true)

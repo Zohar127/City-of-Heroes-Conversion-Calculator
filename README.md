@@ -113,7 +113,7 @@ If a plan is missing, check these in order.
 
 ## Game data and settings
 
-[City of Data](https://cod.uberguy.net/homecoming/boost_sets/) supplies level ranges, pieces, and conversion groups. The app caches these definitions by revision. Settings and caches are stored under `%LOCALAPPDATA%\CohConverterCalc` on Windows.
+[City of Data](https://hcvault.cityofheroes.dev/cod) on the Homecoming Vault supplies level ranges, pieces, and conversion groups from the live server. No token is needed for this part. The first start downloads the Vault's export (about 18 MB) and keeps only the set definitions. Later starts ask whether it changed and download it again only if it did. If the Vault can't be reached, the app uses the saved copy. Settings and caches are stored under `%LOCALAPPDATA%\CohConverterCalc` on Windows.
 
 The app ships with no game art or game data. In Settings, point it at your Homecoming install (for example `C:\Games\Homecoming`).
 It indexes the `.pigg` archives under `assets` (newest first: `live`, then others, then `issue24`; `beta` is skipped),

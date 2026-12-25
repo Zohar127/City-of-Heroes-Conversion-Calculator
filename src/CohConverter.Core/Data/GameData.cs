@@ -50,7 +50,7 @@ public sealed class Piece
     public override string ToString() => Name;
 }
 
-/// <summary>An invention enhancement set, as the Homecoming server defines it (via City of Data).</summary>
+/// <summary>An invention enhancement set, as the Homecoming server defines it (via the Vault's City of Data).</summary>
 public sealed class EnhSet
 {
     private readonly List<Piece> _pieces = new();

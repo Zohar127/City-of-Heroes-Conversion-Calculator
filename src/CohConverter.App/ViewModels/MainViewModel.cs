@@ -369,7 +369,7 @@ public partial class MainViewModel : ViewModelBase
         }
         catch (Exception ex)
         {
-            Status = "Couldn't load set data from City of Data: " + ex.Message;
+            Status = "Couldn't load set data from the Vault: " + ex.Message;
         }
         finally
         {
@@ -915,7 +915,7 @@ public partial class MainViewModel : ViewModelBase
     private void RestoreLast()
     {
         if (_svc.Settings.Last is not { SetKey: { } key } last) return;
-        var item = Sets.FirstOrDefault(s => s.Set.Key == key);
+        var item = Sets.FirstOrDefault(s => string.Equals(s.Set.Key, key, StringComparison.OrdinalIgnoreCase));
         if (item is null) return;
         SelectedSet = item;
         if (last.Pieces.Count > 0)
