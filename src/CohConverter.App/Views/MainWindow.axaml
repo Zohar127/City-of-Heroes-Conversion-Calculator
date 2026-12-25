@@ -1,0 +1,1088 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:CohConverter.App.ViewModels"
+        xmlns:svc="using:CohConverter.App.Services"
+        xmlns:ctl="using:CohConverter.App.Controls"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="1400" d:DesignHeight="900"
+        x:Class="CohConverter.App.Views.MainWindow"
+        x:DataType="vm:MainViewModel"
+        Icon="/Assets/avalonia-logo.ico"
+        Width="1440" Height="920" MinWidth="1100" MinHeight="700"
+        Background="{DynamicResource WindowBg}"
+        Title="Enhancement Converter Calculator">
+
+    <Design.DataContext>
+        <vm:MainViewModel />
+    </Design.DataContext>
+
+    <Window.Resources>
+        <svc:RarityBrushConverter x:Key="Rarity" />
+    </Window.Resources>
+
+    <Window.Styles>
+        <Style Selector="Border.card">
+            <Setter Property="Background" Value="{DynamicResource CardBg}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource CardBorder}" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="CornerRadius" Value="8" />
+            <Setter Property="Padding" Value="12" />
+        </Style>
+        <Style Selector="TextBlock.h">
+            <Setter Property="FontSize" Value="13" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="Foreground" Value="{DynamicResource Heading}" />
+        </Style>
+        <Style Selector="TextBlock.muted">
+            <Setter Property="Foreground" Value="{DynamicResource Muted}" />
+            <Setter Property="FontSize" Value="12" />
+        </Style>
+        <Style Selector="TextBlock.col">
+            <Setter Property="Foreground" Value="{DynamicResource Muted}" />
+            <Setter Property="FontSize" Value="11" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+        </Style>
+        <Style Selector="Button.sort">
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="Padding" Value="0" />
+            <Setter Property="MinHeight" Value="0" />
+            <Setter Property="Foreground" Value="{DynamicResource Muted}" />
+            <Setter Property="FontSize" Value="11" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="Cursor" Value="Hand" />
+        </Style>
+        <Style Selector="Button.sort:pointerover /template/ ContentPresenter">
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="Foreground" Value="{DynamicResource Accent}" />
+        </Style>
+        <Style Selector="Button.num">
+            <Setter Property="HorizontalAlignment" Value="Right" />
+        </Style>
+        <Style Selector="ListBoxItem">
+            <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+        </Style>
+        <Style Selector="TextBlock.loss">
+            <Setter Property="Foreground" Value="#FF6B6B" />
+        </Style>
+        <Style Selector="TextBlock.gold">
+            <Setter Property="Foreground" Value="#FFD24A" />
+        </Style>
+        <Style Selector="TextBlock.num">
+            <Setter Property="HorizontalAlignment" Value="Right" />
+        </Style>
+    </Window.Styles>
+
+    <Grid RowDefinitions="Auto,*,Auto">
+
+        <!-- Header -->
+        <Border Grid.Row="0" Background="{DynamicResource HeaderBg}" Padding="16,10" BorderBrush="{DynamicResource CardBorder}" BorderThickness="0,0,0,1">
+            <Grid ColumnDefinitions="*,Auto,Auto,Auto,Auto">
+                <StackPanel Orientation="Horizontal" Spacing="12" VerticalAlignment="Center">
+                    <TextBlock Text="Enhancement Converter Calculator" FontSize="18" FontWeight="Bold" Foreground="{DynamicResource Accent}" />
+                    <TextBlock Text="Homecoming" Classes="muted" VerticalAlignment="Center" />
+                </StackPanel>
+                <TextBlock Grid.Column="1" Text="{Binding DataRevision}" ToolTip.Tip="Version of the set data from City of Data (Homecoming's server files). It refreshes itself when Homecoming updates." Classes="muted" VerticalAlignment="Center" Margin="0,0,12,0" />
+                <ComboBox Grid.Column="2" ItemsSource="{Binding Themes}" SelectedIndex="{Binding ThemeIndex}" Margin="0,0,8,0" MinWidth="130"
+                          ToolTip.Tip="Colour theme. Pick the side you play; it only changes the colours.">
+                    <ComboBox.ItemTemplate>
+                        <DataTemplate x:DataType="svc:AppTheme">
+                            <StackPanel Orientation="Horizontal" Spacing="8" ToolTip.Tip="{Binding Blurb}">
+                                <Border Width="12" Height="12" CornerRadius="6" VerticalAlignment="Center"
+                                        Background="{Binding Accent, Converter={x:Static svc:Format.HexBrush}}" />
+                                <TextBlock Text="{Binding Name}" VerticalAlignment="Center" />
+                            </StackPanel>
+                        </DataTemplate>
+                    </ComboBox.ItemTemplate>
+                </ComboBox>
+                <Button Grid.Column="3" Content="New to converting? Start here" Command="{Binding ToggleHelpCommand}" Margin="0,0,8,0"
+                        ToolTip.Tip="What starting IOs, converters, attuning and the rest mean" />
+                <Button Grid.Column="4" Content="Settings" ToolTip.Tip="Price overrides, auction fee, filters, your Homecoming folder and the data source." Command="{Binding ToggleSettingsCommand}" />
+            </Grid>
+        </Border>
+
+        <Grid Grid.Row="1" ColumnDefinitions="340,12,*" Margin="12">
+
+            <!-- Set picker -->
+            <Border Grid.Column="0" Classes="card">
+                <Grid RowDefinitions="Auto,Auto,*">
+                    <Grid ColumnDefinitions="*,Auto" Margin="0,0,0,8">
+                        <TextBlock Text="TARGET SET" Classes="h" VerticalAlignment="Center" />
+                        <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="2">
+                            <ToggleButton Content="List" IsChecked="{Binding IsListView, Mode=OneWay}" Command="{Binding ShowListCommand}" Padding="10,2" FontSize="12"
+                                          ToolTip.Tip="All sets in one list. Pick a set, then tick the pieces you want on the right." />
+                            <ToggleButton Content="Tree" IsChecked="{Binding IsTreeView, Mode=OneWay}" Command="{Binding ShowTreeCommand}" Padding="10,2" FontSize="12"
+                                          ToolTip.Tip="Category, then set, then each enhancement, like the auction house. Picking one enhancement targets just that piece." />
+                        </StackPanel>
+                    </Grid>
+                    <TextBox Grid.Row="1" Text="{Binding SearchText}" ToolTip.Tip="Type part of a set name (Luck of the Gambler), a category (Defense, Healing) or a piece (Rech)." PlaceholderText="Search sets, categories or pieces…" Margin="0,0,0,8" />
+                    <ListBox Grid.Row="2" ItemsSource="{Binding Sets}" SelectedItem="{Binding SelectedSet}" Background="Transparent" IsVisible="{Binding IsListView}">
+                        <ListBox.ItemTemplate>
+                            <DataTemplate x:DataType="vm:SetItem">
+                                <Grid ColumnDefinitions="Auto,*" Margin="0,2" ToolTip.Tip="Name color shows rarity: white Common, yellow Uncommon, orange Rare, purple Very Rare. The level range is where this set exists.">
+                                    <Image Source="{Binding Icon}" Width="32" Height="32" Margin="0,0,8,0" VerticalAlignment="Center"
+                                           IsVisible="{Binding Icon, Converter={x:Static ObjectConverters.IsNotNull}}" />
+                                    <StackPanel Grid.Column="1">
+                                        <TextBlock Text="{Binding Name}" FontWeight="SemiBold"
+                                                   Foreground="{Binding Rarity, Converter={StaticResource Rarity}}" />
+                                        <TextBlock Text="{Binding Info}" Classes="muted" />
+                                    </StackPanel>
+                                </Grid>
+                            </DataTemplate>
+                        </ListBox.ItemTemplate>
+                    </ListBox>
+                    <TreeView Grid.Row="2" IsVisible="{Binding IsTreeView}" ItemsSource="{Binding Tree}" SelectedItem="{Binding SelectedNode}" Background="Transparent"
+                              ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                              ToolTip.Tip="Browse like the auction house: category, then set, then each enhancement. Picking a set targets any of its pieces; picking one enhancement targets just that piece.">
+                        <TreeView.Styles>
+                            <Style Selector="TreeViewItem" x:DataType="vm:TreeNode">
+                                <Setter Property="IsExpanded" Value="{Binding IsExpanded, Mode=TwoWay}" />
+                                <Setter Property="MinHeight" Value="26" />
+                            </Style>
+                        </TreeView.Styles>
+                        <TreeView.ItemTemplate>
+                            <TreeDataTemplate x:DataType="vm:TreeNode" ItemsSource="{Binding Children}">
+                                <Grid ColumnDefinitions="Auto,*,Auto" Margin="0,1">
+                                    <Image Source="{Binding Icon}" Width="{Binding IconSize}" Height="{Binding IconSize}" Margin="0,0,8,0" VerticalAlignment="Center"
+                                           IsVisible="{Binding Icon, Converter={x:Static ObjectConverters.IsNotNull}}" />
+                                    <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                                        <TextBlock Text="{Binding Title}" TextWrapping="Wrap"
+                                                   FontWeight="{Binding !IsPiece, Converter={x:Static svc:Format.BoldIfTrue}}"
+                                                   Foreground="{Binding Rarity, Converter={StaticResource Rarity}}" />
+                                        <TextBlock Text="{Binding Subtitle}" Classes="muted" FontSize="11" IsVisible="{Binding HasSubtitle}" />
+                                    </StackPanel>
+                                    <TextBlock Grid.Column="2" Text="{Binding CountText}" Classes="muted" VerticalAlignment="Center" Margin="6,0,18,0" />
+                                </Grid>
+                            </TreeDataTemplate>
+                        </TreeView.ItemTemplate>
+                    </TreeView>
+                </Grid>
+            </Border>
+
+            <GridSplitter Grid.Column="1" Background="Transparent" ResizeDirection="Columns"
+                          ToolTip.Tip="Drag to make the set panel wider or narrower." />
+
+            <Grid Grid.Column="2" RowDefinitions="Auto,*,Auto">
+
+                <!-- Target and options -->
+                <Border Grid.Row="0" Classes="card" Margin="0,0,0,12">
+                    <Grid ColumnDefinitions="*,Auto">
+                        <StackPanel Spacing="6">
+                            <TextBlock Text="TARGET ENHANCEMENT SET" Classes="h"
+                                       ToolTip.Tip="The set you want to end up with. Pick it from the list on the left." />
+                            <StackPanel Orientation="Horizontal" Spacing="10">
+                                <Image Source="{Binding SelectedSetIcon}" Width="40" Height="40"
+                                       IsVisible="{Binding SelectedSetIcon, Converter={x:Static ObjectConverters.IsNotNull}}" />
+                                <TextBlock Text="{Binding SelectedSetTitle}" FontSize="20" FontWeight="Bold" VerticalAlignment="Center"
+                                           Foreground="{Binding SelectedSetRarity, Converter={StaticResource Rarity}}" />
+                            </StackPanel>
+                            <TextBlock Text="{Binding SelectedSetInfo}" Classes="muted" ToolTip.Tip="Rarity decides which converter options exist; the level range is where this set can come out of a conversion." />
+                            <TextBlock Text="TARGET ENHANCEMENTS" Classes="h" Margin="0,10,0,0"
+                                       ToolTip.Tip="The pieces of this set that count as done. Converting stops as soon as you land on any ticked piece." />
+                            <StackPanel Orientation="Horizontal" Spacing="8">
+                                <TextBlock Text="Tick every piece you'd be happy to end up with:" ToolTip.Tip="The more you tick, the fewer converters you'll need on average." Classes="muted" VerticalAlignment="Center" />
+                                <Button Content="All" Command="{Binding SelectAllPiecesCommand}" ToolTip.Tip="Any piece of this set is fine." Padding="8,2" />
+                                <Button Content="None" Command="{Binding SelectNoPiecesCommand}" ToolTip.Tip="Clear the ticks, then pick just the ones you want." Padding="8,2" />
+                            </StackPanel>
+                            <ItemsControl ItemsSource="{Binding Pieces}">
+                                <ItemsControl.ItemsPanel>
+                                    <ItemsPanelTemplate>
+                                        <WrapPanel />
+                                    </ItemsPanelTemplate>
+                                </ItemsControl.ItemsPanel>
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate x:DataType="vm:PieceItem">
+                                        <CheckBox IsChecked="{Binding IsSelected}" Content="{Binding Name}" ToolTip.Tip="Count this piece as a success." Margin="0,0,14,0" />
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+
+                            <StackPanel Spacing="4" Margin="0,10,0,0" IsVisible="{Binding LevelTipsVisible}">
+                                <TextBlock Text="BEST CRAFT LEVELS" Classes="h"
+                                           ToolTip.Tip="Conversions keep the level, and at some levels fewer sets share the pool, so each conversion is far more likely to hit. These are the levels where that works best for the pieces you ticked." />
+                                <ItemsControl ItemsSource="{Binding LevelTips}">
+                                    <ItemsControl.ItemTemplate>
+                                        <DataTemplate x:DataType="vm:LevelTipRow">
+                                            <Grid ColumnDefinitions="Auto,Auto,*" Margin="0,2" ToolTip.Tip="{Binding Tip}">
+                                                <TextBlock Text="★" Foreground="#FFD24A" VerticalAlignment="Center" Width="16" Opacity="{Binding IsBest, Converter={x:Static svc:Format.OneIfTrue}}" />
+                                                <Button Grid.Column="1" Content="{Binding Button}" IsVisible="{Binding ShowLevelButton}" Padding="8,1" FontSize="12" MinWidth="96" Margin="0,0,10,0" VerticalAlignment="Center"
+                                                        Command="{Binding $parent[ItemsControl].((vm:MainViewModel)DataContext).UseLevelsCommand}" CommandParameter="{Binding}"
+                                                        ToolTip.Tip="Set the level range to this band." />
+                                                <TextBlock Grid.Column="2" Text="{Binding Text}" TextWrapping="Wrap" VerticalAlignment="Center" FontSize="13" />
+                                            </Grid>
+                                        </DataTemplate>
+                                    </ItemsControl.ItemTemplate>
+                                </ItemsControl>
+                                <TextBlock Text="{Binding LevelTipNote}" Classes="muted" TextWrapping="Wrap" FontSize="12" />
+                            </StackPanel>
+                        </StackPanel>
+
+                        <Border Grid.Column="1" Margin="16,0,0,0" Padding="14,12" CornerRadius="8" Background="{DynamicResource PanelBg}" BorderBrush="{DynamicResource CardBorder}" BorderThickness="1" Width="420" VerticalAlignment="Top">
+                            <Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto" ColumnDefinitions="92,*">
+                                <Grid.Styles>
+                                    <Style Selector="TextBlock.label">
+                                        <Setter Property="Foreground" Value="{DynamicResource Muted}" />
+                                        <Setter Property="VerticalAlignment" Value="Center" />
+                                        <Setter Property="Margin" Value="0,0,10,0" />
+                                    </Style>
+                                    <Style Selector="Grid > :is(Control).row">
+                                        <Setter Property="Margin" Value="0,0,0,10" />
+                                    </Style>
+                                    <Style Selector="RadioButton.seg">
+                                        <Setter Property="Template">
+                                            <ControlTemplate>
+                                                <Border Name="bd" Background="{DynamicResource SubtleBg}" CornerRadius="6" Padding="0,6" Margin="2,0">
+                                                    <ContentPresenter Content="{TemplateBinding Content}" HorizontalAlignment="Center" />
+                                                </Border>
+                                            </ControlTemplate>
+                                        </Setter>
+                                        <Setter Property="HorizontalAlignment" Value="Stretch" />
+                                        <Setter Property="Cursor" Value="Hand" />
+                                        <Setter Property="Foreground" Value="{DynamicResource Body}" />
+                                    </Style>
+                                    <Style Selector="RadioButton.seg:pointerover /template/ Border#bd">
+                                        <Setter Property="Background" Value="{DynamicResource SubtleHover}" />
+                                    </Style>
+                                    <Style Selector="RadioButton.seg:checked /template/ Border#bd">
+                                        <Setter Property="Background" Value="{DynamicResource Accent}" />
+                                    </Style>
+                                    <Style Selector="RadioButton.seg:checked">
+                                        <Setter Property="Foreground" Value="{DynamicResource OnAccent}" />
+                                        <Setter Property="FontWeight" Value="SemiBold" />
+                                    </Style>
+                                </Grid.Styles>
+
+                                <TextBlock Grid.Row="0" Grid.ColumnSpan="2" Text="PLAN OPTIONS" Classes="h" Margin="0,0,0,10"
+                                           ToolTip.Tip="What you want to do with the enhancement, and how the plan is worked out." />
+
+                                <!-- Goal -->
+                                <TextBlock Grid.Row="1" Text="Goal" Classes="label" />
+                                <UniformGrid Grid.Row="1" Grid.Column="1" Columns="4" Classes="row" Margin="-2,0,-2,12">
+                                    <RadioButton GroupName="mode" Classes="seg" Content="Use it" IsChecked="{Binding IsUse}"
+                                                 ToolTip.Tip="You'll slot the result. Costs include a catalyst or boosters if you pick them." />
+                                    <RadioButton GroupName="mode" Classes="seg" Content="Resell it" IsChecked="{Binding IsResell}"
+                                                 ToolTip.Tip="You'll sell the result. Rows are ranked by expected profit after the auction fee." />
+                                    <RadioButton GroupName="mode" Classes="seg" Content="Flip it" IsChecked="{Binding IsFlip}"
+                                                 ToolTip.Tip="Buy it on the auction house and relist it higher. Shows its price history and the prices where that pays after fees." />
+                                    <RadioButton GroupName="mode" Classes="seg" Content="Simulate" IsChecked="{Binding IsSim}"
+                                                 ToolTip.Tip="Try converting yourself with the selected odds and watch the costs add up, or let it run many times and read the full report." />
+                                </UniformGrid>
+
+                                <!-- Level -->
+                                <TextBlock Grid.Row="2" Text="Level" Classes="label" IsVisible="{Binding !IsFlip}" />
+                                <Grid Grid.Row="2" Grid.Column="1" ColumnDefinitions="*,Auto,*" Classes="row" IsVisible="{Binding !IsFlip}">
+                                    <NumericUpDown Value="{Binding MinLevel}" Minimum="1" Maximum="50" Increment="1" FormatString="0" HorizontalAlignment="Stretch"
+                                                   ToolTip.Tip="Lowest level you'd accept. Converting keeps the level, so this also limits which starting IOs are considered." />
+                                    <TextBlock Grid.Column="1" Text="to" Classes="label" Margin="10,0" />
+                                    <NumericUpDown Grid.Column="2" Value="{Binding MaxLevel}" Minimum="1" Maximum="50" Increment="1" FormatString="0" HorizontalAlignment="Stretch"
+                                                   ToolTip.Tip="Highest level you'd accept. A wider range lets the calculator find levels where fewer sets compete with your target." />
+                                </Grid>
+
+                                <!-- Start from / Flip -->
+                                <TextBlock Grid.Row="3" Text="Start from" Classes="label" IsVisible="{Binding IsPlanMode}" />
+                                <ComboBox Grid.Row="3" Grid.Column="1" SelectedIndex="{Binding MuleChoiceIndex}" HorizontalAlignment="Stretch" Classes="row" IsVisible="{Binding IsPlanMode}"
+                                          ToolTip.Tip="Where the cheap enhancement you convert comes from. Crafting means buying a recipe plus salvage; buying finished skips the crafting but the enhancement itself usually costs more.">
+                                    <ComboBoxItem Content="Craft or buy finished (compare)" />
+                                    <ComboBoxItem Content="Craft from a recipe only" />
+                                    <ComboBoxItem Content="Buy a finished enhancement only" />
+                                </ComboBox>
+                                <TextBlock Grid.Row="3" Text="Flip" Classes="label" IsVisible="{Binding IsFlip}" />
+                                <ComboBox Grid.Row="3" Grid.Column="1" SelectedIndex="{Binding FlipWhatIndex}" HorizontalAlignment="Stretch" Classes="row" IsVisible="{Binding IsFlip}"
+                                          ToolTip.Tip="Flip the finished enhancement, or the recipe. They trade separately and often at very different prices.">
+                                    <ComboBoxItem Content="The enhancement" />
+                                    <ComboBoxItem Content="The recipe" />
+                                </ComboBox>
+
+                                <!-- Prices -->
+                                <TextBlock Grid.Row="4" Text="Prices from" Classes="label" />
+                                <ComboBox Grid.Row="4" Grid.Column="1" SelectedIndex="{Binding PriceWindowIndex}" HorizontalAlignment="Stretch" Classes="row"
+                                          ToolTip.Tip="Which stretch of sales history prices are averaged over. Today follows the market closely; longer windows smooth out spikes.">
+                                    <ComboBoxItem Content="Today (24h)" />
+                                    <ComboBoxItem Content="This week" />
+                                    <ComboBoxItem Content="This month" />
+                                    <ComboBoxItem Content="This year" />
+                                </ComboBox>
+
+                                <!-- Finishing (use mode) -->
+                                <TextBlock Grid.Row="5" Text="Finish with" Classes="label" IsVisible="{Binding IsUse}" />
+                                <Grid Grid.Row="5" Grid.Column="1" ColumnDefinitions="*,Auto,Auto" Classes="row" IsVisible="{Binding IsUse}">
+                                    <CheckBox Content="Attune" IsChecked="{Binding Attune}" VerticalAlignment="Center"
+                                              ToolTip.Tip="Attuning clears boosters. Buy the target attuned at the pooled price, or use one catalyst after crafting or converting. Attuned enhancements scale with your level, so they still work when you exemplar down." />
+                                    <TextBlock Grid.Column="1" Text="Boosters" Classes="label" />
+                                    <NumericUpDown Grid.Column="2" Value="{Binding Boosters}" IsEnabled="{Binding !Attune}" Minimum="0" Maximum="5" Increment="1" FormatString="0" Width="100"
+                                                   ToolTip.Tip="Enhancement Boosters to add at the end, up to 5. Each raises its strength like extra levels." />
+                                </Grid>
+
+                                <!-- Go -->
+                                <Grid Grid.Row="6" Grid.Column="0" Grid.ColumnSpan="2" ColumnDefinitions="*,Auto" Margin="0,4,0,0">
+                                    <TextBlock Text="Set up the run in the simulator below." Classes="muted" IsVisible="{Binding IsSim}" VerticalAlignment="Center" />
+                                    <Button Content="Calculate" Command="{Binding CalculateCommand}" IsEnabled="{Binding !IsBusy}" IsVisible="{Binding ShowCalculate}" HorizontalAlignment="Stretch"
+                                            HorizontalContentAlignment="Center" Background="{DynamicResource Accent}" Foreground="{DynamicResource OnAccent}" FontWeight="Bold" Padding="18,8"
+                                            ToolTip.Tip="Fetches current auction prices (only now, never in the background) and finds the cheapest ways to get your target." />
+                                    <Button Grid.Column="1" Content="Cancel" Command="{Binding CancelCommand}" IsVisible="{Binding IsBusy}" Margin="8,0,0,0"
+                                            ToolTip.Tip="Stop the current calculation." />
+                                </Grid>
+                            </Grid>
+                        </Border>
+                    </Grid>
+                </Border>
+
+
+                <!-- Simulator -->
+                <Panel Grid.Row="1" IsVisible="{Binding IsSim}">
+                <Grid ColumnDefinitions="*,12,*" DataContext="{Binding Sim}" x:DataType="vm:SimulatorViewModel">
+                    <Border Grid.Column="0" Classes="card">
+                        <ScrollViewer><Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto" Margin="0,0,12,0">
+                            <Grid ColumnDefinitions="*,Auto">
+                                <TextBlock Text="SIMULATOR" Classes="h" VerticalAlignment="Center"
+                                           ToolTip.Tip="Converts with the selected odds model. Nothing here touches your account." />
+                                <TextBlock Grid.Column="1" Text="{Binding TargetText}" Classes="muted" VerticalAlignment="Center" />
+                            </Grid>
+                            <!-- Setup -->
+                            <StackPanel Grid.Row="1" Spacing="6" Margin="0,8,0,0">
+                                <Grid ColumnDefinitions="76,*">
+                                    <TextBlock Text="Start with" Classes="muted" VerticalAlignment="Center" />
+                                    <AutoCompleteBox Grid.Column="1" ItemsSource="{Binding StartOptions}" SelectedItem="{Binding SelectedStart}" FilterMode="ContainsOrdinal"
+                                                     PlaceholderText="Type part of an IO name" MinimumPrefixLength="1" MaxDropDownHeight="320"
+                                                     ToolTip.Tip="The IO you'll convert. Any piece that exists at this level; the best craft level suggestion or the row you picked fills it in." />
+                                </Grid>
+                                <Grid ColumnDefinitions="76,120,Auto,*,Auto,Auto">
+                                    <TextBlock Text="Level" Classes="muted" VerticalAlignment="Center" />
+                                    <NumericUpDown Grid.Column="1" Value="{Binding Level}" Minimum="1" Maximum="50" Increment="1" FormatString="0"
+                                                   ToolTip.Tip="Conversions keep the level, and the level decides which sets can come out." />
+                                    <ComboBox Grid.Column="2" SelectedIndex="{Binding SourceIndex}" Margin="8,0,0,0" Width="148"
+                                              ToolTip.Tip="How you get the starting IO. Decides its cost.">
+                                        <ComboBoxItem Content="Craft recipe" />
+                      <ComboBoxItem Content="Buy finished" />
+                      <ComboBoxItem Content="Already owned" />
+                                    </ComboBox>
+                                    <Button Grid.Column="4" Content="Start" Command="{Binding StartCommand}" IsEnabled="{Binding !IsBusy}" Margin="8,0,0,0" Padding="22,5" FontWeight="Bold"
+                                            Background="{DynamicResource Accent}" Foreground="{DynamicResource OnAccent}"
+                                            ToolTip.Tip="Fetches prices for the starting IO, the target and converters, then hands you the starting IO." />
+                                    <Button Grid.Column="5" Content="Reset" Command="{Binding ResetCommand}" IsEnabled="{Binding IsStarted}" Margin="6,0,0,0"
+                                            ToolTip.Tip="Back to the starting IO with fresh totals. Keeps the same prices." />
+                                </Grid>
+                  <StackPanel Orientation="Horizontal" Spacing="8" IsVisible="{Binding Owned}">
+                    <TextBlock Classes="muted" VerticalAlignment="Center" Text="Cost paid (0 to count only new spending)" />
+                    <NumericUpDown Value="{Binding OwnedCost}" Minimum="0" Maximum="2000000000" Increment="10000" FormatString="N0" Width="155" />
+                  </StackPanel>
+                            </StackPanel>
+                            <TextBlock Grid.Row="2" Text="{Binding Note}" Classes="muted" TextWrapping="Wrap" Margin="0,6,0,0" />
+
+                            <!-- Holding -->
+                            <Border Grid.Row="3" Background="{DynamicResource SubtleBg}" CornerRadius="8" Padding="12,10" Margin="0,10,0,0" IsVisible="{Binding IsStarted}">
+                                <Grid ColumnDefinitions="Auto,*,Auto">
+                                    <Image Source="{Binding HeldIcon}" Width="36" Height="36" Margin="0,0,10,0" VerticalAlignment="Center" />
+                                    <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                                        <TextBlock Text="YOU'RE HOLDING" Classes="h" FontSize="11" />
+                                        <TextBlock Text="{Binding HeldName}" FontSize="17" FontWeight="Bold" TextWrapping="Wrap"
+                                                   Foreground="{Binding HeldRarity, Converter={StaticResource Rarity}}" />
+                                        <TextBlock Text="{Binding HeldNote}" Classes="muted" TextWrapping="Wrap" />
+                                    </StackPanel>
+                                    <Border Grid.Column="2" IsVisible="{Binding HeldIsTarget}" Background="#5BD67A" CornerRadius="6" Padding="10,4" VerticalAlignment="Center">
+                                        <TextBlock Text="TARGET!" Foreground="#0E1015" FontWeight="Bold" />
+                                    </Border>
+                                </Grid>
+                            </Border>
+
+                            <!-- Conversion buttons -->
+                            <StackPanel Grid.Row="4" Spacing="8" Margin="0,10,0,0" IsVisible="{Binding IsStarted}">
+                  <StackPanel Spacing="6" IsVisible="{Binding CanConvert}">
+                    <Grid ColumnDefinitions="120,*">
+                      <NumericUpDown ToolTip.Tip="Converter budget remaining from the IO you hold" Value="{Binding Budget}" Minimum="0" Maximum="500" Increment="1" FormatString="0" />
+                      <TextBlock Grid.Column="1" Margin="8,0,0,0" VerticalAlignment="Center" TextWrapping="Wrap" Text="{Binding BudgetText}" />
+                    </Grid>
+                    <TextBlock Text="{Binding RestartText}" TextWrapping="Wrap" Classes="muted" />
+                    <TextBlock Text="Record an in-game result, or simulate a random roll below" Classes="muted" TextWrapping="Wrap" />
+                    <Grid ColumnDefinitions="*,Auto">
+                      <AutoCompleteBox ItemsSource="{Binding Outcomes}" SelectedItem="{Binding Observed}" FilterMode="ContainsOrdinal"
+                                       PlaceholderText="Type the action or resulting IO" MinimumPrefixLength="1" MaxDropDownHeight="260" />
+                      <Button Grid.Column="1" Margin="6,0,0,0" Content="Record roll" Command="{Binding RecordRollCommand}" />
+                    </Grid>
+                  </StackPanel>
+                                <ItemsControl ItemsSource="{Binding Choices}">
+                                    <ItemsControl.ItemsPanel>
+                                        <ItemsPanelTemplate><UniformGrid Rows="1" /></ItemsPanelTemplate>
+                                    </ItemsControl.ItemsPanel>
+                                    <ItemsControl.ItemTemplate>
+                                        <DataTemplate x:DataType="vm:SimChoiceRow">
+                                            <Button Margin="0,0,8,0" HorizontalAlignment="Stretch" HorizontalContentAlignment="Left" Padding="12,8"
+                                                    IsEnabled="{Binding IsEnabled}" ToolTip.Tip="{Binding PoolTip}"
+                                                    Command="{Binding $parent[ItemsControl].((vm:SimulatorViewModel)DataContext).ConvertCommand}" CommandParameter="{Binding}">
+                                                <StackPanel Spacing="2">
+                                                    <TextBlock Text="{Binding Title}" FontWeight="SemiBold" TextWrapping="Wrap" />
+                                                    <TextBlock Text="{Binding Odds}" FontSize="12" TextWrapping="Wrap" />
+                                                    <TextBlock Text="{Binding Finish}" Classes="muted" FontSize="12" TextWrapping="Wrap" />
+                                                    <TextBlock Text="★ best move" Foreground="#FFD24A" FontSize="12" IsVisible="{Binding IsBest}" />
+                                                </StackPanel>
+                                            </Button>
+                                        </DataTemplate>
+                                    </ItemsControl.ItemTemplate>
+                                </ItemsControl>
+                                <Grid ColumnDefinitions="Auto,*">
+                                    <Button Content="Auto-finish with best moves" Command="{Binding AutoFinishCommand}" IsEnabled="{Binding CanConvert}"
+                                            ToolTip.Tip="Keep converting from here, always taking the best move, until a target comes out." />
+                                    <TextBlock Grid.Column="1" Text="Hover a button to see every set it can give." Classes="muted" VerticalAlignment="Center" Margin="12,0,0,0" />
+                                </Grid>
+                            </StackPanel>
+
+                            <!-- Totals -->
+                            <Border Grid.Row="5" BorderBrush="{DynamicResource CardBorder}" BorderThickness="0,1,0,0" Padding="0,8,0,0" Margin="0,10,0,0" IsVisible="{Binding IsStarted}">
+                                <StackPanel Spacing="4">
+                                    <Grid ColumnDefinitions="*,*,*,*">
+                                        <StackPanel>
+                                            <TextBlock Text="USED" Classes="col" />
+                                            <TextBlock Text="{Binding UsedText}" TextWrapping="Wrap" />
+                                        </StackPanel>
+                                        <StackPanel Grid.Column="1">
+                                            <TextBlock Text="STARTING IO" Classes="col" />
+                                            <TextBlock Text="{Binding StartCostText}" FontWeight="SemiBold" />
+                                        </StackPanel>
+                                        <StackPanel Grid.Column="2">
+                                            <TextBlock Text="CONVERTERS" Classes="col" />
+                                            <TextBlock Text="{Binding ConvCostText}" FontWeight="SemiBold" />
+                                        </StackPanel>
+                                        <StackPanel Grid.Column="3">
+                                            <TextBlock Text="TOTAL SPENT" Classes="col" />
+                                            <TextBlock Text="{Binding TotalText}" FontWeight="Bold" FontSize="16" Foreground="{DynamicResource Accent}" />
+                                        </StackPanel>
+                                    </Grid>
+                                    <Grid ColumnDefinitions="*,Auto" Margin="0,4,0,0" IsVisible="{Binding HasBreakEven}"
+                                          ToolTip.Tip="Converters used against how many you can spend before buying the target outright would have been cheaper.">
+                                        <ProgressBar Minimum="0" Maximum="{Binding BreakEvenMax}" Value="{Binding UsedCount}" Height="8" VerticalAlignment="Center"
+                                                     Foreground="{Binding BarBrush}" />
+                                        <TextBlock Grid.Column="1" Text="{Binding BarText}" Classes="muted" FontSize="12" Margin="8,0,0,0" VerticalAlignment="Center" />
+                                    </Grid>
+                                    <TextBlock Text="{Binding UseBreakEvenText}" TextWrapping="Wrap" Classes.loss="{Binding PastUse}" Classes.muted="{Binding !PastUse}" />
+                                    <TextBlock Text="{Binding ResellBreakEvenText}" TextWrapping="Wrap" Classes.loss="{Binding PastResell}" Classes.muted="{Binding !PastResell}" />
+                                    <Border IsVisible="{Binding HasBanner}" CornerRadius="6" Padding="10,6" Classes.good="{Binding BannerGood}" Classes.bad="{Binding !BannerGood}">
+                                        <Border.Styles>
+                                            <Style Selector="Border.good"><Setter Property="Background" Value="#1F4A2E" /></Style>
+                                            <Style Selector="Border.bad"><Setter Property="Background" Value="#4A1F24" /></Style>
+                                        </Border.Styles>
+                                        <TextBlock Text="{Binding Banner}" TextWrapping="Wrap" FontWeight="SemiBold" />
+                                    </Border>
+                                </StackPanel>
+                            </Border>
+
+
+                        </Grid></ScrollViewer>
+                    </Border>
+
+                    <!-- Log and auto-simulator -->
+                    <Border Grid.Column="2" Classes="card">
+                        <TabControl Padding="0,6,0,0">
+                        <TabItem Header="Your conversions" FontSize="14" ToolTip.Tip="Every conversion you've made this session, with the running cost.">
+                            <Panel>
+                                <TextBlock Text="Your conversions show up here, with the running cost and where you pass break-even." Classes="muted" TextWrapping="Wrap" IsVisible="{Binding !HasLog}" />
+                                <Panel IsVisible="{Binding HasLog}">
+                            <!-- Log -->
+                            <Grid RowDefinitions="Auto,*" Margin="0,6,0,0">
+                                <Grid ColumnDefinitions="30,150,*,50,80" Margin="0,0,16,4">
+                                    <TextBlock Text="#" Classes="col" />
+                                    <TextBlock Grid.Column="1" Text="DID" Classes="col" />
+                                    <TextBlock Grid.Column="2" Text="GOT" Classes="col" />
+                                    <TextBlock Grid.Column="3" Text="USED" Classes="col num" />
+                                    <TextBlock Grid.Column="4" Text="SPENT" Classes="col num" />
+                                </Grid>
+                                <ListBox Grid.Row="1" ItemsSource="{Binding Log}" Background="Transparent">
+                                    <ListBox.ItemTemplate>
+                                        <DataTemplate x:DataType="vm:SimLogRow">
+                                            <Grid ColumnDefinitions="30,150,*,50,80">
+                                                <TextBlock Text="{Binding Number}" Classes="muted" />
+                                                <TextBlock Grid.Column="1" Text="{Binding Action}" />
+                                                <StackPanel Grid.Column="2">
+                                                    <TextBlock Text="{Binding To}" TextWrapping="Wrap" FontWeight="{Binding Hit, Converter={x:Static svc:Format.BoldIfTrue}}"
+                                                               Foreground="{Binding ToRarity, Converter={StaticResource Rarity}}" />
+                                                    <TextBlock Text="{Binding Flag}" FontSize="11" Foreground="#FFB347" IsVisible="{Binding HasFlag}" />
+                                                </StackPanel>
+                                                <TextBlock Grid.Column="3" Text="{Binding Used}" Classes="num" />
+                                                <TextBlock Grid.Column="4" Text="{Binding Total}" Classes="num" />
+                                            </Grid>
+                                        </DataTemplate>
+                                    </ListBox.ItemTemplate>
+                                </ListBox>
+                            </Grid>
+                                </Panel>
+                            </Panel>
+                        </TabItem>
+                        <TabItem Header="Auto-simulator" FontSize="14" ToolTip.Tip="Runs the same start many times, always taking the best move, until each run gets a target.">
+                        <Grid RowDefinitions="Auto,Auto,Auto,Auto,*,Auto">
+                            <TextBlock Text="RUN IT MANY TIMES" Classes="h" />
+                            <Grid Grid.Row="1" ColumnDefinitions="Auto,140,Auto,*" Margin="0,8,0,0">
+                                <TextBlock Text="Run" Classes="muted" VerticalAlignment="Center" Margin="0,0,8,0" />
+                                <NumericUpDown Grid.Column="1" Value="{Binding RunCount}" MinWidth="130" Minimum="1" Maximum="100000" Increment="100" FormatString="0"
+                                               ToolTip.Tip="How many separate tries, each from a fresh starting IO until it lands on a target." />
+                                <TextBlock Grid.Column="2" Text="times" Classes="muted" VerticalAlignment="Center" Margin="8,0" />
+                                <Button Grid.Column="3" Content="Run" Command="{Binding RunManyCommand}" IsEnabled="{Binding IsStarted}" HorizontalAlignment="Left" Padding="16,5"
+                                        ToolTip.Tip="Uses the starting IO, level and prices from Start." />
+                            </Grid>
+                            <TextBlock Grid.Row="2" Text="Press Start on the left first. Each run starts from a fresh starting IO and takes the best move every time."
+                                       Classes="muted" TextWrapping="Wrap" Margin="0,8,0,0" IsVisible="{Binding !HasRuns}" />
+                            <TextBlock Grid.Row="2" Text="{Binding StatsText}" TextWrapping="Wrap" Margin="0,8,0,0" IsVisible="{Binding HasRuns}" />
+                            <TextBlock Grid.Row="3" Text="EVERY RUN" Classes="h" Margin="0,10,0,4" IsVisible="{Binding HasRuns}" />
+                            <ListBox Grid.Row="4" ItemsSource="{Binding RunRows}" Background="Transparent" IsVisible="{Binding HasRuns}">
+                                <ListBox.ItemTemplate>
+                                    <DataTemplate x:DataType="vm:SimRunRow">
+                                        <StackPanel Margin="0,2,12,2">
+                                            <TextBlock Text="{Binding Header}" FontWeight="SemiBold" TextWrapping="Wrap" Classes.loss="{Binding PastBreakEven}" />
+                                            <TextBlock Text="{Binding Path}" Classes="muted" FontSize="12" TextWrapping="Wrap" />
+                                        </StackPanel>
+                                    </DataTemplate>
+                                </ListBox.ItemTemplate>
+                            </ListBox>
+                            <Grid Grid.Row="5" ColumnDefinitions="*,Auto,Auto" Margin="0,8,0,0" IsVisible="{Binding HasRuns}">
+                                <TextBlock Text="{Binding ReportNote}" Classes="muted" TextWrapping="Wrap" VerticalAlignment="Center" />
+                                <Button Grid.Column="1" Content="Copy report" Command="{Binding CopyReportCommand}" Margin="8,0,0,0"
+                                        ToolTip.Tip="The full report: every run and every IO it went through, with running costs and break-even marks." />
+                                <Button Grid.Column="2" Content="Save report…" Command="{Binding SaveReportCommand}" Margin="6,0,0,0"
+                                        ToolTip.Tip="Save the full report as a text file." />
+                            </Grid>
+                        </Grid>
+                        </TabItem>
+                        </TabControl>
+                    </Border>
+                </Grid>
+                </Panel>
+
+                <!-- Results and details -->
+                <!-- Flip analysis -->
+                <Grid Grid.Row="1" RowDefinitions="2*,6,3*" IsVisible="{Binding IsFlip}">
+                    <Border Grid.Row="0" Classes="card">
+                        <Grid RowDefinitions="Auto,Auto,*">
+                            <TextBlock Text="{Binding FlipSummary}" Classes="muted" TextWrapping="Wrap" Margin="0,0,0,8" />
+                            <Grid Grid.Row="1" ColumnDefinitions="*,80,80,80,80,64,64,60,150" Margin="12,0,24,4">
+                                <TextBlock Grid.Column="0" Text="ITEM" Classes="col" />
+                                <TextBlock Grid.Column="1" Text="MEDIAN" Classes="col num" ToolTip.Tip="Half of sales in the window were below this, half above." />
+                                <TextBlock Grid.Column="2" Text="BID AT" Classes="col num" ToolTip.Tip="A patient bid: the price a quarter of sales went for or less." />
+                                <TextBlock Grid.Column="3" Text="LIST AT" Classes="col num" ToolTip.Tip="A realistic listing: the price a quarter of sales went for or more." />
+                                <TextBlock Grid.Column="4" Text="PROFIT" Classes="col num" ToolTip.Tip="What you keep after the AH fee when you sell at the list price, minus the bid." />
+                                <TextBlock Grid.Column="5" Text="MARGIN" Classes="col num" ToolTip.Tip="Profit as a share of what you paid." />
+                                <TextBlock Grid.Column="6" Text="SOLD/DAY" Classes="col num" ToolTip.Tip="Average sales per day in the window. Higher means faster flips." />
+                                <TextBlock Grid.Column="7" Text="LISTED" Classes="col num" ToolTip.Tip="How many were for sale when the tracker last counted (it can be hours old): your competition when you relist." />
+                                <TextBlock Grid.Column="8" Text="VERDICT" Classes="col" Margin="12,0,0,0" />
+                            </Grid>
+                            <StackPanel Grid.Row="2" Spacing="6" Margin="4,8" IsVisible="{Binding !HasFlipRows}">
+                                <TextBlock Text="FLIPPING" Classes="h" />
+                                <TextBlock TextWrapping="Wrap" Text="Pick a set and tick the pieces you want to check, then press Calculate. You'll see each one's price history, a sensible bid and listing price, and the sale prices you need to break even after the auction fee." />
+                            </StackPanel>
+                            <ListBox Grid.Row="2" ItemsSource="{Binding FlipRows}" SelectedItem="{Binding SelectedFlip}" Background="Transparent">
+                                <ListBox.ItemTemplate>
+                                    <DataTemplate x:DataType="vm:FlipRow">
+                                        <Grid ColumnDefinitions="*,80,80,80,80,64,64,60,150">
+                                            <StackPanel Orientation="Horizontal" Spacing="8">
+                                                <Image Source="{Binding Icon}" Width="24" Height="24" VerticalAlignment="Center" />
+                                                <TextBlock Text="{Binding Name}" FontWeight="SemiBold" VerticalAlignment="Center" TextTrimming="CharacterEllipsis"
+                                                           Foreground="{Binding Rarity, Converter={StaticResource Rarity}}" />
+                                            </StackPanel>
+                                            <TextBlock Grid.Column="1" Text="{Binding Median}" Classes="num" VerticalAlignment="Center" />
+                                            <TextBlock Grid.Column="2" Text="{Binding BidAt}" Classes="num" VerticalAlignment="Center" />
+                                            <TextBlock Grid.Column="3" Text="{Binding ListAt}" Classes="num" VerticalAlignment="Center" />
+                                            <TextBlock Grid.Column="4" Text="{Binding Profit}" Classes="num gain" FontWeight="Bold" VerticalAlignment="Center" Classes.loss="{Binding IsLoss}" />
+                                            <TextBlock Grid.Column="5" Text="{Binding Margin}" Classes="num" VerticalAlignment="Center" />
+                                            <TextBlock Grid.Column="6" Text="{Binding PerDay}" Classes="num" VerticalAlignment="Center" />
+                                            <StackPanel Grid.Column="7" VerticalAlignment="Center" HorizontalAlignment="Right"
+                                                        ToolTip.Tip="The tracker's last count of listings, and how old it is. The tracker only counts now and then, so check the live number in game.">
+                                                <TextBlock Text="{Binding Listed}" Classes="num" />
+                                                <TextBlock Text="{Binding ListedAge}" Classes="muted num" FontSize="10" />
+                                            </StackPanel>
+                                            <TextBlock Grid.Column="8" Text="{Binding Verdict}" VerticalAlignment="Center" Margin="12,0,0,0" />
+                                        </Grid>
+                                    </DataTemplate>
+                                </ListBox.ItemTemplate>
+                                <ListBox.Styles>
+                                    <Style Selector="TextBlock.gain">
+                                        <Setter Property="Foreground" Value="#5BD67A" />
+                                    </Style>
+                                    <Style Selector="TextBlock.gain.loss">
+                                        <Setter Property="Foreground" Value="#FF6B6B" />
+                                    </Style>
+                                </ListBox.Styles>
+                            </ListBox>
+                        </Grid>
+                    </Border>
+                    <GridSplitter Grid.Row="1" Background="Transparent" ResizeDirection="Rows" />
+                    <Border Grid.Row="2" Classes="card">
+                        <Grid ColumnDefinitions="*,460">
+                            <Grid RowDefinitions="Auto,*" Margin="0,0,16,0">
+                                <TextBlock Text="{Binding FlipTitle}" FontWeight="Bold" FontSize="15" TextWrapping="Wrap" Margin="0,0,0,6" />
+                                <ctl:PriceChart Grid.Row="1" Analysis="{Binding SelectedFlipAnalysis}" MinHeight="160"
+                                                ToolTip.Tip="Average sale price per hour or day; bigger dots mean more sold. Green: bid. Orange: list. Grey: what you must sell at to break even on the bid." />
+                            </Grid>
+                            <ScrollViewer Grid.Column="1">
+                                <StackPanel Spacing="6" Margin="0,0,16,0">
+                                    <TextBlock Text="BREAKPOINTS AFTER FEES" Classes="h"
+                                               ToolTip.Tip="For each buy price: the lowest sale price that breaks even after the AH fee, and the prices for a 10% and 25% profit." />
+                                    <Grid ColumnDefinitions="*,70,84,66,66">
+                                        <TextBlock Text="IF YOU BUY AT" Classes="col" />
+                                        <TextBlock Grid.Column="1" Text="PRICE" Classes="col num" />
+                                        <TextBlock Grid.Column="2" Text="BREAK-EVEN" Classes="col num" ToolTip.Tip="Sell for at least this or you lose money after the fee." />
+                                        <TextBlock Grid.Column="3" Text="+10%" Classes="col num" ToolTip.Tip="Sale price for a 10% profit after the fee." />
+                                        <TextBlock Grid.Column="4" Text="+25%" Classes="col num" ToolTip.Tip="Sale price for a 25% profit after the fee." />
+                                    </Grid>
+                                    <ItemsControl ItemsSource="{Binding Breakpoints}">
+                                        <ItemsControl.ItemTemplate>
+                                            <DataTemplate x:DataType="vm:BreakpointRow">
+                                                <Grid ColumnDefinitions="*,70,84,66,66" Margin="0,2">
+                                                    <TextBlock Text="{Binding Label}" TextWrapping="Wrap" Classes="muted" />
+                                                    <TextBlock Grid.Column="1" Text="{Binding Buy}" Classes="num" />
+                                                    <TextBlock Grid.Column="2" Text="{Binding BreakEven}" Classes="num" FontWeight="SemiBold" />
+                                                    <TextBlock Grid.Column="3" Text="{Binding Plus10}" Classes="num" />
+                                                    <TextBlock Grid.Column="4" Text="{Binding Plus25}" Classes="num" />
+                                                </Grid>
+                                            </DataTemplate>
+                                        </ItemsControl.ItemTemplate>
+                                    </ItemsControl>
+                                    <TextBlock Text="WHAT THIS MEANS" Classes="h" Margin="0,8,0,0" />
+                                    <TextBlock Text="{Binding FlipAdvice}" TextWrapping="Wrap" Foreground="{DynamicResource Body}" />
+                                </StackPanel>
+                            </ScrollViewer>
+                        </Grid>
+                    </Border>
+                </Grid>
+
+                <Grid Grid.Row="1" RowDefinitions="5*,6,6*" IsVisible="{Binding IsPlanMode}">
+                    <Border Grid.Row="0" Classes="card">
+                        <Grid RowDefinitions="Auto,Auto,Auto,*">
+                            <Grid ColumnDefinitions="*,Auto">
+                                <StackPanel Spacing="4">
+                                    <TextBlock Text="{Binding ResultsHeader}" Classes="h"
+                                               ToolTip.Tip="Every way the calculator found to end up with one of your ticked pieces. Click a column heading to sort, or a row to see its shopping list and steps." />
+                                    <TextBlock Text="{Binding SummaryText}" Classes="muted" TextWrapping="Wrap" IsVisible="{Binding SummaryText, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
+                                </StackPanel>
+                                <StackPanel Orientation="Horizontal" Spacing="8" Grid.Column="1" Margin="12,0,0,0" VerticalAlignment="Top" IsVisible="{Binding HasOptions}">
+                                        <TextBlock Text="Show" VerticalAlignment="Center" Classes="muted" />
+                                        <ComboBox SelectedIndex="{Binding MedalFilterIndex}" Width="230" FontSize="12"
+                                                  ToolTip.Tip="Hide options below a medal. Gold is the best, silver is close behind, bronze works but costs noticeably more or is harder to buy.">
+                                            <ComboBoxItem Content="All options" />
+                                            <ComboBoxItem Content="★ Any star (bronze and up)" />
+                                            <ComboBoxItem Content="★ Silver and gold" />
+                                            <ComboBoxItem Content="★ Gold only" />
+                                        </ComboBox>
+                                        <TextBlock Text="{Binding FilterNote}" Classes="muted" VerticalAlignment="Center" />
+                                    </StackPanel>
+                            </Grid>
+                            <StackPanel Grid.Row="1" Margin="0,2,0,8" IsVisible="{Binding Calculated}">
+                                <TextBlock Text="{Binding DirectBuyText}" Classes="muted" TextWrapping="Wrap" />
+                                <TextBlock Text="{Binding MarketText}" Classes="muted" TextWrapping="Wrap"
+                                           IsVisible="{Binding MarketText, Converter={x:Static StringConverters.IsNotNullOrEmpty}}"
+                                           ToolTip.Tip="How busy the market for your target is, and whether its price is moving. A rising price makes converting more attractive." />
+                                <TextBlock Text="{Binding SortLabel}" Classes="muted" Foreground="{DynamicResource Accent}" IsVisible="{Binding SortLabel, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
+                            </StackPanel>
+                            <Grid Grid.Row="2" ColumnDefinitions="30,26,*,124,68,68,52,76,80,76,160" Margin="12,0,24,4" IsVisible="{Binding HasResults}">
+                                <Button Grid.Column="1" Content="★" Classes="sort" Command="{Binding SortByCommand}" CommandParameter="medal" ToolTip.Tip="Gold is the best option, silver is good, bronze is workable. Hover over a star to see why. Click to sort by medal." />
+                                <Button Grid.Column="0" Content="#" Classes="sort" Command="{Binding SortByCommand}" CommandParameter="rank" ToolTip.Tip="Best first: lowest total cost (or highest profit when reselling)." />
+                                <Button Grid.Column="2" Content="START WITH (sort by sales)" Classes="sort" Command="{Binding SortByCommand}" CommandParameter="liquidity" ToolTip.Tip="The cheap recipe or enhancement you buy only to convert. Under it: how many sold in the last 7 days and how many were listed at the tracker's last count." />
+                                <Button Grid.Column="3" Content="HOW (level)" Classes="sort" Command="{Binding SortByCommand}" CommandParameter="level" ToolTip.Tip="Craft a recipe or buy a finished enhancement, and at which level. The level decides which sets a conversion can give. &quot;Target&quot; means it is already one of the pieces you ticked, so no converting is needed." />
+                                <Button Grid.Column="4" Content="BUY" Classes="sort num" Command="{Binding SortByCommand}" CommandParameter="buy" ToolTip.Tip="What the starting IO costs on the auction house." />
+                                <Button Grid.Column="5" Content="CRAFT" Classes="sort num" Command="{Binding SortByCommand}" CommandParameter="craft" ToolTip.Tip="Crafting fee plus all the salvage the recipe needs." />
+                                <Button Grid.Column="6" Content="CONV." Classes="sort num" Command="{Binding SortByCommand}" CommandParameter="conv" ToolTip.Tip="Average number of Enhancement Converters to reach your target." />
+                                <Button Grid.Column="7" Content="CONV. COST" Classes="sort num" Command="{Binding SortByCommand}" CommandParameter="convcost" ToolTip.Tip="Expected converters times the converter price." />
+                                <Button Grid.Column="8" Content="TOTAL" Classes="sort num" Command="{Binding SortByCommand}" CommandParameter="total" ToolTip.Tip="Everything: starting IO, crafting, converters, and catalyst or boosters if you picked them." />
+                                <Button Grid.Column="9" Content="PROFIT" Classes="sort num" Command="{Binding SortByCommand}" CommandParameter="profit" IsVisible="{Binding ProfitColumn}" ToolTip.Tip="Expected sale after the auction fee, minus the total cost." />
+                                <TextBlock Grid.Column="10" Text="FIRST STEP" Classes="col" Margin="12,0,0,0" VerticalAlignment="Center"
+                                           ToolTip.Tip="The first conversion to make. Pick a row to see every step." />
+                            </Grid>
+                            <ScrollViewer Grid.Row="2" Grid.RowSpan="2" IsVisible="{Binding !Calculated}" Margin="0,8,0,0">
+                                <StackPanel Spacing="10">
+                                    <TextBlock Text="Nothing calculated yet. Here's how it works:" Classes="muted" />
+                                    <UniformGrid Columns="5" Margin="0,0,-8,0">
+                                        <Border Background="{DynamicResource SubtleBg}" CornerRadius="8" Padding="12,10" Margin="0,0,8,0">
+                                            <StackPanel Spacing="6">
+                                                <StackPanel Orientation="Horizontal" Spacing="8">
+                                                    <Border Width="22" Height="22" CornerRadius="11" Background="{DynamicResource Accent}">
+                                                        <TextBlock Text="1" Foreground="{DynamicResource OnAccent}" FontWeight="Bold" FontSize="12" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                                                    </Border>
+                                                    <TextBlock Text="Pick a set" FontWeight="SemiBold" VerticalAlignment="Center" />
+                                                </StackPanel>
+                                                <TextBlock Text="Search on the left and choose the set you want to end up with." Classes="muted" TextWrapping="Wrap" />
+                                            </StackPanel>
+                                        </Border>
+                                        <Border Background="{DynamicResource SubtleBg}" CornerRadius="8" Padding="12,10" Margin="0,0,8,0">
+                                            <StackPanel Spacing="6">
+                                                <StackPanel Orientation="Horizontal" Spacing="8">
+                                                    <Border Width="22" Height="22" CornerRadius="11" Background="{DynamicResource Accent}">
+                                                        <TextBlock Text="2" Foreground="{DynamicResource OnAccent}" FontWeight="Bold" FontSize="12" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                                                    </Border>
+                                                    <TextBlock Text="Tick your targets" FontWeight="SemiBold" VerticalAlignment="Center" />
+                                                </StackPanel>
+                                                <TextBlock Text="Tick every piece you'd be happy with. More ticks, fewer converters." Classes="muted" TextWrapping="Wrap" />
+                                            </StackPanel>
+                                        </Border>
+                                        <Border Background="{DynamicResource SubtleBg}" CornerRadius="8" Padding="12,10" Margin="0,0,8,0">
+                                            <StackPanel Spacing="6">
+                                                <StackPanel Orientation="Horizontal" Spacing="8">
+                                                    <Border Width="22" Height="22" CornerRadius="11" Background="{DynamicResource Accent}">
+                                                        <TextBlock Text="3" Foreground="{DynamicResource OnAccent}" FontWeight="Bold" FontSize="12" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                                                    </Border>
+                                                    <TextBlock Text="Set your plan" FontWeight="SemiBold" VerticalAlignment="Center" />
+                                                </StackPanel>
+                                                <TextBlock Text="Choose Use it or Resell it, and the level range you can accept." Classes="muted" TextWrapping="Wrap" />
+                                            </StackPanel>
+                                        </Border>
+                                        <Border Background="{DynamicResource SubtleBg}" CornerRadius="8" Padding="12,10" Margin="0,0,8,0">
+                                            <StackPanel Spacing="6">
+                                                <StackPanel Orientation="Horizontal" Spacing="8">
+                                                    <Border Width="22" Height="22" CornerRadius="11" Background="{DynamicResource Accent}">
+                                                        <TextBlock Text="4" Foreground="{DynamicResource OnAccent}" FontWeight="Bold" FontSize="12" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                                                    </Border>
+                                                    <TextBlock Text="Press Calculate" FontWeight="SemiBold" VerticalAlignment="Center" />
+                                                </StackPanel>
+                                                <TextBlock Text="Prices come from the auction house only when you press it." Classes="muted" TextWrapping="Wrap" />
+                                            </StackPanel>
+                                        </Border>
+                                        <Border Background="{DynamicResource SubtleBg}" CornerRadius="8" Padding="12,10" Margin="0,0,8,0">
+                                            <StackPanel Spacing="6">
+                                                <StackPanel Orientation="Horizontal" Spacing="8">
+                                                    <Border Width="22" Height="22" CornerRadius="11" Background="{DynamicResource Accent}">
+                                                        <TextBlock Text="5" Foreground="{DynamicResource OnAccent}" FontWeight="Bold" FontSize="12" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                                                    </Border>
+                                                    <TextBlock Text="Pick a row" FontWeight="SemiBold" VerticalAlignment="Center" />
+                                                </StackPanel>
+                                                <TextBlock Text="Its shopping list and conversion steps appear below." Classes="muted" TextWrapping="Wrap" />
+                                            </StackPanel>
+                                        </Border>
+                                    </UniformGrid>
+                                    <TextBlock Classes="muted" TextWrapping="Wrap"
+                                               Text="First time? The &quot;New to converting? Start here&quot; button at the top explains starting IOs, converters and the rest." />
+                                </StackPanel>
+                            </ScrollViewer>
+                            <ListBox Grid.Row="3" ItemsSource="{Binding Results}" SelectedItem="{Binding SelectedResult}" Background="Transparent">
+                                <ListBox.ItemTemplate>
+                                    <DataTemplate x:DataType="vm:ResultRow">
+                                        <Grid ColumnDefinitions="30,26,*,124,68,68,52,76,80,76,160">
+                                            <TextBlock Grid.Column="0" Text="{Binding Rank}" Classes="muted" VerticalAlignment="Center" />
+                                            <TextBlock Grid.Column="1" Text="★" FontSize="18" VerticalAlignment="Center" HorizontalAlignment="Center"
+                                                       Foreground="{Binding MedalBrush}" IsVisible="{Binding HasMedal}" ToolTip.Tip="{Binding MedalReason}" />
+                                            <Grid Grid.Column="2" ColumnDefinitions="Auto,*">
+                                                <Image Source="{Binding Icon}" Width="28" Height="28" Margin="0,0,8,0" VerticalAlignment="Center" />
+                                                <StackPanel Grid.Column="1">
+                                                    <TextBlock Text="{Binding MuleName}" FontWeight="SemiBold" TextTrimming="CharacterEllipsis"
+                                                               Foreground="{Binding MuleRarity, Converter={StaticResource Rarity}}" />
+                                                    <TextBlock Text="⚠ thin market: few recent sales" FontSize="11" Foreground="#FFB347" IsVisible="{Binding IsThin}"
+                                                               ToolTip.Tip="Fewer than 3 sold in the last week. The price may be out of date and your bid could take days to fill." />
+                                                    <TextBlock Text="{Binding Liquidity}" Classes="muted" FontSize="11" ToolTip.Tip="Sold in the last 7 days, listed for sale, and open bids (other buyers you compete with), from the tracker's last count. Few sales mean slow fills; many bids against few listings means you'll need to bid higher." />
+                                                </StackPanel>
+                                            </Grid>
+                                            <TextBlock Grid.Column="3" Classes.gold="{Binding IsGold}" Text="{Binding How}" ToolTip.Tip="Craft: buy the recipe and salvage and craft it. Buy attuned: bid on the attuned target. For conversion, buy the unattuned starting IO at the listed level." VerticalAlignment="Center" />
+                                            <TextBlock Grid.Column="4" Text="{Binding Buy}" Classes="num" VerticalAlignment="Center" />
+                                            <TextBlock Grid.Column="5" Text="{Binding Craft}" ToolTip.Tip="Crafting fee plus all salvage. Pick the row to see each piece." Classes="num" VerticalAlignment="Center" />
+                                            <TextBlock Grid.Column="6" Text="{Binding Converters}" ToolTip.Tip="Average converters needed. A single run can need more; the details show how bad luck can get." Classes="num" VerticalAlignment="Center" />
+                                            <TextBlock Grid.Column="7" Text="{Binding ConverterCost}" Classes="num" VerticalAlignment="Center" />
+                                            <StackPanel Grid.Column="8" VerticalAlignment="Center" HorizontalAlignment="Right">
+                                                <TextBlock Text="{Binding Total}" Classes="num" Classes.gold="{Binding IsGold}" FontWeight="Bold" />
+                                                <TextBlock Text="{Binding TotalNote}" Classes="num gain" FontSize="11" Classes.loss="{Binding TotalNoteBad}"
+                                                           IsVisible="{Binding TotalNote, Converter={x:Static StringConverters.IsNotNullOrEmpty}}"
+                                                           ToolTip.Tip="Use mode: how much less (or more) than buying the target outright, including any catalyst or boosters needed for each route. Resell mode: expected profit as a share of what you spend." />
+                                            </StackPanel>
+                                            <TextBlock Grid.Column="9" Text="{Binding Profit}" Classes="num gain" FontWeight="Bold" VerticalAlignment="Center"
+                                                       Classes.loss="{Binding IsLoss}" />
+                                            <TextBlock Grid.Column="10" Text="{Binding FirstStep}" ToolTip.Tip="The first conversion to make on the starting IO. The number is how many converters it uses." VerticalAlignment="Center" Margin="12,0,0,0" />
+                                        </Grid>
+                                    </DataTemplate>
+                                </ListBox.ItemTemplate>
+                                <ListBox.Styles>
+                                    <Style Selector="TextBlock.gain">
+                                        <Setter Property="Foreground" Value="#5BD67A" />
+                                    </Style>
+                                    <Style Selector="TextBlock.gain.loss">
+                                        <Setter Property="Foreground" Value="#FF6B6B" />
+                                    </Style>
+                                </ListBox.Styles>
+                            </ListBox>
+                        </Grid>
+                    </Border>
+
+                    <GridSplitter Grid.Row="1" Background="Transparent" ResizeDirection="Rows" />
+
+                    <Border Grid.Row="2" Classes="card">
+                        <Panel>
+                        <StackPanel IsVisible="{Binding !HasDetails}" HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="6" MaxWidth="460">
+                            <TextBlock Text="SHOPPING LIST AND STEPS" Classes="h" HorizontalAlignment="Center" />
+                            <TextBlock Text="Nothing picked yet" FontSize="16" FontWeight="SemiBold" HorizontalAlignment="Center" />
+                            <TextBlock Classes="muted" TextWrapping="Wrap" TextAlignment="Center"
+                                       Text="Calculate, then pick a row above. You'll see everything to buy, each piece of salvage with its price, and which conversion to make at every step." />
+                        </StackPanel>
+                        <Grid ColumnDefinitions="360,*" IsVisible="{Binding HasDetails}">
+                            <ScrollViewer Margin="0,0,16,0">
+                            <StackPanel Spacing="4" Margin="0,0,16,0">
+                                <TextBlock Text="SHOPPING LIST AND COSTS" Classes="h" ToolTip.Tip="Everything this plan costs, with where each price came from." Margin="0,0,0,6" />
+                                <ItemsControl ItemsSource="{Binding CostLines}">
+                                    <ItemsControl.ItemTemplate>
+                                        <DataTemplate x:DataType="vm:CostLine">
+                                            <Grid ColumnDefinitions="*,Auto" Margin="0,2">
+                                                <StackPanel Margin="{Binding IsSalvage, Converter={x:Static svc:Format.IndentIfTrue}}">
+                                                    <Grid ColumnDefinitions="Auto,*">
+                                                        <Ellipse Width="8" Height="8" ToolTip.Tip="Salvage rarity: white Common, yellow Uncommon, orange Rare." VerticalAlignment="Center" Margin="0,0,6,0" IsVisible="{Binding IsSalvage}"
+                                                                 Fill="{Binding Rarity, Converter={StaticResource Rarity}}" />
+                                                        <TextBlock Grid.Column="1" Text="{Binding Label}" TextWrapping="Wrap"
+                                                                   FontWeight="{Binding IsHeading, Converter={x:Static svc:Format.BoldIfTrue}}" />
+                                                    </Grid>
+                                                    <TextBlock Text="{Binding Note}" Classes="muted" FontSize="11" TextWrapping="Wrap" ToolTip.Tip="Where the number comes from: a sales average, a median, the game's recipe data, or a Settings estimate."
+                                                               IsVisible="{Binding Note, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
+                                                </StackPanel>
+                                                <TextBlock Grid.Column="1" Text="{Binding Value}" FontWeight="SemiBold" Margin="8,0,0,0" />
+                                            </Grid>
+                                        </DataTemplate>
+                                    </ItemsControl.ItemTemplate>
+                                </ItemsControl>
+                            </StackPanel>
+                            </ScrollViewer>
+                            <Grid Grid.Column="1" RowDefinitions="Auto,Auto,*">
+                                <Grid ColumnDefinitions="*,Auto">
+                                    <TextBlock Text="{Binding DetailTitle}" FontWeight="Bold" FontSize="15" TextWrapping="Wrap" VerticalAlignment="Center" />
+                                    <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="8" IsVisible="{Binding HasDetails}">
+                                        <TextBlock Text="{Binding CopyNote}" Classes="muted" VerticalAlignment="Center" />
+                                        <Button Content="Simulate this" IsVisible="{Binding !SelectedResult.Option.BuyAttuned}" Command="{Binding SimulateSelectedCommand}" Padding="10,3"
+                                                ToolTip.Tip="Open this plan in the simulator: convert it yourself with the selected odds, or run it many times." />
+                                        <Button Content="Copy shopping list" Command="{Binding CopyShoppingListCommand}" Padding="10,3"
+                                                ToolTip.Tip="Copies the costs, salvage list and steps as plain text, to paste into a note while you play." />
+                                    </StackPanel>
+                                </Grid>
+                                <TextBlock Grid.Row="1" Text="{Binding SimulationText}" ToolTip.Tip="Based on 20,000 simulated runs of this exact plan with the selected odds." Classes="muted" TextWrapping="Wrap" Margin="0,4,0,4" />
+                                <TabControl Grid.Row="2" Padding="0,6,0,0">
+                                    <TabItem Header="Conversion table" ToolTip.Tip="What to do with whatever you're holding after each conversion." FontSize="14">
+                                        <Panel>
+                                        <TextBlock IsVisible="{Binding !HasSteps}" Classes="muted" TextWrapping="Wrap" Margin="0,4,0,0"
+                                                   Text="Nothing to convert: this row gets you a target directly, so no converters are needed." />
+                                        <Grid RowDefinitions="Auto,Auto,*" IsVisible="{Binding HasSteps}">
+                                            <TextBlock Classes="muted" TextWrapping="Wrap" Margin="0,0,0,6"
+                                                       Text="Find the enhancement you're holding now and do what the row says. TIMES is how often you'll be in that spot on average; CONV. LEFT is how many converters you can still expect to need from there." />
+                                            <Grid Grid.Row="1" ColumnDefinitions="220,205,56,74,*" Margin="0,0,0,4">
+                                                <TextBlock Grid.Column="0" Text="IF YOU'RE HOLDING" Classes="col" ToolTip.Tip="The enhancement you have right now." />
+                                                <TextBlock Grid.Column="1" Text="DO THIS" Classes="col" ToolTip.Tip="The conversion to choose from the Convert menu. Blank means stop: you've got a target." />
+                                                <TextBlock Grid.Column="2" Text="TIMES" Classes="col num" ToolTip.Tip="How often, on average, you'll be holding this during one run. Above 1 means you may land here repeatedly." />
+                                                <TextBlock Grid.Column="3" Text="CONV. LEFT" Classes="col num" ToolTip.Tip="Converters you can still expect to spend from here." />
+                                                <TextBlock Grid.Column="4" Text="POSSIBLE RESULTS" Classes="col" ToolTip.Tip="Sets this conversion can give at this level, with the chance of each." Margin="12,0,0,0" />
+                                            </Grid>
+                                            <ScrollViewer Grid.Row="2">
+                                                <ItemsControl ItemsSource="{Binding Steps}">
+                                                    <ItemsControl.ItemTemplate>
+                                                        <DataTemplate x:DataType="vm:StepRow">
+                                                            <Grid ColumnDefinitions="220,205,56,74,*" Margin="0,3,16,3">
+                                                                <StackPanel Grid.Column="0" Orientation="Horizontal" Spacing="6">
+                                                                    <Image Source="{Binding Icon}" Width="20" Height="20" VerticalAlignment="Top"
+                                                                           IsVisible="{Binding Icon, Converter={x:Static ObjectConverters.IsNotNull}}" />
+                                                                    <TextBlock Text="{Binding Holding}" TextWrapping="Wrap" MaxWidth="200"
+                                                                               Foreground="{Binding HoldingRarity, Converter={StaticResource Rarity}}" />
+                                                                </StackPanel>
+                                                                <TextBlock Grid.Column="1" Text="{Binding Action}" TextWrapping="Wrap" />
+                                                                <TextBlock Grid.Column="2" Text="{Binding Visits}" Classes="num" />
+                                                                <TextBlock Grid.Column="3" Text="{Binding Remaining}" Classes="num" />
+                                                                <TextBlock Grid.Column="4" Text="{Binding Pool}" Classes="muted" TextWrapping="Wrap" Margin="12,0,0,0" />
+                                                            </Grid>
+                                                        </DataTemplate>
+                                                    </ItemsControl.ItemTemplate>
+                                                </ItemsControl>
+                                            </ScrollViewer>
+                                        </Grid>
+                                        </Panel>
+                                    </TabItem>
+                                    <TabItem Header="Step by step" ToolTip.Tip="Plain instructions: what to buy, where to craft, which conversion to pick and how to finish." FontSize="14">
+                                        <ScrollViewer>
+                                            <ItemsControl ItemsSource="{Binding GuideSteps}">
+                                                <ItemsControl.ItemTemplate>
+                                                    <DataTemplate x:DataType="vm:GuideStep">
+                                                        <Grid ColumnDefinitions="34,*" Margin="0,4,16,8">
+                                                            <Border Width="24" Height="24" CornerRadius="12" Background="{DynamicResource Accent}" VerticalAlignment="Top">
+                                                                <TextBlock Text="{Binding Number}" Foreground="{DynamicResource OnAccent}" FontWeight="Bold"
+                                                                           HorizontalAlignment="Center" VerticalAlignment="Center" />
+                                                            </Border>
+                                                            <StackPanel Grid.Column="1" Spacing="3">
+                                                                <TextBlock Text="{Binding Title}" FontWeight="SemiBold" FontSize="14" TextWrapping="Wrap" />
+                                                                <TextBlock Text="{Binding Body}" TextWrapping="Wrap" Foreground="{DynamicResource Body}" />
+                                                                <Border IsVisible="{Binding HasTip}" Background="{DynamicResource SubtleBg}" CornerRadius="4" Padding="8,4" Margin="0,2,0,0">
+                                                                    <TextBlock Text="{Binding Tip, StringFormat='Tip: {0}'}" Classes="muted" TextWrapping="Wrap" />
+                                                                </Border>
+                                                            </StackPanel>
+                                                        </Grid>
+                                                    </DataTemplate>
+                                                </ItemsControl.ItemTemplate>
+                                            </ItemsControl>
+                                        </ScrollViewer>
+                                    </TabItem>
+                                </TabControl>
+                            </Grid>
+                        </Grid>
+                        </Panel>
+                    </Border>
+                </Grid>
+            </Grid>
+
+            <!-- Help drawer -->
+            <Border Grid.Column="2" Classes="card" IsVisible="{Binding ShowHelp}" Width="560" HorizontalAlignment="Right"
+                    Background="{DynamicResource DrawerBg}" BoxShadow="0 8 32 0 #80000000">
+                <Grid RowDefinitions="Auto,*">
+                    <Grid ColumnDefinitions="*,Auto" Margin="0,0,0,8">
+                        <TextBlock Text="NEW TO CONVERTING? THE BASICS" Classes="h" VerticalAlignment="Center" />
+                        <Button Grid.Column="1" Content="Close" Command="{Binding ToggleHelpCommand}" ToolTip.Tip="Close the basics panel." />
+                    </Grid>
+                    <ScrollViewer Grid.Row="1">
+                        <StackPanel>
+                        <ItemsControl ItemsSource="{Binding Glossary}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate x:DataType="vm:GlossaryEntry">
+                                    <StackPanel Margin="0,0,16,12" Spacing="2">
+                                        <TextBlock Text="{Binding Term}" FontWeight="SemiBold" Foreground="{DynamicResource Accent}" />
+                                        <TextBlock Text="{Binding Meaning}" TextWrapping="Wrap" Foreground="{DynamicResource Body}" />
+                                    </StackPanel>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                        <Border Background="{DynamicResource SubtleBg}" CornerRadius="6" Padding="10" Margin="0,4,16,8">
+                            <StackPanel Spacing="4">
+                                <TextBlock Text="CREDITS" Classes="h" />
+                                <TextBlock TextWrapping="Wrap" Foreground="{DynamicResource Body}"
+                                           Text="Auction prices, sales history and listing counts come from Homecoming's CityVault, read with your own free API token (see Settings)." />
+                                <HyperlinkButton Content="CityVault API" Padding="0"
+                                                 NavigateUri="https://hcvault.cityofheroes.dev/api/v1/docs" />
+                                <TextBlock TextWrapping="Wrap" Foreground="{DynamicResource Body}" Margin="0,6,0,0"
+                                           Text="Enhancement set data comes from City of Data. Icons and recipes are read from your own Homecoming install." />
+                                <HyperlinkButton Content="City of Data" Padding="0" NavigateUri="https://cod.uberguy.net/" />
+                            </StackPanel>
+                        </Border>
+                        </StackPanel>
+                    </ScrollViewer>
+                </Grid>
+            </Border>
+
+            <!-- Settings drawer -->
+            <Border Grid.Column="2" Classes="card" IsVisible="{Binding ShowSettings}" Width="560" HorizontalAlignment="Right"
+                    Background="{DynamicResource DrawerBg}" BoxShadow="0 8 32 0 #80000000">
+                <ScrollViewer DataContext="{Binding Settings}" x:DataType="vm:SettingsViewModel">
+                    <StackPanel Spacing="10" Margin="0,0,16,0">
+                        <TextBlock Text="SETTINGS" Classes="h" />
+                        <TextBlock Text="VAULT API TOKEN (NEEDED FOR PRICES)" Classes="h" Margin="0,4,0,0"
+                                   ToolTip.Tip="Prices and listing counts come straight from Homecoming's Vault, read with your own token." />
+                        <TextBlock TextWrapping="Wrap" Classes="muted"
+                                   Text="Prices and listing counts come straight from Homecoming's Vault, refreshed hourly, using your own API token. It's free and takes a minute to set up. Without one, Calculate, Flip and Simulate have no prices to work with. Best craft levels still work." />
+                        <Border Background="{DynamicResource SubtleBg}" CornerRadius="6" Padding="10,8" Margin="0,4,0,0">
+                            <StackPanel Spacing="4">
+                                <TextBlock Text="How to get one" FontWeight="SemiBold" />
+                                <TextBlock TextWrapping="Wrap" Text="1.  Open the Vault and sign in with your Homecoming forum account." />
+                                <TextBlock TextWrapping="Wrap" Text="2.  In the menu on the left pick Vault Settings, scroll to Developer, and press API Tokens." />
+                                <TextBlock TextWrapping="Wrap" Text="3.  Name it (for example &quot;Converter Calculator&quot;). Under Scopes tick only Read auction data, and untick the others: this app needs nothing else." />
+                                <TextBlock TextWrapping="Wrap" Text="4.  Leave the rate limit at 60 per minute. Set an expiry date if you like." />
+                                <TextBlock TextWrapping="Wrap" Text="5.  Press Create token and copy it straight away: the Vault shows it only once." />
+                                <TextBlock TextWrapping="Wrap" Text="6.  Paste it below and press Save token. The app checks it first." />
+                                <StackPanel Orientation="Horizontal" Spacing="4">
+                                    <HyperlinkButton Content="Open Vault Settings" NavigateUri="{Binding TokenPageUrl}" Padding="0,0,8,0"
+                                                     ToolTip.Tip="Opens hcvault.cityofheroes.dev/settings in your browser." />
+                                    <HyperlinkButton Content="API documentation" NavigateUri="{Binding DocsUrl}" Padding="0"
+                                                     ToolTip.Tip="The Vault's own description of the API." />
+                                </StackPanel>
+                            </StackPanel>
+                        </Border>
+                        <Grid ColumnDefinitions="*,Auto" Margin="0,4,0,0">
+                            <TextBox Text="{Binding VaultTokenInput}" PasswordChar="•" RevealPassword="False" PlaceholderText="Paste your Vault API token"
+                       ToolTip.Tip="Encrypted for your Windows account. Other platforms keep it only for this session." />
+                            <Button Grid.Column="1" Content="Save token" Command="{Binding SaveTokenCommand}" IsEnabled="{Binding !VaultBusy}" Margin="6,0,0,0"
+                                    ToolTip.Tip="Checks the token with the Vault, then saves it." />
+                        </Grid>
+                        <StackPanel Orientation="Horizontal" Spacing="6" IsVisible="{Binding HasVaultToken}">
+                            <Button Content="Test token" Command="{Binding TestTokenCommand}" IsEnabled="{Binding !VaultBusy}"
+                                    ToolTip.Tip="Checks the saved token and reports how many IO prices the Vault has." />
+                            <Button Content="Remove token" Command="{Binding RemoveTokenCommand}"
+                                    ToolTip.Tip="Deletes the saved token from this PC. Live prices stop until you save a new one." />
+                        </StackPanel>
+                        <TextBlock Text="{Binding VaultStatus}" TextWrapping="Wrap" Classes.loss="{Binding VaultStatusBad}" Classes.muted="{Binding !VaultStatusBad}" />
+
+                        <TextBlock Classes="muted" TextWrapping="Wrap"
+                                   Text="Leave a price blank to use the auction house. Type 60000, 60k or 1.5M to fix it yourself." />
+                        <Grid ColumnDefinitions="*,*" RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto" >
+                            <TextBlock Text="Converter" VerticalAlignment="Center" />
+                            <TextBox Grid.Column="1" Text="{Binding ConverterPrice}" ToolTip.Tip="Leave blank to use the auction price. Fill in if you get converters cheaper, for example from merits." PlaceholderText="AH price" Margin="0,2" />
+                            <TextBlock Grid.Row="1" Text="Enhancement Catalyst" VerticalAlignment="Center" />
+                            <TextBox Grid.Row="1" Grid.Column="1" Text="{Binding CatalystPrice}" ToolTip.Tip="Leave blank for the auction price. Only used when you tick Attune." PlaceholderText="AH price" Margin="0,2" />
+                            <TextBlock Grid.Row="2" Text="Enhancement Booster" VerticalAlignment="Center" />
+                            <TextBox Grid.Row="2" Grid.Column="1" Text="{Binding BoosterPrice}" ToolTip.Tip="Leave blank for the auction price. Only used when you add boosters." PlaceholderText="AH price" Margin="0,2" />
+                            <TextBlock Grid.Row="3" Text="Common salvage" VerticalAlignment="Center" />
+                            <TextBox Grid.Row="3" Grid.Column="1" Text="{Binding CommonSalvagePrice}" ToolTip.Tip="Price for every Common salvage piece. Set to 0 if you already have plenty." PlaceholderText="AH price" Margin="0,2" />
+                            <TextBlock Grid.Row="4" Text="Uncommon salvage" VerticalAlignment="Center" />
+                            <TextBox Grid.Row="4" Grid.Column="1" Text="{Binding UncommonSalvagePrice}" ToolTip.Tip="Price for every Uncommon salvage piece. Set to 0 if you already have plenty." PlaceholderText="AH price" Margin="0,2" />
+                            <TextBlock Grid.Row="5" Text="Rare salvage" VerticalAlignment="Center" />
+                            <TextBox Grid.Row="5" Grid.Column="1" Text="{Binding RareSalvagePrice}" ToolTip.Tip="Price for every Rare salvage piece. Rare salvage is often the biggest crafting cost." PlaceholderText="AH price" Margin="0,2" />
+                        </Grid>
+
+                        <Grid ColumnDefinitions="*,*" RowDefinitions="Auto,Auto,Auto,Auto">
+                            <TextBlock Text="AH fee when selling (%)" VerticalAlignment="Center" />
+                            <NumericUpDown Grid.Column="1" Value="{Binding AuctionFeePercent}" ToolTip.Tip="The auction house's cut when you sell. Homecoming's default is 10%." Minimum="0" Maximum="50" Increment="0.5" Margin="0,2" />
+                            <TextBlock Grid.Row="1" Text="Skip items with fewer sales / 7 days" VerticalAlignment="Center" />
+                            <NumericUpDown Grid.Row="1" Grid.Column="1" Value="{Binding MinSales7d}" ToolTip.Tip="Starting IOs that sold fewer times than this in the last week are skipped, because you may never get one at that price." Minimum="0" Maximum="1000" Increment="1" FormatString="0" Margin="0,2" />
+                            <TextBlock Grid.Row="2" Text="Lowest craft level" VerticalAlignment="Center" />
+                            <NumericUpDown Grid.Row="2" Grid.Column="1" Value="{Binding MinCraftLevel}" ToolTip.Tip="The lowest level the calculator will consider for a starting IO." Minimum="1" Maximum="50" Increment="1" FormatString="0" Margin="0,2" />
+                            <TextBlock Grid.Row="3" Text="Highest craft level" VerticalAlignment="Center" />
+                            <NumericUpDown Grid.Row="3" Grid.Column="1" Value="{Binding MaxCraftLevel}" ToolTip.Tip="The highest level the calculator will consider for a starting IO." Minimum="1" Maximum="50" Increment="1" FormatString="0" Margin="0,2" />
+                        </Grid>
+
+                        <TextBlock Classes="muted" TextWrapping="Wrap" Text="Category and rarity rolls always change sets. The server’s weighting is unconfirmed. Choose the assumption used for plans and simulations." />
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <TextBlock Text="Assumed odds" VerticalAlignment="Center" />
+                            <ComboBox SelectedIndex="{Binding OutcomeModelIndex}" Width="300" ToolTip.Tip="How a conversion picks its result. Every enhancement equally likely means sets with more pieces come up more often.">
+                                <ComboBoxItem Content="Every eligible enhancement equally likely" />
+                                <ComboBoxItem Content="Every eligible set equally likely" />
+                            </ComboBox>
+                        </StackPanel>
+
+                        <TextBlock Text="CRAFTING COSTS" Classes="h" Margin="0,8,0,0" />
+                        <TextBlock Classes="muted" TextWrapping="Wrap"
+                                   Text="Only used when the recipes can't be read from your Homecoming folder. With the folder set, the exact fee and salvage for each recipe come from your install. Fees are level=fee pairs; levels in between are interpolated." />
+                        <ItemsControl ItemsSource="{Binding CraftRows}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate x:DataType="vm:CraftRowViewModel">
+                                    <StackPanel Spacing="4" Margin="0,6">
+                                        <TextBlock Text="{Binding Rarity}" FontWeight="SemiBold"
+                                                   Foreground="{Binding Rarity, Converter={StaticResource Rarity}}" />
+                                        <TextBox Text="{Binding FeesText}" ToolTip.Tip="Pairs like 10=20k, 50=600k. Used only when recipes can't be read from your install." />
+                                        <StackPanel Orientation="Horizontal" Spacing="6">
+                                            <TextBlock Text="Salvage: common" VerticalAlignment="Center" Classes="muted" />
+                                            <NumericUpDown Value="{Binding Common}" Minimum="0" Maximum="5" FormatString="0" Width="100" />
+                                            <TextBlock Text="uncommon" VerticalAlignment="Center" Classes="muted" />
+                                            <NumericUpDown Value="{Binding Uncommon}" Minimum="0" Maximum="5" FormatString="0" Width="100" />
+                                            <TextBlock Text="rare" VerticalAlignment="Center" Classes="muted" />
+                                            <NumericUpDown Value="{Binding Rare}" Minimum="0" Maximum="5" FormatString="0" Width="100" />
+                                        </StackPanel>
+                                    </StackPanel>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+
+                        <TextBlock Text="HOMECOMING FOLDER (ICONS AND RECIPES)" Classes="h" Margin="0,8,0,0" />
+                        <Grid ColumnDefinitions="*,Auto">
+                            <TextBox Text="{Binding HomecomingFolder}" ToolTip.Tip="The folder that contains &quot;assets&quot;, for example C:\Games\Homecoming. Icons and recipes are read from here, never copied." PlaceholderText="e.g. C:\Games\Homecoming" />
+                            <Button Grid.Column="1" Content="Browse…" Command="{Binding BrowseCommand}" ToolTip.Tip="Pick your Homecoming install folder." Margin="6,0,0,0" />
+                        </Grid>
+                        <TextBlock Text="{Binding IconStatus}" Classes="muted" TextWrapping="Wrap" />
+
+                        <StackPanel Orientation="Horizontal" Spacing="8" Margin="0,8,0,0">
+                            <Button Content="Save" Command="{Binding SaveCommand}" ToolTip.Tip="Save these settings. The next calculation uses them." FontWeight="Bold" />
+                            <Button Content="Reset craft costs" Command="{Binding ResetCraftCostsCommand}" ToolTip.Tip="Put the fallback craft cost table back to its starting estimates." />
+                        </StackPanel>
+                        <TextBlock Text="{Binding SavedNote}" Classes="muted" />
+                    </StackPanel>
+                </ScrollViewer>
+            </Border>
+        </Grid>
+
+        <!-- Status bar -->
+        <Border Grid.Row="2" Background="{DynamicResource HeaderBg}" Padding="16,6" BorderBrush="{DynamicResource CardBorder}" BorderThickness="0,1,0,0">
+            <Grid ColumnDefinitions="Auto,*,Auto">
+                <ProgressBar IsIndeterminate="True" Width="120" IsVisible="{Binding IsBusy}" Margin="0,0,12,0" />
+        <StackPanel Grid.Column="1" VerticalAlignment="Center">
+          <TextBlock Text="{Binding Status}" Classes="muted" TextTrimming="CharacterEllipsis" />
+          <TextBlock Text="{Binding MarketStatus}" FontSize="11" TextWrapping="Wrap" IsVisible="{Binding MarketStatus, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
+        </StackPanel>
+                <StackPanel Grid.Column="2" Orientation="Horizontal" Spacing="2" VerticalAlignment="Center">
+                    <TextBlock Text="Auction data:" Classes="muted" VerticalAlignment="Center" />
+                    <HyperlinkButton Content="{Binding Settings.AuctionSourceName}" Padding="4,0" FontSize="12"
+                                     NavigateUri="{Binding Settings.AuctionSourceUrl}"
+                                     ToolTip.Tip="Prices and sales history come from Homecoming's Vault, with the API token you save in Settings." />
+                    <TextBlock Text="· Set data:" Classes="muted" VerticalAlignment="Center" />
+                    <HyperlinkButton Content="City of Data" Padding="4,0" FontSize="12" NavigateUri="https://cod.uberguy.net/"
+                                     ToolTip.Tip="Enhancement sets and level ranges come from City of Data's copy of Homecoming's server data." />
+                </StackPanel>
+            </Grid>
+        </Border>
+    </Grid>
+</Window>

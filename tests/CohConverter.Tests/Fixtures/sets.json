@@ -1,0 +1,7850 @@
+{
+"revision": "fixture-from-upload",
+"fetched_utc": "2026-12-14T00:00:00Z",
+"sets": [
+{
+"key": "bonesnap",
+"name": "Bonesnap",
+"group": "Melee Damage",
+"conv": [
+"Rarity: Uncommon",
+"Category: Melee"
+],
+"min": 10,
+"max": 25,
+"pieces": [
+{
+"name": "Bonesnap: Acc/Dam",
+"key": "Boosts.Crafted_Bonesnap_A.Crafted_Bonesnap_A"
+},
+{
+"name": "Bonesnap: Dam/End",
+"key": "Boosts.Crafted_Bonesnap_B.Crafted_Bonesnap_B"
+},
+{
+"name": "Bonesnap: Acc/Rech",
+"key": "Boosts.Crafted_Bonesnap_C.Crafted_Bonesnap_C"
+}
+]
+},
+{
+"key": "pulverizing_fisticuffs",
+"name": "Pulverizing Fisticuffs",
+"group": "Melee Damage",
+"conv": [
+"Rarity: Rare",
+"Category: Melee"
+],
+"min": 10,
+"max": 25,
+"pieces": [
+{
+"name": "Pulverizing Fisticuffs: Acc/Dam",
+"key": "Boosts.Crafted_Pulverizing_Fisticuffs_A.Crafted_Pulverizing_Fisticuffs_A"
+},
+{
+"name": "Pulverizing Fisticuffs: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Pulverizing_Fisticuffs_B.Crafted_Pulverizing_Fisticuffs_B"
+},
+{
+"name": "Pulverizing Fisticuffs: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Pulverizing_Fisticuffs_C.Crafted_Pulverizing_Fisticuffs_C"
+}
+]
+},
+{
+"key": "bruising_blow",
+"name": "Bruising Blow",
+"group": "Melee Damage",
+"conv": [
+"Rarity: Uncommon",
+"Category: Melee"
+],
+"min": 15,
+"max": 30,
+"pieces": [
+{
+"name": "Bruising Blow: Acc/Dam",
+"key": "Boosts.Crafted_Bruising_Blow_A.Crafted_Bruising_Blow_A"
+},
+{
+"name": "Bruising Blow: Dam/End",
+"key": "Boosts.Crafted_Bruising_Blow_B.Crafted_Bruising_Blow_B"
+},
+{
+"name": "Bruising Blow: Dam/Rech",
+"key": "Boosts.Crafted_Bruising_Blow_C.Crafted_Bruising_Blow_C"
+}
+]
+},
+{
+"key": "pounding_slugfest",
+"name": "Pounding Slugfest",
+"group": "Melee Damage",
+"conv": [
+"Rarity: Rare",
+"Category: Melee"
+],
+"min": 15,
+"max": 30,
+"pieces": [
+{
+"name": "Pounding Slugfest: Acc/Dam",
+"key": "Boosts.Crafted_Pounding_Slugfest_A.Crafted_Pounding_Slugfest_A"
+},
+{
+"name": "Pounding Slugfest: Dam/End",
+"key": "Boosts.Crafted_Pounding_Slugfest_B.Crafted_Pounding_Slugfest_B"
+},
+{
+"name": "Pounding Slugfest: Dam/Rech",
+"key": "Boosts.Crafted_Pounding_Slugfest_C.Crafted_Pounding_Slugfest_C"
+},
+{
+"name": "Pounding Slugfest: Chance for Stun",
+"key": "Boosts.Crafted_Pounding_Slugfest_D.Crafted_Pounding_Slugfest_D"
+}
+]
+},
+{
+"key": "smashing_haymaker",
+"name": "Smashing Haymaker",
+"group": "Melee Damage",
+"conv": [
+"Rarity: Uncommon",
+"Category: Melee"
+],
+"min": 20,
+"max": 35,
+"pieces": [
+{
+"name": "Smashing Haymaker: Acc/Dam",
+"key": "Boosts.Crafted_Smashing_Haymaker_A.Crafted_Smashing_Haymaker_A"
+},
+{
+"name": "Smashing Haymaker: Dam/End",
+"key": "Boosts.Crafted_Smashing_Haymaker_B.Crafted_Smashing_Haymaker_B"
+},
+{
+"name": "Smashing Haymaker: Dam/Rech",
+"key": "Boosts.Crafted_Smashing_Haymaker_C.Crafted_Smashing_Haymaker_C"
+},
+{
+"name": "Smashing Haymaker: Dam/End/Rech",
+"key": "Boosts.Crafted_Smashing_Haymaker_D.Crafted_Smashing_Haymaker_D"
+}
+]
+},
+{
+"key": "kinetic_combat",
+"name": "Kinetic Combat",
+"group": "Melee Damage",
+"conv": [
+"Rarity: Rare",
+"Category: Melee"
+],
+"min": 20,
+"max": 35,
+"pieces": [
+{
+"name": "Kinetic Combat: Acc/Dam",
+"key": "Boosts.Crafted_Kinetic_Combat_A.Crafted_Kinetic_Combat_A"
+},
+{
+"name": "Kinetic Combat: Dam/End",
+"key": "Boosts.Crafted_Kinetic_Combat_B.Crafted_Kinetic_Combat_B"
+},
+{
+"name": "Kinetic Combat: Dam/Rech",
+"key": "Boosts.Crafted_Kinetic_Combat_C.Crafted_Kinetic_Combat_C"
+},
+{
+"name": "Kinetic Combat: Dam/End/Rech",
+"key": "Boosts.Crafted_Kinetic_Combat_D.Crafted_Kinetic_Combat_D"
+},
+{
+"name": "Kinetic Combat: Chance for Knockdown",
+"key": "Boosts.Crafted_Kinetic_Combat_E.Crafted_Kinetic_Combat_E"
+}
+]
+},
+{
+"key": "focused_smite",
+"name": "Focused Smite",
+"group": "Melee Damage",
+"conv": [
+"Rarity: Uncommon",
+"Category: Melee"
+],
+"min": 25,
+"max": 40,
+"pieces": [
+{
+"name": "Focused Smite: Acc/Dam",
+"key": "Boosts.Crafted_Focused_Smite_A.Crafted_Focused_Smite_A"
+},
+{
+"name": "Focused Smite: Dam/End",
+"key": "Boosts.Crafted_Focused_Smite_B.Crafted_Focused_Smite_B"
+},
+{
+"name": "Focused Smite: Dam/Rech",
+"key": "Boosts.Crafted_Focused_Smite_C.Crafted_Focused_Smite_C"
+},
+{
+"name": "Focused Smite: Acc/End/Rech",
+"key": "Boosts.Crafted_Focused_Smite_D.Crafted_Focused_Smite_D"
+},
+{
+"name": "Focused Smite: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Focused_Smite_E.Crafted_Focused_Smite_E"
+}
+]
+},
+{
+"key": "touch_of_death",
+"name": "Touch of Death",
+"group": "Melee Damage",
+"conv": [
+"Rarity: Rare",
+"Category: Melee"
+],
+"min": 25,
+"max": 40,
+"pieces": [
+{
+"name": "Touch of Death: Acc/Dam",
+"key": "Boosts.Crafted_Touch_of_Death_A.Crafted_Touch_of_Death_A"
+},
+{
+"name": "Touch of Death: Dam/End",
+"key": "Boosts.Crafted_Touch_of_Death_B.Crafted_Touch_of_Death_B"
+},
+{
+"name": "Touch of Death: Dam/Rech",
+"key": "Boosts.Crafted_Touch_of_Death_C.Crafted_Touch_of_Death_C"
+},
+{
+"name": "Touch of Death: Acc/Dam/End",
+"key": "Boosts.Crafted_Touch_of_Death_D.Crafted_Touch_of_Death_D"
+},
+{
+"name": "Touch of Death: Dam/End/Rech",
+"key": "Boosts.Crafted_Touch_of_Death_E.Crafted_Touch_of_Death_E"
+},
+{
+"name": "Touch of Death: Chance for Neg Energy Damage",
+"key": "Boosts.Crafted_Touch_of_Death_F.Crafted_Touch_of_Death_F"
+}
+]
+},
+{
+"key": "crushing_impact",
+"name": "Crushing Impact",
+"group": "Melee Damage",
+"conv": [
+"Rarity: Uncommon",
+"Category: Melee"
+],
+"min": 30,
+"max": 50,
+"pieces": [
+{
+"name": "Crushing Impact: Acc/Dam",
+"key": "Boosts.Crafted_Crushing_Impact_A.Crafted_Crushing_Impact_A"
+},
+{
+"name": "Crushing Impact: Dam/End",
+"key": "Boosts.Crafted_Crushing_Impact_B.Crafted_Crushing_Impact_B"
+},
+{
+"name": "Crushing Impact: Dam/Rech",
+"key": "Boosts.Crafted_Crushing_Impact_C.Crafted_Crushing_Impact_C"
+},
+{
+"name": "Crushing Impact: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Crushing_Impact_D.Crafted_Crushing_Impact_D"
+},
+{
+"name": "Crushing Impact: Acc/Dam/End",
+"key": "Boosts.Crafted_Crushing_Impact_E.Crafted_Crushing_Impact_E"
+},
+{
+"name": "Crushing Impact: Dam/End/Rech",
+"key": "Boosts.Crafted_Crushing_Impact_F.Crafted_Crushing_Impact_F"
+}
+]
+},
+{
+"key": "mako_s_bite",
+"name": "Mako's Bite",
+"group": "Melee Damage",
+"conv": [
+"Rarity: Rare",
+"Category: Melee"
+],
+"min": 30,
+"max": 50,
+"pieces": [
+{
+"name": "Mako's Bite: Acc/Dam",
+"key": "Boosts.Crafted_Mako_s_Bite_A.Crafted_Mako_s_Bite_A"
+},
+{
+"name": "Mako's Bite: Dam/End",
+"key": "Boosts.Crafted_Mako_s_Bite_B.Crafted_Mako_s_Bite_B"
+},
+{
+"name": "Mako's Bite: Dam/Rech",
+"key": "Boosts.Crafted_Mako_s_Bite_C.Crafted_Mako_s_Bite_C"
+},
+{
+"name": "Mako's Bite: Acc/End/Rech",
+"key": "Boosts.Crafted_Mako_s_Bite_D.Crafted_Mako_s_Bite_D"
+},
+{
+"name": "Mako's Bite: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Mako_s_Bite_E.Crafted_Mako_s_Bite_E"
+},
+{
+"name": "Mako's Bite: Chance for Lethal Damage",
+"key": "Boosts.Crafted_Mako_s_Bite_F.Crafted_Mako_s_Bite_F"
+}
+]
+},
+{
+"key": "hecatomb",
+"name": "Hecatomb",
+"group": "Melee Damage",
+"conv": [
+"Rarity: Very Rare"
+],
+"min": 50,
+"max": 50,
+"pieces": [
+{
+"name": "Hecatomb: Dam (Superior)",
+"key": "Boosts.Crafted_Hecatomb_A.Crafted_Hecatomb_A"
+},
+{
+"name": "Hecatomb: Dam/Rech (Superior)",
+"key": "Boosts.Crafted_Hecatomb_B.Crafted_Hecatomb_B"
+},
+{
+"name": "Hecatomb: Dam/Rech/Acc (Superior)",
+"key": "Boosts.Crafted_Hecatomb_C.Crafted_Hecatomb_C"
+},
+{
+"name": "Hecatomb: Rech/Acc (Superior)",
+"key": "Boosts.Crafted_Hecatomb_D.Crafted_Hecatomb_D"
+},
+{
+"name": "Hecatomb: Dam/End (Superior)",
+"key": "Boosts.Crafted_Hecatomb_E.Crafted_Hecatomb_E"
+},
+{
+"name": "Hecatomb: Chance for Neg Energy Dam",
+"key": "Boosts.Crafted_Hecatomb_F.Crafted_Hecatomb_F"
+}
+]
+},
+{
+"key": "gladiator_s_strike",
+"name": "Gladiator's Strike",
+"group": "Melee Damage",
+"conv": [
+"Rarity: PvP"
+],
+"min": 10,
+"max": 50,
+"pieces": [
+{
+"name": "Gladiator's Strike: Dam/Acc",
+"key": "Boosts.Crafted_Gladiator_s_Strike_A.Crafted_Gladiator_s_Strike_A"
+},
+{
+"name": "Gladiator's Strike: Dam/Rech",
+"key": "Boosts.Crafted_Gladiator_s_Strike_B.Crafted_Gladiator_s_Strike_B"
+},
+{
+"name": "Gladiator's Strike: Dam/End/Rech",
+"key": "Boosts.Crafted_Gladiator_s_Strike_C.Crafted_Gladiator_s_Strike_C"
+},
+{
+"name": "Gladiator's Strike: Acc/End/Rech",
+"key": "Boosts.Crafted_Gladiator_s_Strike_D.Crafted_Gladiator_s_Strike_D"
+},
+{
+"name": "Gladiator's Strike: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Gladiator_s_Strike_E.Crafted_Gladiator_s_Strike_E"
+},
+{
+"name": "Gladiator's Strike: Chance for Smashing Dam",
+"key": "Boosts.Crafted_Gladiator_s_Strike_F.Crafted_Gladiator_s_Strike_F"
+}
+]
+},
+{
+"key": "blistering_cold",
+"name": "Blistering Cold",
+"group": "Melee Damage",
+"conv": [
+"Rarity: Winter Pack Series"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Blistering Cold: Acc/Dam",
+"key": "Boosts.Crafted_Blistering_Cold_A.Crafted_Blistering_Cold_A"
+},
+{
+"name": "Blistering Cold: Dam/End",
+"key": "Boosts.Crafted_Blistering_Cold_B.Crafted_Blistering_Cold_B"
+},
+{
+"name": "Blistering Cold: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Blistering_Cold_C.Crafted_Blistering_Cold_C"
+},
+{
+"name": "Blistering Cold: Acc/Dam/End",
+"key": "Boosts.Crafted_Blistering_Cold_D.Crafted_Blistering_Cold_D"
+},
+{
+"name": "Blistering Cold: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Blistering_Cold_E.Crafted_Blistering_Cold_E"
+},
+{
+"name": "Blistering Cold: Rech/Chance for Hold",
+"key": "Boosts.Crafted_Blistering_Cold_F.Crafted_Blistering_Cold_F"
+}
+]
+},
+{
+"key": "superior_blistering_cold",
+"name": "Superior Blistering Cold",
+"group": "Melee Damage",
+"conv": [
+"Rarity: Superior Winter Pack Series"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Blistering Cold: Acc/Dam",
+"key": "Boosts.Crafted_Superior_Blistering_Cold_A.Crafted_Superior_Blistering_Cold_A"
+},
+{
+"name": "Superior Blistering Cold: Dam/End",
+"key": "Boosts.Crafted_Superior_Blistering_Cold_B.Crafted_Superior_Blistering_Cold_B"
+},
+{
+"name": "Superior Blistering Cold: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Superior_Blistering_Cold_C.Crafted_Superior_Blistering_Cold_C"
+},
+{
+"name": "Superior Blistering Cold: Acc/Dam/End",
+"key": "Boosts.Crafted_Superior_Blistering_Cold_D.Crafted_Superior_Blistering_Cold_D"
+},
+{
+"name": "Superior Blistering Cold: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Blistering_Cold_E.Crafted_Superior_Blistering_Cold_E"
+},
+{
+"name": "Superior Blistering Cold: Rech/Chance for Hold",
+"key": "Boosts.Crafted_Superior_Blistering_Cold_F.Crafted_Superior_Blistering_Cold_F"
+}
+]
+},
+{
+"key": "cleaving_blow",
+"name": "Cleaving Blow",
+"group": "Melee AoE Damage",
+"conv": [
+"Rarity: Uncommon",
+"Category: Melee AoE"
+],
+"min": 10,
+"max": 50,
+"pieces": [
+{
+"name": "Cleaving Blow: Acc/Dam",
+"key": "Boosts.Crafted_Cleaving_Blow_A.Crafted_Cleaving_Blow_A"
+},
+{
+"name": "Cleaving Blow: Dam/End",
+"key": "Boosts.Crafted_Cleaving_Blow_B.Crafted_Cleaving_Blow_B"
+},
+{
+"name": "Cleaving Blow: Dam/Rech",
+"key": "Boosts.Crafted_Cleaving_Blow_C.Crafted_Cleaving_Blow_C"
+},
+{
+"name": "Cleaving Blow: Acc/Rech",
+"key": "Boosts.Crafted_Cleaving_Blow_D.Crafted_Cleaving_Blow_D"
+}
+]
+},
+{
+"key": "eradication",
+"name": "Eradication",
+"group": "Melee AoE Damage",
+"conv": [
+"Rarity: Rare",
+"Category: Melee AoE"
+],
+"min": 10,
+"max": 30,
+"pieces": [
+{
+"name": "Eradication: Dam",
+"key": "Boosts.Crafted_Eradication_A.Crafted_Eradication_A"
+},
+{
+"name": "Eradication: Acc/Rech",
+"key": "Boosts.Crafted_Eradication_B.Crafted_Eradication_B"
+},
+{
+"name": "Eradication: Dam/Rech",
+"key": "Boosts.Crafted_Eradication_C.Crafted_Eradication_C"
+},
+{
+"name": "Eradication: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Eradication_D.Crafted_Eradication_D"
+},
+{
+"name": "Eradication: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Eradication_E.Crafted_Eradication_E"
+},
+{
+"name": "Eradication: Chance for Energy Damage",
+"key": "Boosts.Crafted_Eradication_F.Crafted_Eradication_F"
+}
+]
+},
+{
+"key": "multi_strike",
+"name": "Multi-Strike",
+"group": "Melee AoE Damage",
+"conv": [
+"Rarity: Uncommon",
+"Category: Melee AoE"
+],
+"min": 20,
+"max": 50,
+"pieces": [
+{
+"name": "Multi-Strike: Acc/Dam",
+"key": "Boosts.Crafted_Multi_Strike_A.Crafted_Multi_Strike_A"
+},
+{
+"name": "Multi-Strike: Dam/End",
+"key": "Boosts.Crafted_Multi_Strike_B.Crafted_Multi_Strike_B"
+},
+{
+"name": "Multi-Strike: Dam/Rech",
+"key": "Boosts.Crafted_Multi_Strike_C.Crafted_Multi_Strike_C"
+},
+{
+"name": "Multi-Strike: Acc/End",
+"key": "Boosts.Crafted_Multi_Strike_D.Crafted_Multi_Strike_D"
+},
+{
+"name": "Multi-Strike: Acc/Dam/End",
+"key": "Boosts.Crafted_Multi_Strike_E.Crafted_Multi_Strike_E"
+},
+{
+"name": "Multi-Strike: Dam/End/Rech",
+"key": "Boosts.Crafted_Multi_Strike_F.Crafted_Multi_Strike_F"
+}
+]
+},
+{
+"key": "scirocco_s_dervish",
+"name": "Scirocco's Dervish",
+"group": "Melee AoE Damage",
+"conv": [
+"Rarity: Rare",
+"Category: Melee AoE"
+],
+"min": 20,
+"max": 50,
+"pieces": [
+{
+"name": "Scirocco's Dervish: Acc/Dam",
+"key": "Boosts.Crafted_Scirocco_s_Dervish_A.Crafted_Scirocco_s_Dervish_A"
+},
+{
+"name": "Scirocco's Dervish: Dam/End",
+"key": "Boosts.Crafted_Scirocco_s_Dervish_B.Crafted_Scirocco_s_Dervish_B"
+},
+{
+"name": "Scirocco's Dervish: Dam/Rech",
+"key": "Boosts.Crafted_Scirocco_s_Dervish_C.Crafted_Scirocco_s_Dervish_C"
+},
+{
+"name": "Scirocco's Dervish: Acc/Rech",
+"key": "Boosts.Crafted_Scirocco_s_Dervish_D.Crafted_Scirocco_s_Dervish_D"
+},
+{
+"name": "Scirocco's Dervish: Acc/Dam/End",
+"key": "Boosts.Crafted_Scirocco_s_Dervish_E.Crafted_Scirocco_s_Dervish_E"
+},
+{
+"name": "Scirocco's Dervish: Chance for Lethal Damage",
+"key": "Boosts.Crafted_Scirocco_s_Dervish_F.Crafted_Scirocco_s_Dervish_F"
+}
+]
+},
+{
+"key": "obliteration",
+"name": "Obliteration",
+"group": "Melee AoE Damage",
+"conv": [
+"Rarity: Rare",
+"Category: Melee AoE"
+],
+"min": 30,
+"max": 50,
+"pieces": [
+{
+"name": "Obliteration: Dam",
+"key": "Boosts.Crafted_Obliteration_A.Crafted_Obliteration_A"
+},
+{
+"name": "Obliteration: Acc/Rech",
+"key": "Boosts.Crafted_Obliteration_B.Crafted_Obliteration_B"
+},
+{
+"name": "Obliteration: Dam/Rech",
+"key": "Boosts.Crafted_Obliteration_C.Crafted_Obliteration_C"
+},
+{
+"name": "Obliteration: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Obliteration_D.Crafted_Obliteration_D"
+},
+{
+"name": "Obliteration: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Obliteration_E.Crafted_Obliteration_E"
+},
+{
+"name": "Obliteration: Chance for Smashing Damage",
+"key": "Boosts.Crafted_Obliteration_F.Crafted_Obliteration_F"
+}
+]
+},
+{
+"key": "armageddon",
+"name": "Armageddon",
+"group": "Melee AoE Damage",
+"conv": [
+"Rarity: Very Rare"
+],
+"min": 50,
+"max": 50,
+"pieces": [
+{
+"name": "Armageddon: Dam (Superior)",
+"key": "Boosts.Crafted_Armageddon_A.Crafted_Armageddon_A"
+},
+{
+"name": "Armageddon: Dam/Rech (Superior)",
+"key": "Boosts.Crafted_Armageddon_B.Crafted_Armageddon_B"
+},
+{
+"name": "Armageddon: Dam/Rech/Acc (Superior)",
+"key": "Boosts.Crafted_Armageddon_C.Crafted_Armageddon_C"
+},
+{
+"name": "Armageddon: Rech/Acc (Superior)",
+"key": "Boosts.Crafted_Armageddon_D.Crafted_Armageddon_D"
+},
+{
+"name": "Armageddon: Dam/End (Superior)",
+"key": "Boosts.Crafted_Armageddon_E.Crafted_Armageddon_E"
+},
+{
+"name": "Armageddon: Chance for Fire Dam",
+"key": "Boosts.Crafted_Armageddon_F.Crafted_Armageddon_F"
+}
+]
+},
+{
+"key": "fury_of_the_gladiator",
+"name": "Fury of the Gladiator",
+"group": "Melee AoE Damage",
+"conv": [
+"Rarity: PvP"
+],
+"min": 10,
+"max": 50,
+"pieces": [
+{
+"name": "Fury of the Gladiator: Dam/Acc",
+"key": "Boosts.Crafted_Fury_of_the_Gladiator_A.Crafted_Fury_of_the_Gladiator_A"
+},
+{
+"name": "Fury of the Gladiator: Dam/Rech",
+"key": "Boosts.Crafted_Fury_of_the_Gladiator_B.Crafted_Fury_of_the_Gladiator_B"
+},
+{
+"name": "Fury of the Gladiator: Dam/End/Rech",
+"key": "Boosts.Crafted_Fury_of_the_Gladiator_C.Crafted_Fury_of_the_Gladiator_C"
+},
+{
+"name": "Fury of the Gladiator: Acc/End/Rech",
+"key": "Boosts.Crafted_Fury_of_the_Gladiator_D.Crafted_Fury_of_the_Gladiator_D"
+},
+{
+"name": "Fury of the Gladiator: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Fury_of_the_Gladiator_E.Crafted_Fury_of_the_Gladiator_E"
+},
+{
+"name": "Fury of the Gladiator: Chance for -Resistance",
+"key": "Boosts.Crafted_Fury_of_the_Gladiator_F.Crafted_Fury_of_the_Gladiator_F"
+}
+]
+},
+{
+"key": "avalanche",
+"name": "Avalanche",
+"group": "Melee AoE Damage",
+"conv": [
+"Rarity: Winter Pack Series"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Avalanche: Acc/Dam",
+"key": "Boosts.Crafted_Avalanche_A.Crafted_Avalanche_A"
+},
+{
+"name": "Avalanche: Dam/End",
+"key": "Boosts.Crafted_Avalanche_B.Crafted_Avalanche_B"
+},
+{
+"name": "Avalanche: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Avalanche_C.Crafted_Avalanche_C"
+},
+{
+"name": "Avalanche: Acc/Dam/End",
+"key": "Boosts.Crafted_Avalanche_D.Crafted_Avalanche_D"
+},
+{
+"name": "Avalanche: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Avalanche_E.Crafted_Avalanche_E"
+},
+{
+"name": "Avalanche: Rech/Chance for Knockdown",
+"key": "Boosts.Crafted_Avalanche_F.Crafted_Avalanche_F"
+}
+]
+},
+{
+"key": "superior_avalanche",
+"name": "Superior Avalanche",
+"group": "Melee AoE Damage",
+"conv": [
+"Rarity: Superior Winter Pack Series"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Avalanche: Acc/Dam",
+"key": "Boosts.Crafted_Superior_Avalanche_A.Crafted_Superior_Avalanche_A"
+},
+{
+"name": "Superior Avalanche: Dam/End",
+"key": "Boosts.Crafted_Superior_Avalanche_B.Crafted_Superior_Avalanche_B"
+},
+{
+"name": "Superior Avalanche: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Superior_Avalanche_C.Crafted_Superior_Avalanche_C"
+},
+{
+"name": "Superior Avalanche: Acc/Dam/End",
+"key": "Boosts.Crafted_Superior_Avalanche_D.Crafted_Superior_Avalanche_D"
+},
+{
+"name": "Superior Avalanche: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Avalanche_E.Crafted_Superior_Avalanche_E"
+},
+{
+"name": "Superior Avalanche: Rech/Chance for Knockdown",
+"key": "Boosts.Crafted_Superior_Avalanche_F.Crafted_Superior_Avalanche_F"
+}
+]
+},
+{
+"key": "unquestioning_loyalty",
+"name": "Unquestioning Loyalty",
+"group": "Pet Damage",
+"conv": [
+"Rarity: Uncommon",
+"Category: Pet Damage"
+],
+"min": 10,
+"max": 30,
+"pieces": [
+{
+"name": "Unquestioning Loyalty: Acc/Dam",
+"key": "Boosts.Crafted_Unquestioning_Loyalty_A.Crafted_Unquestioning_Loyalty_A"
+},
+{
+"name": "Unquestioning Loyalty: Dam/End",
+"key": "Boosts.Crafted_Unquestioning_Loyalty_B.Crafted_Unquestioning_Loyalty_B"
+},
+{
+"name": "Unquestioning Loyalty: Acc/End",
+"key": "Boosts.Crafted_Unquestioning_Loyalty_C.Crafted_Unquestioning_Loyalty_C"
+},
+{
+"name": "Unquestioning Loyalty: Acc/Dam/End",
+"key": "Boosts.Crafted_Unquestioning_Loyalty_D.Crafted_Unquestioning_Loyalty_D"
+}
+]
+},
+{
+"key": "commanding_presence",
+"name": "Commanding Presence",
+"group": "Pet Damage",
+"conv": [
+"Rarity: Rare",
+"Category: Pet Damage"
+],
+"min": 10,
+"max": 30,
+"pieces": [
+{
+"name": "Commanding Presence: Acc/Dam",
+"key": "Boosts.Crafted_Commanding_Presence_A.Crafted_Commanding_Presence_A"
+},
+{
+"name": "Commanding Presence: Dam/End",
+"key": "Boosts.Crafted_Commanding_Presence_B.Crafted_Commanding_Presence_B"
+},
+{
+"name": "Commanding Presence: Acc/End",
+"key": "Boosts.Crafted_Commanding_Presence_C.Crafted_Commanding_Presence_C"
+},
+{
+"name": "Commanding Presence: Acc/Dam/End",
+"key": "Boosts.Crafted_Commanding_Presence_D.Crafted_Commanding_Presence_D"
+},
+{
+"name": "Commanding Presence: Aura Resist(Taunt, Placate) for Pets",
+"key": "Boosts.Crafted_Commanding_Presence_E.Crafted_Commanding_Presence_E"
+}
+]
+},
+{
+"key": "brilliant_leadership",
+"name": "Brilliant Leadership",
+"group": "Pet Damage",
+"conv": [
+"Rarity: Uncommon",
+"Category: Pet Damage"
+],
+"min": 15,
+"max": 40,
+"pieces": [
+{
+"name": "Brilliant Leadership: Acc/Dam",
+"key": "Boosts.Crafted_Brilliant_Leadership_A.Crafted_Brilliant_Leadership_A"
+},
+{
+"name": "Brilliant Leadership: Dam/End",
+"key": "Boosts.Crafted_Brilliant_Leadership_B.Crafted_Brilliant_Leadership_B"
+},
+{
+"name": "Brilliant Leadership: Acc/End",
+"key": "Boosts.Crafted_Brilliant_Leadership_C.Crafted_Brilliant_Leadership_C"
+},
+{
+"name": "Brilliant Leadership: Acc/Dam/End",
+"key": "Boosts.Crafted_Brilliant_Leadership_D.Crafted_Brilliant_Leadership_D"
+},
+{
+"name": "Brilliant Leadership: Acc",
+"key": "Boosts.Crafted_Brilliant_Leadership_E.Crafted_Brilliant_Leadership_E"
+},
+{
+"name": "Brilliant Leadership: Dam",
+"key": "Boosts.Crafted_Brilliant_Leadership_F.Crafted_Brilliant_Leadership_F"
+}
+]
+},
+{
+"key": "edict_of_the_master",
+"name": "Edict of the Master",
+"group": "Pet Damage",
+"conv": [
+"Rarity: Rare",
+"Category: Pet Damage"
+],
+"min": 15,
+"max": 40,
+"pieces": [
+{
+"name": "Edict of the Master: Acc/Dam",
+"key": "Boosts.Crafted_Edict_of_the_Master_A.Crafted_Edict_of_the_Master_A"
+},
+{
+"name": "Edict of the Master: Dam/End",
+"key": "Boosts.Crafted_Edict_of_the_Master_B.Crafted_Edict_of_the_Master_B"
+},
+{
+"name": "Edict of the Master: Acc/End",
+"key": "Boosts.Crafted_Edict_of_the_Master_C.Crafted_Edict_of_the_Master_C"
+},
+{
+"name": "Edict of the Master: Acc/Dam/End",
+"key": "Boosts.Crafted_Edict_of_the_Master_D.Crafted_Edict_of_the_Master_D"
+},
+{
+"name": "Edict of the Master: Dam",
+"key": "Boosts.Crafted_Edict_of_the_Master_E.Crafted_Edict_of_the_Master_E"
+},
+{
+"name": "Edict of the Master: Aura +Defense for Pets",
+"key": "Boosts.Crafted_Edict_of_the_Master_F.Crafted_Edict_of_the_Master_F"
+}
+]
+},
+{
+"key": "blood_mandate",
+"name": "Blood Mandate",
+"group": "Pet Damage",
+"conv": [
+"Rarity: Uncommon",
+"Category: Pet Damage"
+],
+"min": 25,
+"max": 50,
+"pieces": [
+{
+"name": "Blood Mandate: Acc/Dam",
+"key": "Boosts.Crafted_Blood_Mandate_A.Crafted_Blood_Mandate_A"
+},
+{
+"name": "Blood Mandate: Dam/End",
+"key": "Boosts.Crafted_Blood_Mandate_B.Crafted_Blood_Mandate_B"
+},
+{
+"name": "Blood Mandate: Acc/End",
+"key": "Boosts.Crafted_Blood_Mandate_C.Crafted_Blood_Mandate_C"
+},
+{
+"name": "Blood Mandate: Acc/Dam/End",
+"key": "Boosts.Crafted_Blood_Mandate_D.Crafted_Blood_Mandate_D"
+},
+{
+"name": "Blood Mandate: Acc",
+"key": "Boosts.Crafted_Blood_Mandate_E.Crafted_Blood_Mandate_E"
+},
+{
+"name": "Blood Mandate: Dam",
+"key": "Boosts.Crafted_Blood_Mandate_F.Crafted_Blood_Mandate_F"
+}
+]
+},
+{
+"key": "sovereign_right",
+"name": "Sovereign Right",
+"group": "Pet Damage",
+"conv": [
+"Rarity: Rare",
+"Category: Pet Damage"
+],
+"min": 25,
+"max": 50,
+"pieces": [
+{
+"name": "Sovereign Right: Acc/Dam",
+"key": "Boosts.Crafted_Sovereign_Right_A.Crafted_Sovereign_Right_A"
+},
+{
+"name": "Sovereign Right: Dam/End",
+"key": "Boosts.Crafted_Sovereign_Right_B.Crafted_Sovereign_Right_B"
+},
+{
+"name": "Sovereign Right: Acc/End",
+"key": "Boosts.Crafted_Sovereign_Right_C.Crafted_Sovereign_Right_C"
+},
+{
+"name": "Sovereign Right: Acc/Dam/End",
+"key": "Boosts.Crafted_Sovereign_Right_D.Crafted_Sovereign_Right_D"
+},
+{
+"name": "Sovereign Right: Acc",
+"key": "Boosts.Crafted_Sovereign_Right_E.Crafted_Sovereign_Right_E"
+},
+{
+"name": "Sovereign Right: Aura +Resistance(All) for Pets",
+"key": "Boosts.Crafted_Sovereign_Right_F.Crafted_Sovereign_Right_F"
+}
+]
+},
+{
+"key": "soulbound_allegiance",
+"name": "Soulbound Allegiance",
+"group": "Pet Damage",
+"conv": [
+"Rarity: Very Rare"
+],
+"min": 50,
+"max": 50,
+"pieces": [
+{
+"name": "Soulbound Allegiance: Dam (Superior)",
+"key": "Boosts.Crafted_Soulbound_Allegiance_A.Crafted_Soulbound_Allegiance_A"
+},
+{
+"name": "Soulbound Allegiance: Dam/Rech (Superior)",
+"key": "Boosts.Crafted_Soulbound_Allegiance_B.Crafted_Soulbound_Allegiance_B"
+},
+{
+"name": "Soulbound Allegiance: Dam/Rech/Acc (Superior)",
+"key": "Boosts.Crafted_Soulbound_Allegiance_C.Crafted_Soulbound_Allegiance_C"
+},
+{
+"name": "Soulbound Allegiance: Rech/Acc (Superior)",
+"key": "Boosts.Crafted_Soulbound_Allegiance_D.Crafted_Soulbound_Allegiance_D"
+},
+{
+"name": "Soulbound Allegiance: Dam/End (Superior)",
+"key": "Boosts.Crafted_Soulbound_Allegiance_E.Crafted_Soulbound_Allegiance_E"
+},
+{
+"name": "Soulbound Allegiance: Chance for Build Up",
+"key": "Boosts.Crafted_Soulbound_Allegiance_F.Crafted_Soulbound_Allegiance_F"
+}
+]
+},
+{
+"key": "far_strike",
+"name": "Far Strike",
+"group": "Ranged Damage",
+"conv": [
+"Rarity: Uncommon",
+"Category: Ranged"
+],
+"min": 10,
+"max": 25,
+"pieces": [
+{
+"name": "Far Strike: Dam/Range",
+"key": "Boosts.Crafted_Far_Strike_A.Crafted_Far_Strike_A"
+},
+{
+"name": "Far Strike: Dam/Rech",
+"key": "Boosts.Crafted_Far_Strike_B.Crafted_Far_Strike_B"
+},
+{
+"name": "Far Strike: Acc/End",
+"key": "Boosts.Crafted_Far_Strike_C.Crafted_Far_Strike_C"
+}
+]
+},
+{
+"key": "salvo",
+"name": "Salvo",
+"group": "Ranged Damage",
+"conv": [
+"Rarity: Rare",
+"Category: Ranged"
+],
+"min": 10,
+"max": 25,
+"pieces": [
+{
+"name": "Salvo: Acc/Dam",
+"key": "Boosts.Crafted_Salvo_A.Crafted_Salvo_A"
+},
+{
+"name": "Salvo: Dam/End/Rech",
+"key": "Boosts.Crafted_Salvo_B.Crafted_Salvo_B"
+},
+{
+"name": "Salvo: Acc/Dam/End/Range",
+"key": "Boosts.Crafted_Salvo_C.Crafted_Salvo_C"
+}
+]
+},
+{
+"key": "volley_fire",
+"name": "Volley Fire",
+"group": "Ranged Damage",
+"conv": [
+"Rarity: Uncommon",
+"Category: Ranged"
+],
+"min": 15,
+"max": 30,
+"pieces": [
+{
+"name": "Volley Fire: Acc/Dam",
+"key": "Boosts.Crafted_Volley_Fire_A.Crafted_Volley_Fire_A"
+},
+{
+"name": "Volley Fire: Dam/End",
+"key": "Boosts.Crafted_Volley_Fire_B.Crafted_Volley_Fire_B"
+},
+{
+"name": "Volley Fire: Dam/Rech",
+"key": "Boosts.Crafted_Volley_Fire_C.Crafted_Volley_Fire_C"
+}
+]
+},
+{
+"key": "tempest",
+"name": "Tempest",
+"group": "Ranged Damage",
+"conv": [
+"Rarity: Rare",
+"Category: Ranged"
+],
+"min": 15,
+"max": 30,
+"pieces": [
+{
+"name": "Tempest: Acc/Dam",
+"key": "Boosts.Crafted_Tempest_A.Crafted_Tempest_A"
+},
+{
+"name": "Tempest: Dam/End",
+"key": "Boosts.Crafted_Tempest_B.Crafted_Tempest_B"
+},
+{
+"name": "Tempest: Dam/Rech",
+"key": "Boosts.Crafted_Tempest_C.Crafted_Tempest_C"
+},
+{
+"name": "Tempest: Chance for End Drain",
+"key": "Boosts.Crafted_Tempest_D.Crafted_Tempest_D"
+}
+]
+},
+{
+"key": "maelstrom_s_fury",
+"name": "Maelstrom's Fury",
+"group": "Ranged Damage",
+"conv": [
+"Rarity: Uncommon",
+"Category: Ranged"
+],
+"min": 20,
+"max": 35,
+"pieces": [
+{
+"name": "Maelstrom's Fury: Acc/Dam",
+"key": "Boosts.Crafted_Maelstrom_s_Fury_A.Crafted_Maelstrom_s_Fury_A"
+},
+{
+"name": "Maelstrom's Fury: Dam/End",
+"key": "Boosts.Crafted_Maelstrom_s_Fury_B.Crafted_Maelstrom_s_Fury_B"
+},
+{
+"name": "Maelstrom's Fury: Dam/Rech",
+"key": "Boosts.Crafted_Maelstrom_s_Fury_C.Crafted_Maelstrom_s_Fury_C"
+},
+{
+"name": "Maelstrom's Fury: Dam/End/Rech",
+"key": "Boosts.Crafted_Maelstrom_s_Fury_D.Crafted_Maelstrom_s_Fury_D"
+}
+]
+},
+{
+"key": "entropic_chaos",
+"name": "Entropic Chaos",
+"group": "Ranged Damage",
+"conv": [
+"Rarity: Rare",
+"Category: Ranged"
+],
+"min": 20,
+"max": 35,
+"pieces": [
+{
+"name": "Entropic Chaos: Acc/Dam",
+"key": "Boosts.Crafted_Entropic_Chaos_A.Crafted_Entropic_Chaos_A"
+},
+{
+"name": "Entropic Chaos: Dam/End",
+"key": "Boosts.Crafted_Entropic_Chaos_B.Crafted_Entropic_Chaos_B"
+},
+{
+"name": "Entropic Chaos: Dam/Rech",
+"key": "Boosts.Crafted_Entropic_Chaos_C.Crafted_Entropic_Chaos_C"
+},
+{
+"name": "Entropic Chaos: Dam/End/Rech",
+"key": "Boosts.Crafted_Entropic_Chaos_D.Crafted_Entropic_Chaos_D"
+},
+{
+"name": "Entropic Chaos: Chance to Heal",
+"key": "Boosts.Crafted_Entropic_Chaos_E.Crafted_Entropic_Chaos_E"
+}
+]
+},
+{
+"key": "ruin",
+"name": "Ruin",
+"group": "Ranged Damage",
+"conv": [
+"Rarity: Uncommon",
+"Category: Ranged"
+],
+"min": 25,
+"max": 40,
+"pieces": [
+{
+"name": "Ruin: Acc/Dam",
+"key": "Boosts.Crafted_Ruin_A.Crafted_Ruin_A"
+},
+{
+"name": "Ruin: Dam/End",
+"key": "Boosts.Crafted_Ruin_B.Crafted_Ruin_B"
+},
+{
+"name": "Ruin: Dam/Rech",
+"key": "Boosts.Crafted_Ruin_C.Crafted_Ruin_C"
+},
+{
+"name": "Ruin: Acc/End/Rech",
+"key": "Boosts.Crafted_Ruin_D.Crafted_Ruin_D"
+},
+{
+"name": "Ruin: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Ruin_E.Crafted_Ruin_E"
+}
+]
+},
+{
+"key": "decimation",
+"name": "Decimation",
+"group": "Ranged Damage",
+"conv": [
+"Rarity: Rare",
+"Category: Ranged"
+],
+"min": 25,
+"max": 40,
+"pieces": [
+{
+"name": "Decimation: Acc/Dam",
+"key": "Boosts.Crafted_Decimation_A.Crafted_Decimation_A"
+},
+{
+"name": "Decimation: Dam/End",
+"key": "Boosts.Crafted_Decimation_B.Crafted_Decimation_B"
+},
+{
+"name": "Decimation: Dam/Rech",
+"key": "Boosts.Crafted_Decimation_C.Crafted_Decimation_C"
+},
+{
+"name": "Decimation: Acc/End/Rech",
+"key": "Boosts.Crafted_Decimation_D.Crafted_Decimation_D"
+},
+{
+"name": "Decimation: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Decimation_E.Crafted_Decimation_E"
+},
+{
+"name": "Decimation: Chance for Buildup",
+"key": "Boosts.Crafted_Decimation_F.Crafted_Decimation_F"
+}
+]
+},
+{
+"key": "thunderstrike",
+"name": "Thunderstrike",
+"group": "Ranged Damage",
+"conv": [
+"Rarity: Uncommon",
+"Category: Ranged"
+],
+"min": 30,
+"max": 50,
+"pieces": [
+{
+"name": "Thunderstrike: Acc/Dam",
+"key": "Boosts.Crafted_Thunderstrike_A.Crafted_Thunderstrike_A"
+},
+{
+"name": "Thunderstrike: Dam/End",
+"key": "Boosts.Crafted_Thunderstrike_B.Crafted_Thunderstrike_B"
+},
+{
+"name": "Thunderstrike: Dam/Rech",
+"key": "Boosts.Crafted_Thunderstrike_C.Crafted_Thunderstrike_C"
+},
+{
+"name": "Thunderstrike: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Thunderstrike_D.Crafted_Thunderstrike_D"
+},
+{
+"name": "Thunderstrike: Acc/Dam/End",
+"key": "Boosts.Crafted_Thunderstrike_E.Crafted_Thunderstrike_E"
+},
+{
+"name": "Thunderstrike: Dam/End/Rech",
+"key": "Boosts.Crafted_Thunderstrike_F.Crafted_Thunderstrike_F"
+}
+]
+},
+{
+"key": "devastation",
+"name": "Devastation",
+"group": "Ranged Damage",
+"conv": [
+"Rarity: Rare",
+"Category: Ranged"
+],
+"min": 30,
+"max": 50,
+"pieces": [
+{
+"name": "Devastation: Acc/Dam",
+"key": "Boosts.Crafted_Devastation_A.Crafted_Devastation_A"
+},
+{
+"name": "Devastation: Dam/End",
+"key": "Boosts.Crafted_Devastation_B.Crafted_Devastation_B"
+},
+{
+"name": "Devastation: Dam/Rech",
+"key": "Boosts.Crafted_Devastation_C.Crafted_Devastation_C"
+},
+{
+"name": "Devastation: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Devastation_D.Crafted_Devastation_D"
+},
+{
+"name": "Devastation: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Devastation_E.Crafted_Devastation_E"
+},
+{
+"name": "Devastation: Chance to Hold",
+"key": "Boosts.Crafted_Devastation_F.Crafted_Devastation_F"
+}
+]
+},
+{
+"key": "apocalypse",
+"name": "Apocalypse",
+"group": "Ranged Damage",
+"conv": [
+"Rarity: Very Rare"
+],
+"min": 50,
+"max": 50,
+"pieces": [
+{
+"name": "Apocalypse: Dam (Superior)",
+"key": "Boosts.Crafted_Apocalypse_A.Crafted_Apocalypse_A"
+},
+{
+"name": "Apocalypse: Dam/Rech (Superior)",
+"key": "Boosts.Crafted_Apocalypse_B.Crafted_Apocalypse_B"
+},
+{
+"name": "Apocalypse: Dam/Rech/Acc (Superior)",
+"key": "Boosts.Crafted_Apocalypse_C.Crafted_Apocalypse_C"
+},
+{
+"name": "Apocalypse: Rech/Acc (Superior)",
+"key": "Boosts.Crafted_Apocalypse_D.Crafted_Apocalypse_D"
+},
+{
+"name": "Apocalypse: Dam/End (Superior)",
+"key": "Boosts.Crafted_Apocalypse_E.Crafted_Apocalypse_E"
+},
+{
+"name": "Apocalypse: Chance for Neg Energy Dam",
+"key": "Boosts.Crafted_Apocalypse_F.Crafted_Apocalypse_F"
+}
+]
+},
+{
+"key": "gladiator_s_javelin",
+"name": "Gladiator's Javelin",
+"group": "Ranged Damage",
+"conv": [
+"Rarity: PvP"
+],
+"min": 10,
+"max": 50,
+"pieces": [
+{
+"name": "Gladiator's Javelin: Dam/Acc",
+"key": "Boosts.Crafted_Gladiator_s_Javelin_A.Crafted_Gladiator_s_Javelin_A"
+},
+{
+"name": "Gladiator's Javelin: Dam/Rech",
+"key": "Boosts.Crafted_Gladiator_s_Javelin_B.Crafted_Gladiator_s_Javelin_B"
+},
+{
+"name": "Gladiator's Javelin: Dam/End/Rech",
+"key": "Boosts.Crafted_Gladiator_s_Javelin_C.Crafted_Gladiator_s_Javelin_C"
+},
+{
+"name": "Gladiator's Javelin: Acc/End/Rech",
+"key": "Boosts.Crafted_Gladiator_s_Javelin_D.Crafted_Gladiator_s_Javelin_D"
+},
+{
+"name": "Gladiator's Javelin: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Gladiator_s_Javelin_E.Crafted_Gladiator_s_Javelin_E"
+},
+{
+"name": "Gladiator's Javelin: Chance for Toxic Dam",
+"key": "Boosts.Crafted_Gladiator_s_Javelin_F.Crafted_Gladiator_s_Javelin_F"
+}
+]
+},
+{
+"key": "winter_s_bite",
+"name": "Winter's Bite",
+"group": "Ranged Damage",
+"conv": [
+"Rarity: Winter Pack Series"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Winter's Bite: Acc/Dam",
+"key": "Boosts.Crafted_Winter_s_Bite_A.Crafted_Winter_s_Bite_A"
+},
+{
+"name": "Winter's Bite: Dam/Rech",
+"key": "Boosts.Crafted_Winter_s_Bite_B.Crafted_Winter_s_Bite_B"
+},
+{
+"name": "Winter's Bite: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Winter_s_Bite_C.Crafted_Winter_s_Bite_C"
+},
+{
+"name": "Winter's Bite: Acc/Dam/End",
+"key": "Boosts.Crafted_Winter_s_Bite_D.Crafted_Winter_s_Bite_D"
+},
+{
+"name": "Winter's Bite: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Winter_s_Bite_E.Crafted_Winter_s_Bite_E"
+},
+{
+"name": "Winter's Bite: Rech/Chance for -Spd & -Rech",
+"key": "Boosts.Crafted_Winter_s_Bite_F.Crafted_Winter_s_Bite_F"
+}
+]
+},
+{
+"key": "superior_winter_s_bite",
+"name": "Superior Winter's Bite",
+"group": "Ranged Damage",
+"conv": [
+"Rarity: Superior Winter Pack Series"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Winter's Bite: Acc/Dam",
+"key": "Boosts.Crafted_Superior_Winter_s_Bite_A.Crafted_Superior_Winter_s_Bite_A"
+},
+{
+"name": "Superior Winter's Bite: Dam/Rech",
+"key": "Boosts.Crafted_Superior_Winter_s_Bite_B.Crafted_Superior_Winter_s_Bite_B"
+},
+{
+"name": "Superior Winter's Bite: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Superior_Winter_s_Bite_C.Crafted_Superior_Winter_s_Bite_C"
+},
+{
+"name": "Superior Winter's Bite: Acc/Dam/End",
+"key": "Boosts.Crafted_Superior_Winter_s_Bite_D.Crafted_Superior_Winter_s_Bite_D"
+},
+{
+"name": "Superior Winter's Bite: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Winter_s_Bite_E.Crafted_Superior_Winter_s_Bite_E"
+},
+{
+"name": "Superior Winter's Bite: Rech/Chance for -Spd & -Rech",
+"key": "Boosts.Crafted_Superior_Winter_s_Bite_F.Crafted_Superior_Winter_s_Bite_F"
+}
+]
+},
+{
+"key": "air_burst",
+"name": "Air Burst",
+"group": "Ranged AoE Damage",
+"conv": [
+"Rarity: Uncommon",
+"Category: Ranged AoE"
+],
+"min": 10,
+"max": 50,
+"pieces": [
+{
+"name": "Air Burst: Acc/Dam",
+"key": "Boosts.Crafted_Air_Burst_A.Crafted_Air_Burst_A"
+},
+{
+"name": "Air Burst: Dam/End",
+"key": "Boosts.Crafted_Air_Burst_B.Crafted_Air_Burst_B"
+},
+{
+"name": "Air Burst: Dam/Rech",
+"key": "Boosts.Crafted_Air_Burst_C.Crafted_Air_Burst_C"
+},
+{
+"name": "Air Burst: Dam/Range",
+"key": "Boosts.Crafted_Air_Burst_D.Crafted_Air_Burst_D"
+}
+]
+},
+{
+"key": "detonation",
+"name": "Detonation",
+"group": "Ranged AoE Damage",
+"conv": [
+"Rarity: Uncommon",
+"Category: Ranged AoE"
+],
+"min": 20,
+"max": 50,
+"pieces": [
+{
+"name": "Detonation: Acc/Dam",
+"key": "Boosts.Crafted_Detonation_A.Crafted_Detonation_A"
+},
+{
+"name": "Detonation: Dam/End",
+"key": "Boosts.Crafted_Detonation_B.Crafted_Detonation_B"
+},
+{
+"name": "Detonation: Dam/Rech",
+"key": "Boosts.Crafted_Detonation_C.Crafted_Detonation_C"
+},
+{
+"name": "Detonation: Dam/Range",
+"key": "Boosts.Crafted_Detonation_D.Crafted_Detonation_D"
+},
+{
+"name": "Detonation: Acc/Dam/End",
+"key": "Boosts.Crafted_Detonation_E.Crafted_Detonation_E"
+},
+{
+"name": "Detonation: Dam/End/Range",
+"key": "Boosts.Crafted_Detonation_F.Crafted_Detonation_F"
+}
+]
+},
+{
+"key": "annihilation",
+"name": "Annihilation",
+"group": "Ranged AoE Damage",
+"conv": [
+"Rarity: Rare",
+"Category: Ranged AoE"
+],
+"min": 20,
+"max": 50,
+"pieces": [
+{
+"name": "Annihilation: Acc/Dam",
+"key": "Boosts.Crafted_Annihilation_A.Crafted_Annihilation_A"
+},
+{
+"name": "Annihilation: Dam/Rech",
+"key": "Boosts.Crafted_Annihilation_B.Crafted_Annihilation_B"
+},
+{
+"name": "Annihilation: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Annihilation_C.Crafted_Annihilation_C"
+},
+{
+"name": "Annihilation: Acc/Dam/End",
+"key": "Boosts.Crafted_Annihilation_D.Crafted_Annihilation_D"
+},
+{
+"name": "Annihilation: Acc/Dam/Rech/End",
+"key": "Boosts.Crafted_Annihilation_E.Crafted_Annihilation_E"
+},
+{
+"name": "Annihilation: Chance for -Res",
+"key": "Boosts.Crafted_Annihilation_F.Crafted_Annihilation_F"
+}
+]
+},
+{
+"key": "positron_s_blast",
+"name": "Positron's Blast",
+"group": "Ranged AoE Damage",
+"conv": [
+"Rarity: Rare",
+"Category: Ranged AoE"
+],
+"min": 20,
+"max": 50,
+"pieces": [
+{
+"name": "Positron's Blast: Acc/Dam",
+"key": "Boosts.Crafted_Positron_s_Blast_A.Crafted_Positron_s_Blast_A"
+},
+{
+"name": "Positron's Blast: Dam/End",
+"key": "Boosts.Crafted_Positron_s_Blast_B.Crafted_Positron_s_Blast_B"
+},
+{
+"name": "Positron's Blast: Dam/Rech",
+"key": "Boosts.Crafted_Positron_s_Blast_C.Crafted_Positron_s_Blast_C"
+},
+{
+"name": "Positron's Blast: Dam/Range",
+"key": "Boosts.Crafted_Positron_s_Blast_D.Crafted_Positron_s_Blast_D"
+},
+{
+"name": "Positron's Blast: Acc/Dam/End",
+"key": "Boosts.Crafted_Positron_s_Blast_E.Crafted_Positron_s_Blast_E"
+},
+{
+"name": "Positron's Blast: Chance for Energy Dam",
+"key": "Boosts.Crafted_Positron_s_Blast_F.Crafted_Positron_s_Blast_F"
+}
+]
+},
+{
+"key": "artillery",
+"name": "Artillery",
+"group": "Ranged AoE Damage",
+"conv": [
+"Rarity: Uncommon",
+"Category: Ranged AoE"
+],
+"min": 30,
+"max": 50,
+"pieces": [
+{
+"name": "Artillery: Acc/Dam",
+"key": "Boosts.Crafted_Artillery_A.Crafted_Artillery_A"
+},
+{
+"name": "Artillery: Dam/End",
+"key": "Boosts.Crafted_Artillery_B.Crafted_Artillery_B"
+},
+{
+"name": "Artillery: Dam/Rech",
+"key": "Boosts.Crafted_Artillery_C.Crafted_Artillery_C"
+},
+{
+"name": "Artillery: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Artillery_D.Crafted_Artillery_D"
+},
+{
+"name": "Artillery: Acc/Rech/Range",
+"key": "Boosts.Crafted_Artillery_E.Crafted_Artillery_E"
+},
+{
+"name": "Artillery: End/Rech/Range",
+"key": "Boosts.Crafted_Artillery_F.Crafted_Artillery_F"
+}
+]
+},
+{
+"key": "bombardment",
+"name": "Bombardment",
+"group": "Ranged AoE Damage",
+"conv": [
+"Rarity: Rare",
+"Category: Ranged AoE"
+],
+"min": 30,
+"max": 50,
+"pieces": [
+{
+"name": "Bombardment: Dam",
+"key": "Boosts.Crafted_Bombardment_A.Crafted_Bombardment_A"
+},
+{
+"name": "Bombardment: Dam/Rech",
+"key": "Boosts.Crafted_Bombardment_B.Crafted_Bombardment_B"
+},
+{
+"name": "Bombardment: Acc/End/Rech",
+"key": "Boosts.Crafted_Bombardment_C.Crafted_Bombardment_C"
+},
+{
+"name": "Bombardment: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Bombardment_D.Crafted_Bombardment_D"
+},
+{
+"name": "Bombardment: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Bombardment_E.Crafted_Bombardment_E"
+},
+{
+"name": "Bombardment: Chance for Fire Dam",
+"key": "Boosts.Crafted_Bombardment_F.Crafted_Bombardment_F"
+}
+]
+},
+{
+"key": "ragnarok",
+"name": "Ragnarok",
+"group": "Ranged AoE Damage",
+"conv": [
+"Rarity: Very Rare"
+],
+"min": 50,
+"max": 50,
+"pieces": [
+{
+"name": "Ragnarok: Dam (Superior)",
+"key": "Boosts.Crafted_Ragnarok_A.Crafted_Ragnarok_A"
+},
+{
+"name": "Ragnarok: Dam/Rech (Superior)",
+"key": "Boosts.Crafted_Ragnarok_B.Crafted_Ragnarok_B"
+},
+{
+"name": "Ragnarok: Dam/Rech/Acc (Superior)",
+"key": "Boosts.Crafted_Ragnarok_C.Crafted_Ragnarok_C"
+},
+{
+"name": "Ragnarok: Rech/Acc (Superior)",
+"key": "Boosts.Crafted_Ragnarok_D.Crafted_Ragnarok_D"
+},
+{
+"name": "Ragnarok: Dam/End (Superior)",
+"key": "Boosts.Crafted_Ragnarok_E.Crafted_Ragnarok_E"
+},
+{
+"name": "Ragnarok: Chance for Knockdown",
+"key": "Boosts.Crafted_Ragnarok_F.Crafted_Ragnarok_F"
+}
+]
+},
+{
+"key": "javelin_volley",
+"name": "Javelin Volley",
+"group": "Ranged AoE Damage",
+"conv": [
+"Rarity: PvP"
+],
+"min": 10,
+"max": 50,
+"pieces": [
+{
+"name": "Javelin Volley: Dam/Acc",
+"key": "Boosts.Crafted_Javelin_Volley_A.Crafted_Javelin_Volley_A"
+},
+{
+"name": "Javelin Volley: Dam/Rech",
+"key": "Boosts.Crafted_Javelin_Volley_B.Crafted_Javelin_Volley_B"
+},
+{
+"name": "Javelin Volley: Dam/End/Rech",
+"key": "Boosts.Crafted_Javelin_Volley_C.Crafted_Javelin_Volley_C"
+},
+{
+"name": "Javelin Volley: Acc/End/Rech",
+"key": "Boosts.Crafted_Javelin_Volley_D.Crafted_Javelin_Volley_D"
+},
+{
+"name": "Javelin Volley: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Javelin_Volley_E.Crafted_Javelin_Volley_E"
+},
+{
+"name": "Javelin Volley: Chance for Lethal Dam",
+"key": "Boosts.Crafted_Javelin_Volley_F.Crafted_Javelin_Volley_F"
+}
+]
+},
+{
+"key": "frozen_blast",
+"name": "Frozen Blast",
+"group": "Ranged AoE Damage",
+"conv": [
+"Rarity: Winter Pack Series"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Frozen Blast: Acc/Dam",
+"key": "Boosts.Crafted_Frozen_Blast_A.Crafted_Frozen_Blast_A"
+},
+{
+"name": "Frozen Blast: Dam/End",
+"key": "Boosts.Crafted_Frozen_Blast_B.Crafted_Frozen_Blast_B"
+},
+{
+"name": "Frozen Blast: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Frozen_Blast_C.Crafted_Frozen_Blast_C"
+},
+{
+"name": "Frozen Blast: Acc/Dam/End",
+"key": "Boosts.Crafted_Frozen_Blast_D.Crafted_Frozen_Blast_D"
+},
+{
+"name": "Frozen Blast: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Frozen_Blast_E.Crafted_Frozen_Blast_E"
+},
+{
+"name": "Frozen Blast: Rech/Chance for Immobilize",
+"key": "Boosts.Crafted_Frozen_Blast_F.Crafted_Frozen_Blast_F"
+}
+]
+},
+{
+"key": "superior_frozen_blast",
+"name": "Superior Frozen Blast",
+"group": "Ranged AoE Damage",
+"conv": [
+"Rarity: Superior Winter Pack Series"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Frozen Blast: Acc/Dam",
+"key": "Boosts.Crafted_Superior_Frozen_Blast_A.Crafted_Superior_Frozen_Blast_A"
+},
+{
+"name": "Superior Frozen Blast: Dam/End",
+"key": "Boosts.Crafted_Superior_Frozen_Blast_B.Crafted_Superior_Frozen_Blast_B"
+},
+{
+"name": "Superior Frozen Blast: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Superior_Frozen_Blast_C.Crafted_Superior_Frozen_Blast_C"
+},
+{
+"name": "Superior Frozen Blast: Acc/Dam/End",
+"key": "Boosts.Crafted_Superior_Frozen_Blast_D.Crafted_Superior_Frozen_Blast_D"
+},
+{
+"name": "Superior Frozen Blast: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Frozen_Blast_E.Crafted_Superior_Frozen_Blast_E"
+},
+{
+"name": "Superior Frozen Blast: Rech/Chance for Immobilize",
+"key": "Boosts.Crafted_Superior_Frozen_Blast_F.Crafted_Superior_Frozen_Blast_F"
+}
+]
+},
+{
+"key": "call_to_arms",
+"name": "Call to Arms",
+"group": "Recharge Intensive Pets",
+"conv": [
+"Rarity: Rare",
+"Category: Recharge Intensive Pets"
+],
+"min": 10,
+"max": 30,
+"pieces": [
+{
+"name": "Call to Arms: Acc/Rech",
+"key": "Boosts.Crafted_Call_to_Arms_A.Crafted_Call_to_Arms_A"
+},
+{
+"name": "Call to Arms: Acc/Dam",
+"key": "Boosts.Crafted_Call_to_Arms_B.Crafted_Call_to_Arms_B"
+},
+{
+"name": "Call to Arms: Dam/End",
+"key": "Boosts.Crafted_Call_to_Arms_C.Crafted_Call_to_Arms_C"
+},
+{
+"name": "Call to Arms: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Call_to_Arms_D.Crafted_Call_to_Arms_D"
+},
+{
+"name": "Call to Arms: End/Dam/Rech",
+"key": "Boosts.Crafted_Call_to_Arms_E.Crafted_Call_to_Arms_E"
+},
+{
+"name": "Call to Arms: Defense Bonus Aura for Pets",
+"key": "Boosts.Crafted_Call_to_Arms_F.Crafted_Call_to_Arms_F"
+}
+]
+},
+{
+"key": "expedient_reinforcement",
+"name": "Expedient Reinforcement",
+"group": "Recharge Intensive Pets",
+"conv": [
+"Rarity: Rare",
+"Category: Recharge Intensive Pets"
+],
+"min": 30,
+"max": 50,
+"pieces": [
+{
+"name": "Expedient Reinforcement: Acc/Rech",
+"key": "Boosts.Crafted_Expedient_Reinforcement_A.Crafted_Expedient_Reinforcement_A"
+},
+{
+"name": "Expedient Reinforcement: Acc/Dam",
+"key": "Boosts.Crafted_Expedient_Reinforcement_B.Crafted_Expedient_Reinforcement_B"
+},
+{
+"name": "Expedient Reinforcement: Dam/End",
+"key": "Boosts.Crafted_Expedient_Reinforcement_C.Crafted_Expedient_Reinforcement_C"
+},
+{
+"name": "Expedient Reinforcement: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Expedient_Reinforcement_D.Crafted_Expedient_Reinforcement_D"
+},
+{
+"name": "Expedient Reinforcement: End/Dam/Rech",
+"key": "Boosts.Crafted_Expedient_Reinforcement_E.Crafted_Expedient_Reinforcement_E"
+},
+{
+"name": "Expedient Reinforcement: Resist Bonus Aura for Pets",
+"key": "Boosts.Crafted_Expedient_Reinforcement_F.Crafted_Expedient_Reinforcement_F"
+}
+]
+},
+{
+"key": "exploit_weakness",
+"name": "Exploit Weakness",
+"group": "Sniper Attacks",
+"conv": [
+"Rarity: Uncommon",
+"Category: Sniper"
+],
+"min": 10,
+"max": 50,
+"pieces": [
+{
+"name": "Exploit Weakness: Acc/Dam",
+"key": "Boosts.Crafted_Exploit_Weakness_A.Crafted_Exploit_Weakness_A"
+},
+{
+"name": "Exploit Weakness: Dam/End",
+"key": "Boosts.Crafted_Exploit_Weakness_B.Crafted_Exploit_Weakness_B"
+},
+{
+"name": "Exploit Weakness: Dam/Range",
+"key": "Boosts.Crafted_Exploit_Weakness_C.Crafted_Exploit_Weakness_C"
+},
+{
+"name": "Exploit Weakness: Dam/Rech",
+"key": "Boosts.Crafted_Exploit_Weakness_D.Crafted_Exploit_Weakness_D"
+}
+]
+},
+{
+"key": "calibrated_accuracy",
+"name": "Calibrated Accuracy",
+"group": "Sniper Attacks",
+"conv": [
+"Rarity: Uncommon",
+"Category: Sniper"
+],
+"min": 20,
+"max": 50,
+"pieces": [
+{
+"name": "Calibrated Accuracy: Acc/Dam",
+"key": "Boosts.Crafted_Calibrated_Accuracy_A.Crafted_Calibrated_Accuracy_A"
+},
+{
+"name": "Calibrated Accuracy: Acc/End",
+"key": "Boosts.Crafted_Calibrated_Accuracy_B.Crafted_Calibrated_Accuracy_B"
+},
+{
+"name": "Calibrated Accuracy: Acc/Int",
+"key": "Boosts.Crafted_Calibrated_Accuracy_C.Crafted_Calibrated_Accuracy_C"
+},
+{
+"name": "Calibrated Accuracy: Acc/Range",
+"key": "Boosts.Crafted_Calibrated_Accuracy_D.Crafted_Calibrated_Accuracy_D"
+},
+{
+"name": "Calibrated Accuracy: Acc/Rech",
+"key": "Boosts.Crafted_Calibrated_Accuracy_E.Crafted_Calibrated_Accuracy_E"
+},
+{
+"name": "Calibrated Accuracy: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Calibrated_Accuracy_F.Crafted_Calibrated_Accuracy_F"
+}
+]
+},
+{
+"key": "executioner_s_contract",
+"name": "Executioner's Contract",
+"group": "Sniper Attacks",
+"conv": [
+"Rarity: Rare",
+"Category: Sniper"
+],
+"min": 20,
+"max": 50,
+"pieces": [
+{
+"name": "Executioner's Contract: Acc/Dam",
+"key": "Boosts.Crafted_Executioner_s_Contract_A.Crafted_Executioner_s_Contract_A"
+},
+{
+"name": "Executioner's Contract: Dam/End",
+"key": "Boosts.Crafted_Executioner_s_Contract_B.Crafted_Executioner_s_Contract_B"
+},
+{
+"name": "Executioner's Contract: Dam/Int",
+"key": "Boosts.Crafted_Executioner_s_Contract_C.Crafted_Executioner_s_Contract_C"
+},
+{
+"name": "Executioner's Contract: Dam/Range",
+"key": "Boosts.Crafted_Executioner_s_Contract_D.Crafted_Executioner_s_Contract_D"
+},
+{
+"name": "Executioner's Contract: Dam/Rech",
+"key": "Boosts.Crafted_Executioner_s_Contract_E.Crafted_Executioner_s_Contract_E"
+},
+{
+"name": "Executioner's Contract: Chance for Stun",
+"key": "Boosts.Crafted_Executioner_s_Contract_F.Crafted_Executioner_s_Contract_F"
+}
+]
+},
+{
+"key": "extreme_measures",
+"name": "Extreme Measures",
+"group": "Sniper Attacks",
+"conv": [
+"Rarity: Uncommon",
+"Category: Sniper"
+],
+"min": 35,
+"max": 50,
+"pieces": [
+{
+"name": "Extreme Measures: Acc/Dam",
+"key": "Boosts.Crafted_Extreme_Measures_A.Crafted_Extreme_Measures_A"
+},
+{
+"name": "Extreme Measures: Dam/End",
+"key": "Boosts.Crafted_Extreme_Measures_B.Crafted_Extreme_Measures_B"
+},
+{
+"name": "Extreme Measures: Acc/Int/Range",
+"key": "Boosts.Crafted_Extreme_Measures_C.Crafted_Extreme_Measures_C"
+},
+{
+"name": "Extreme Measures: Dam/Int/Rech",
+"key": "Boosts.Crafted_Extreme_Measures_D.Crafted_Extreme_Measures_D"
+},
+{
+"name": "Extreme Measures: Dam/End/Rech",
+"key": "Boosts.Crafted_Extreme_Measures_E.Crafted_Extreme_Measures_E"
+},
+{
+"name": "Extreme Measures: Acc/Range/Rech",
+"key": "Boosts.Crafted_Extreme_Measures_F.Crafted_Extreme_Measures_F"
+}
+]
+},
+{
+"key": "sting_of_the_manticore",
+"name": "Sting of the Manticore",
+"group": "Sniper Attacks",
+"conv": [
+"Rarity: Rare",
+"Category: Sniper"
+],
+"min": 35,
+"max": 50,
+"pieces": [
+{
+"name": "Sting of the Manticore: Acc/Dam",
+"key": "Boosts.Crafted_Sting_of_the_Manticore_A.Crafted_Sting_of_the_Manticore_A"
+},
+{
+"name": "Sting of the Manticore: Dam/End",
+"key": "Boosts.Crafted_Sting_of_the_Manticore_B.Crafted_Sting_of_the_Manticore_B"
+},
+{
+"name": "Sting of the Manticore: Acc/Int/Range",
+"key": "Boosts.Crafted_Sting_of_the_Manticore_C.Crafted_Sting_of_the_Manticore_C"
+},
+{
+"name": "Sting of the Manticore: Dam/Int/Rech",
+"key": "Boosts.Crafted_Sting_of_the_Manticore_D.Crafted_Sting_of_the_Manticore_D"
+},
+{
+"name": "Sting of the Manticore: Dam/End/Rech",
+"key": "Boosts.Crafted_Sting_of_the_Manticore_E.Crafted_Sting_of_the_Manticore_E"
+},
+{
+"name": "Sting of the Manticore: Chance for Toxic Dam",
+"key": "Boosts.Crafted_Sting_of_the_Manticore_F.Crafted_Sting_of_the_Manticore_F"
+}
+]
+},
+{
+"key": "experienced_marksman",
+"name": "Experienced Marksman",
+"group": "Sniper Attacks",
+"conv": [
+"Rarity: PvP"
+],
+"min": 10,
+"max": 50,
+"pieces": [
+{
+"name": "Experienced Marksman: Acc/Dam",
+"key": "Boosts.Crafted_Experienced_Marksman_A.Crafted_Experienced_Marksman_A"
+},
+{
+"name": "Experienced Marksman: Dam/Rech",
+"key": "Boosts.Crafted_Experienced_Marksman_B.Crafted_Experienced_Marksman_B"
+},
+{
+"name": "Experienced Marksman: Dam/End/Int",
+"key": "Boosts.Crafted_Experienced_Marksman_C.Crafted_Experienced_Marksman_C"
+},
+{
+"name": "Experienced Marksman: Acc/End/Rech",
+"key": "Boosts.Crafted_Experienced_Marksman_D.Crafted_Experienced_Marksman_D"
+},
+{
+"name": "Experienced Marksman: Dam/Int/Range/Rech",
+"key": "Boosts.Crafted_Experienced_Marksman_E.Crafted_Experienced_Marksman_E"
+},
+{
+"name": "Experienced Marksman: Range/Fast Snipe",
+"key": "Boosts.Crafted_Experienced_Marksman_F.Crafted_Experienced_Marksman_F"
+}
+]
+},
+{
+"key": "cupid_s_crush",
+"name": "Cupid's Crush",
+"group": "Universal Damage",
+"conv": [
+"Category: Universal Damage"
+],
+"min": 10,
+"max": 50,
+"pieces": [
+{
+"name": "Cupid's Crush: Dam/Rech",
+"key": "Boosts.Crafted_Cupid_s_Crush_A.Crafted_Cupid_s_Crush_A"
+},
+{
+"name": "Cupid's Crush: End/Rech",
+"key": "Boosts.Crafted_Cupid_s_Crush_B.Crafted_Cupid_s_Crush_B"
+},
+{
+"name": "Cupid's Crush: Acc/Dam/End",
+"key": "Boosts.Crafted_Cupid_s_Crush_C.Crafted_Cupid_s_Crush_C"
+},
+{
+"name": "Cupid's Crush: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Cupid_s_Crush_D.Crafted_Cupid_s_Crush_D"
+},
+{
+"name": "Cupid's Crush: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Cupid_s_Crush_E.Crafted_Cupid_s_Crush_E"
+},
+{
+"name": "Cupid's Crush: Dam/Chance for Confuse",
+"key": "Boosts.Crafted_Cupid_s_Crush_F.Crafted_Cupid_s_Crush_F"
+}
+]
+},
+{
+"key": "overwhelming_force",
+"name": "Overwhelming Force",
+"group": "Universal Damage",
+"conv": [
+"Category: Universal Damage"
+],
+"min": 10,
+"max": 50,
+"pieces": [
+{
+"name": "Overwhelming Force: Acc/Dam",
+"key": "Boosts.Crafted_Overwhelming_Force_A.Crafted_Overwhelming_Force_A"
+},
+{
+"name": "Overwhelming Force: End/Rech",
+"key": "Boosts.Crafted_Overwhelming_Force_B.Crafted_Overwhelming_Force_B"
+},
+{
+"name": "Overwhelming Force: Acc/Dam/End",
+"key": "Boosts.Crafted_Overwhelming_Force_C.Crafted_Overwhelming_Force_C"
+},
+{
+"name": "Overwhelming Force: Dam/End/Rech",
+"key": "Boosts.Crafted_Overwhelming_Force_D.Crafted_Overwhelming_Force_D"
+},
+{
+"name": "Overwhelming Force: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Overwhelming_Force_E.Crafted_Overwhelming_Force_E"
+},
+{
+"name": "Overwhelming Force: Dam/Chance for Knockdown/Knockback to Knockdown",
+"key": "Boosts.Crafted_Overwhelming_Force_F.Crafted_Overwhelming_Force_F"
+}
+]
+},
+{
+"key": "blaster_s_wrath",
+"name": "Blaster's Wrath",
+"group": "Blaster",
+"conv": [
+"Rarity: Archetype",
+"Category: Blaster"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Blaster's Wrath: Acc/Dam",
+"key": "Boosts.Crafted_Blaster_s_Wrath_A.Crafted_Blaster_s_Wrath_A"
+},
+{
+"name": "Blaster's Wrath: Dam/Rech",
+"key": "Boosts.Crafted_Blaster_s_Wrath_B.Crafted_Blaster_s_Wrath_B"
+},
+{
+"name": "Blaster's Wrath: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Blaster_s_Wrath_C.Crafted_Blaster_s_Wrath_C"
+},
+{
+"name": "Blaster's Wrath: Acc/Dam/End",
+"key": "Boosts.Crafted_Blaster_s_Wrath_D.Crafted_Blaster_s_Wrath_D"
+},
+{
+"name": "Blaster's Wrath: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Blaster_s_Wrath_E.Crafted_Blaster_s_Wrath_E"
+},
+{
+"name": "Blaster's Wrath: Rech/Chance for Fire Damage",
+"key": "Boosts.Crafted_Blaster_s_Wrath_F.Crafted_Blaster_s_Wrath_F"
+}
+]
+},
+{
+"key": "superior_blaster_s_wrath",
+"name": "Superior Blaster's Wrath",
+"group": "Blaster",
+"conv": [
+"Rarity: Superior Archetype",
+"Category: Superior Blaster"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Blaster's Wrath: Acc/Dam",
+"key": "Boosts.Crafted_Superior_Blaster_s_Wrath_A.Crafted_Superior_Blaster_s_Wrath_A"
+},
+{
+"name": "Superior Blaster's Wrath: Dam/Rech",
+"key": "Boosts.Crafted_Superior_Blaster_s_Wrath_B.Crafted_Superior_Blaster_s_Wrath_B"
+},
+{
+"name": "Superior Blaster's Wrath: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Superior_Blaster_s_Wrath_C.Crafted_Superior_Blaster_s_Wrath_C"
+},
+{
+"name": "Superior Blaster's Wrath: Acc/Dam/End",
+"key": "Boosts.Crafted_Superior_Blaster_s_Wrath_D.Crafted_Superior_Blaster_s_Wrath_D"
+},
+{
+"name": "Superior Blaster's Wrath: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Blaster_s_Wrath_E.Crafted_Superior_Blaster_s_Wrath_E"
+},
+{
+"name": "Superior Blaster's Wrath: Rech/Chance for Fire Damage",
+"key": "Boosts.Crafted_Superior_Blaster_s_Wrath_F.Crafted_Superior_Blaster_s_Wrath_F"
+}
+]
+},
+{
+"key": "defiant_barrage",
+"name": "Defiant Barrage",
+"group": "Blaster",
+"conv": [
+"Rarity: Archetype",
+"Category: Blaster"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Defiant Barrage: Acc/Dam",
+"key": "Boosts.Crafted_Defiant_Barrage_A.Crafted_Defiant_Barrage_A"
+},
+{
+"name": "Defiant Barrage: Dam/Rech",
+"key": "Boosts.Crafted_Defiant_Barrage_B.Crafted_Defiant_Barrage_B"
+},
+{
+"name": "Defiant Barrage: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Defiant_Barrage_C.Crafted_Defiant_Barrage_C"
+},
+{
+"name": "Defiant Barrage: Acc/Dam/End",
+"key": "Boosts.Crafted_Defiant_Barrage_D.Crafted_Defiant_Barrage_D"
+},
+{
+"name": "Defiant Barrage: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Defiant_Barrage_E.Crafted_Defiant_Barrage_E"
+},
+{
+"name": "Defiant Barrage: Rech/Chance for +Status Protection",
+"key": "Boosts.Crafted_Defiant_Barrage_F.Crafted_Defiant_Barrage_F"
+}
+]
+},
+{
+"key": "superior_defiant_barrage",
+"name": "Superior Defiant Barrage",
+"group": "Blaster",
+"conv": [
+"Rarity: Superior Archetype",
+"Category: Superior Blaster"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Defiant Barrage: Acc/Dam",
+"key": "Boosts.Crafted_Superior_Defiant_Barrage_A.Crafted_Superior_Defiant_Barrage_A"
+},
+{
+"name": "Superior Defiant Barrage: Dam/Rech",
+"key": "Boosts.Crafted_Superior_Defiant_Barrage_B.Crafted_Superior_Defiant_Barrage_B"
+},
+{
+"name": "Superior Defiant Barrage: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Superior_Defiant_Barrage_C.Crafted_Superior_Defiant_Barrage_C"
+},
+{
+"name": "Superior Defiant Barrage: Acc/Dam/End",
+"key": "Boosts.Crafted_Superior_Defiant_Barrage_D.Crafted_Superior_Defiant_Barrage_D"
+},
+{
+"name": "Superior Defiant Barrage: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Defiant_Barrage_E.Crafted_Superior_Defiant_Barrage_E"
+},
+{
+"name": "Superior Defiant Barrage: Rech/Chance for +Status Protection",
+"key": "Boosts.Crafted_Superior_Defiant_Barrage_F.Crafted_Superior_Defiant_Barrage_F"
+}
+]
+},
+{
+"key": "brute_s_fury",
+"name": "Brute's Fury",
+"group": "Brute",
+"conv": [
+"Rarity: Archetype",
+"Category: Brute"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Brute's Fury: Acc/Dam",
+"key": "Boosts.Crafted_Brute_s_Fury_A.Crafted_Brute_s_Fury_A"
+},
+{
+"name": "Brute's Fury: Dam/Rech",
+"key": "Boosts.Crafted_Brute_s_Fury_B.Crafted_Brute_s_Fury_B"
+},
+{
+"name": "Brute's Fury: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Brute_s_Fury_C.Crafted_Brute_s_Fury_C"
+},
+{
+"name": "Brute's Fury: Dam/End/Rech",
+"key": "Boosts.Crafted_Brute_s_Fury_D.Crafted_Brute_s_Fury_D"
+},
+{
+"name": "Brute's Fury: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Brute_s_Fury_E.Crafted_Brute_s_Fury_E"
+},
+{
+"name": "Brute's Fury: Rech/Fury Bonus",
+"key": "Boosts.Crafted_Brute_s_Fury_F.Crafted_Brute_s_Fury_F"
+}
+]
+},
+{
+"key": "superior_brute_s_fury",
+"name": "Superior Brute's Fury",
+"group": "Brute",
+"conv": [
+"Rarity: Superior Archetype",
+"Category: Superior Brute"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Brute's Fury: Acc/Dam",
+"key": "Boosts.Crafted_Superior_Brute_s_Fury_A.Crafted_Superior_Brute_s_Fury_A"
+},
+{
+"name": "Superior Brute's Fury: Dam/Rech",
+"key": "Boosts.Crafted_Superior_Brute_s_Fury_B.Crafted_Superior_Brute_s_Fury_B"
+},
+{
+"name": "Superior Brute's Fury: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Superior_Brute_s_Fury_C.Crafted_Superior_Brute_s_Fury_C"
+},
+{
+"name": "Superior Brute's Fury: Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Brute_s_Fury_D.Crafted_Superior_Brute_s_Fury_D"
+},
+{
+"name": "Superior Brute's Fury: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Brute_s_Fury_E.Crafted_Superior_Brute_s_Fury_E"
+},
+{
+"name": "Superior Brute's Fury: Rech/Fury Bonus",
+"key": "Boosts.Crafted_Superior_Brute_s_Fury_F.Crafted_Superior_Brute_s_Fury_F"
+}
+]
+},
+{
+"key": "unrelenting_fury",
+"name": "Unrelenting Fury",
+"group": "Brute",
+"conv": [
+"Rarity: Archetype",
+"Category: Brute"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Unrelenting Fury: Acc/Dam",
+"key": "Boosts.Crafted_Unrelenting_Fury_A.Crafted_Unrelenting_Fury_A"
+},
+{
+"name": "Unrelenting Fury: Dam/Rech",
+"key": "Boosts.Crafted_Unrelenting_Fury_B.Crafted_Unrelenting_Fury_B"
+},
+{
+"name": "Unrelenting Fury: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Unrelenting_Fury_C.Crafted_Unrelenting_Fury_C"
+},
+{
+"name": "Unrelenting Fury: Dam/End/Rech",
+"key": "Boosts.Crafted_Unrelenting_Fury_D.Crafted_Unrelenting_Fury_D"
+},
+{
+"name": "Unrelenting Fury: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Unrelenting_Fury_E.Crafted_Unrelenting_Fury_E"
+},
+{
+"name": "Unrelenting Fury: Rech/Chance for +Regen/+End Discount",
+"key": "Boosts.Crafted_Unrelenting_Fury_F.Crafted_Unrelenting_Fury_F"
+}
+]
+},
+{
+"key": "superior_unrelenting_fury",
+"name": "Superior Unrelenting Fury",
+"group": "Brute",
+"conv": [
+"Rarity: Superior Archetype",
+"Category: Superior Brute"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Unrelenting Fury: Acc/Dam",
+"key": "Boosts.Crafted_Superior_Unrelenting_Fury_A.Crafted_Superior_Unrelenting_Fury_A"
+},
+{
+"name": "Superior Unrelenting Fury: Dam/Rech",
+"key": "Boosts.Crafted_Superior_Unrelenting_Fury_B.Crafted_Superior_Unrelenting_Fury_B"
+},
+{
+"name": "Superior Unrelenting Fury: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Superior_Unrelenting_Fury_C.Crafted_Superior_Unrelenting_Fury_C"
+},
+{
+"name": "Superior Unrelenting Fury: Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Unrelenting_Fury_D.Crafted_Superior_Unrelenting_Fury_D"
+},
+{
+"name": "Superior Unrelenting Fury: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Unrelenting_Fury_E.Crafted_Superior_Unrelenting_Fury_E"
+},
+{
+"name": "Superior Unrelenting Fury: Rech/Chance for +Regen/+End Discount",
+"key": "Boosts.Crafted_Superior_Unrelenting_Fury_F.Crafted_Superior_Unrelenting_Fury_F"
+}
+]
+},
+{
+"key": "will_of_the_controller",
+"name": "Will of the Controller",
+"group": "Controller",
+"conv": [
+"Rarity: Archetype",
+"Category: Controller"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Will of the Controller: Acc/Control",
+"key": "Boosts.Crafted_Will_of_the_Controller_A.Crafted_Will_of_the_Controller_A"
+},
+{
+"name": "Will of the Controller: Control/Rech",
+"key": "Boosts.Crafted_Will_of_the_Controller_B.Crafted_Will_of_the_Controller_B"
+},
+{
+"name": "Will of the Controller: End/Rech",
+"key": "Boosts.Crafted_Will_of_the_Controller_C.Crafted_Will_of_the_Controller_C"
+},
+{
+"name": "Will of the Controller: Acc/Control/End",
+"key": "Boosts.Crafted_Will_of_the_Controller_D.Crafted_Will_of_the_Controller_D"
+},
+{
+"name": "Will of the Controller: Acc/Control/End/Rech",
+"key": "Boosts.Crafted_Will_of_the_Controller_E.Crafted_Will_of_the_Controller_E"
+},
+{
+"name": "Will of the Controller: Rech/Chance for Psionic Damage",
+"key": "Boosts.Crafted_Will_of_the_Controller_F.Crafted_Will_of_the_Controller_F"
+}
+]
+},
+{
+"key": "superior_will_of_the_controller",
+"name": "Superior Will of the Controller",
+"group": "Controller",
+"conv": [
+"Rarity: Superior Archetype",
+"Category: Superior Controller"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Will of the Controller: Acc/Control",
+"key": "Boosts.Crafted_Superior_Will_of_the_Controller_A.Crafted_Superior_Will_of_the_Controller_A"
+},
+{
+"name": "Superior Will of the Controller: Control/Rech",
+"key": "Boosts.Crafted_Superior_Will_of_the_Controller_B.Crafted_Superior_Will_of_the_Controller_B"
+},
+{
+"name": "Superior Will of the Controller: End/Rech",
+"key": "Boosts.Crafted_Superior_Will_of_the_Controller_C.Crafted_Superior_Will_of_the_Controller_C"
+},
+{
+"name": "Superior Will of the Controller: Acc/Control/End",
+"key": "Boosts.Crafted_Superior_Will_of_the_Controller_D.Crafted_Superior_Will_of_the_Controller_D"
+},
+{
+"name": "Superior Will of the Controller: Acc/Control/End/Rech",
+"key": "Boosts.Crafted_Superior_Will_of_the_Controller_E.Crafted_Superior_Will_of_the_Controller_E"
+},
+{
+"name": "Superior Will of the Controller: Rech/Chance for Psionic Damage",
+"key": "Boosts.Crafted_Superior_Will_of_the_Controller_F.Crafted_Superior_Will_of_the_Controller_F"
+}
+]
+},
+{
+"key": "overpowering_presence",
+"name": "Overpowering Presence",
+"group": "Controller",
+"conv": [
+"Rarity: Archetype",
+"Category: Controller"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Overpowering Presence: Acc/Control",
+"key": "Boosts.Crafted_Overpowering_Presence_A.Crafted_Overpowering_Presence_A"
+},
+{
+"name": "Overpowering Presence: Control/Rech",
+"key": "Boosts.Crafted_Overpowering_Presence_B.Crafted_Overpowering_Presence_B"
+},
+{
+"name": "Overpowering Presence: End/Rech",
+"key": "Boosts.Crafted_Overpowering_Presence_C.Crafted_Overpowering_Presence_C"
+},
+{
+"name": "Overpowering Presence: Acc/Control/End",
+"key": "Boosts.Crafted_Overpowering_Presence_D.Crafted_Overpowering_Presence_D"
+},
+{
+"name": "Overpowering Presence: Acc/Control/End/Rech",
+"key": "Boosts.Crafted_Overpowering_Presence_E.Crafted_Overpowering_Presence_E"
+},
+{
+"name": "Overpowering Presence: Rech/Chance for Energy Font",
+"key": "Boosts.Crafted_Overpowering_Presence_F.Crafted_Overpowering_Presence_F"
+}
+]
+},
+{
+"key": "superior_overpowering_presence",
+"name": "Superior Overpowering Presence",
+"group": "Controller",
+"conv": [
+"Rarity: Superior Archetype",
+"Category: Superior Controller"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Overpowering Presence: Acc/Control",
+"key": "Boosts.Crafted_Superior_Overpowering_Presence_A.Crafted_Superior_Overpowering_Presence_A"
+},
+{
+"name": "Superior Overpowering Presence: Control/Rech",
+"key": "Boosts.Crafted_Superior_Overpowering_Presence_B.Crafted_Superior_Overpowering_Presence_B"
+},
+{
+"name": "Superior Overpowering Presence: End/Rech",
+"key": "Boosts.Crafted_Superior_Overpowering_Presence_C.Crafted_Superior_Overpowering_Presence_C"
+},
+{
+"name": "Superior Overpowering Presence: Acc/Control/End",
+"key": "Boosts.Crafted_Superior_Overpowering_Presence_D.Crafted_Superior_Overpowering_Presence_D"
+},
+{
+"name": "Superior Overpowering Presence: Acc/Control/End/Rech",
+"key": "Boosts.Crafted_Superior_Overpowering_Presence_E.Crafted_Superior_Overpowering_Presence_E"
+},
+{
+"name": "Superior Overpowering Presence: Rech/Chance for Energy Font",
+"key": "Boosts.Crafted_Superior_Overpowering_Presence_F.Crafted_Superior_Overpowering_Presence_F"
+}
+]
+},
+{
+"key": "malice_of_the_corruptor",
+"name": "Malice of the Corruptor",
+"group": "Corruptor",
+"conv": [
+"Rarity: Archetype",
+"Category: Corruptor"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Malice of the Corruptor: Acc/Dam",
+"key": "Boosts.Crafted_Malice_of_the_Corruptor_A.Crafted_Malice_of_the_Corruptor_A"
+},
+{
+"name": "Malice of the Corruptor: Dam/Rech",
+"key": "Boosts.Crafted_Malice_of_the_Corruptor_B.Crafted_Malice_of_the_Corruptor_B"
+},
+{
+"name": "Malice of the Corruptor: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Malice_of_the_Corruptor_C.Crafted_Malice_of_the_Corruptor_C"
+},
+{
+"name": "Malice of the Corruptor: Dam/End/Rech",
+"key": "Boosts.Crafted_Malice_of_the_Corruptor_D.Crafted_Malice_of_the_Corruptor_D"
+},
+{
+"name": "Malice of the Corruptor: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Malice_of_the_Corruptor_E.Crafted_Malice_of_the_Corruptor_E"
+},
+{
+"name": "Malice of the Corruptor: Rech/Chance for Neg Energy Damage",
+"key": "Boosts.Crafted_Malice_of_the_Corruptor_F.Crafted_Malice_of_the_Corruptor_F"
+}
+]
+},
+{
+"key": "superior_malice_of_the_corruptor",
+"name": "Superior Malice of the Corruptor",
+"group": "Corruptor",
+"conv": [
+"Rarity: Superior Archetype",
+"Category: Superior Corruptor"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Malice of the Corruptor: Acc/Dam",
+"key": "Boosts.Crafted_Superior_Malice_of_the_Corruptor_A.Crafted_Superior_Malice_of_the_Corruptor_A"
+},
+{
+"name": "Superior Malice of the Corruptor: Dam/Rech",
+"key": "Boosts.Crafted_Superior_Malice_of_the_Corruptor_B.Crafted_Superior_Malice_of_the_Corruptor_B"
+},
+{
+"name": "Superior Malice of the Corruptor: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Superior_Malice_of_the_Corruptor_C.Crafted_Superior_Malice_of_the_Corruptor_C"
+},
+{
+"name": "Superior Malice of the Corruptor: Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Malice_of_the_Corruptor_D.Crafted_Superior_Malice_of_the_Corruptor_D"
+},
+{
+"name": "Superior Malice of the Corruptor: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Malice_of_the_Corruptor_E.Crafted_Superior_Malice_of_the_Corruptor_E"
+},
+{
+"name": "Superior Malice of the Corruptor: Rech/Chance for Neg Energy Damage",
+"key": "Boosts.Crafted_Superior_Malice_of_the_Corruptor_F.Crafted_Superior_Malice_of_the_Corruptor_F"
+}
+]
+},
+{
+"key": "scourging_blast",
+"name": "Scourging Blast",
+"group": "Corruptor",
+"conv": [
+"Rarity: Archetype",
+"Category: Corruptor"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Scourging Blast: Acc/Dam",
+"key": "Boosts.Crafted_Scourging_Blast_A.Crafted_Scourging_Blast_A"
+},
+{
+"name": "Scourging Blast: Dam/Rech",
+"key": "Boosts.Crafted_Scourging_Blast_B.Crafted_Scourging_Blast_B"
+},
+{
+"name": "Scourging Blast: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Scourging_Blast_C.Crafted_Scourging_Blast_C"
+},
+{
+"name": "Scourging Blast: Dam/End/Rech",
+"key": "Boosts.Crafted_Scourging_Blast_D.Crafted_Scourging_Blast_D"
+},
+{
+"name": "Scourging Blast: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Scourging_Blast_E.Crafted_Scourging_Blast_E"
+},
+{
+"name": "Scourging Blast: Rech/Chance for Minor PBAoE +End, +Health",
+"key": "Boosts.Crafted_Scourging_Blast_F.Crafted_Scourging_Blast_F"
+}
+]
+},
+{
+"key": "superior_scourging_blast",
+"name": "Superior Scourging Blast",
+"group": "Corruptor",
+"conv": [
+"Rarity: Superior Archetype",
+"Category: Superior Corruptor"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Scourging Blast: Acc/Dam",
+"key": "Boosts.Crafted_Superior_Scourging_Blast_A.Crafted_Superior_Scourging_Blast_A"
+},
+{
+"name": "Superior Scourging Blast: Dam/Rech",
+"key": "Boosts.Crafted_Superior_Scourging_Blast_B.Crafted_Superior_Scourging_Blast_B"
+},
+{
+"name": "Superior Scourging Blast: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Superior_Scourging_Blast_C.Crafted_Superior_Scourging_Blast_C"
+},
+{
+"name": "Superior Scourging Blast: Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Scourging_Blast_D.Crafted_Superior_Scourging_Blast_D"
+},
+{
+"name": "Superior Scourging Blast: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Scourging_Blast_E.Crafted_Superior_Scourging_Blast_E"
+},
+{
+"name": "Superior Scourging Blast: Rech/Chance for Minor PBAoE +End, +Health",
+"key": "Boosts.Crafted_Superior_Scourging_Blast_F.Crafted_Superior_Scourging_Blast_F"
+}
+]
+},
+{
+"key": "defender_s_bastion",
+"name": "Defender's Bastion",
+"group": "Defender",
+"conv": [
+"Rarity: Archetype",
+"Category: Defender"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Defender's Bastion: Acc/Dam",
+"key": "Boosts.Crafted_Defender_s_Bastion_A.Crafted_Defender_s_Bastion_A"
+},
+{
+"name": "Defender's Bastion: Dam/Rech",
+"key": "Boosts.Crafted_Defender_s_Bastion_B.Crafted_Defender_s_Bastion_B"
+},
+{
+"name": "Defender's Bastion: Dam/End/Rech",
+"key": "Boosts.Crafted_Defender_s_Bastion_C.Crafted_Defender_s_Bastion_C"
+},
+{
+"name": "Defender's Bastion: Acc/Dam/End",
+"key": "Boosts.Crafted_Defender_s_Bastion_D.Crafted_Defender_s_Bastion_D"
+},
+{
+"name": "Defender's Bastion: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Defender_s_Bastion_E.Crafted_Defender_s_Bastion_E"
+},
+{
+"name": "Defender's Bastion: Rech/Chance for Minor PBAoE Heal",
+"key": "Boosts.Crafted_Defender_s_Bastion_F.Crafted_Defender_s_Bastion_F"
+}
+]
+},
+{
+"key": "superior_defender_s_bastion",
+"name": "Superior Defender's Bastion",
+"group": "Defender",
+"conv": [
+"Rarity: Superior Archetype",
+"Category: Superior Defender"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Defender's Bastion: Acc/Dam",
+"key": "Boosts.Crafted_Superior_Defender_s_Bastion_A.Crafted_Superior_Defender_s_Bastion_A"
+},
+{
+"name": "Superior Defender's Bastion: Dam/Rech",
+"key": "Boosts.Crafted_Superior_Defender_s_Bastion_B.Crafted_Superior_Defender_s_Bastion_B"
+},
+{
+"name": "Superior Defender's Bastion: Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Defender_s_Bastion_C.Crafted_Superior_Defender_s_Bastion_C"
+},
+{
+"name": "Superior Defender's Bastion: Acc/Dam/End",
+"key": "Boosts.Crafted_Superior_Defender_s_Bastion_D.Crafted_Superior_Defender_s_Bastion_D"
+},
+{
+"name": "Superior Defender's Bastion: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Defender_s_Bastion_E.Crafted_Superior_Defender_s_Bastion_E"
+},
+{
+"name": "Superior Defender's Bastion: Rech/Chance for Minor PBAoE Heal",
+"key": "Boosts.Crafted_Superior_Defender_s_Bastion_F.Crafted_Superior_Defender_s_Bastion_F"
+}
+]
+},
+{
+"key": "vigilant_assault",
+"name": "Vigilant Assault",
+"group": "Defender",
+"conv": [
+"Rarity: Archetype",
+"Category: Defender"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Vigilant Assault: Acc/Dam",
+"key": "Boosts.Crafted_Vigilant_Assault_A.Crafted_Vigilant_Assault_A"
+},
+{
+"name": "Vigilant Assault: Dam/Rech",
+"key": "Boosts.Crafted_Vigilant_Assault_B.Crafted_Vigilant_Assault_B"
+},
+{
+"name": "Vigilant Assault: Dam/End/Rech",
+"key": "Boosts.Crafted_Vigilant_Assault_C.Crafted_Vigilant_Assault_C"
+},
+{
+"name": "Vigilant Assault: Acc/Dam/End",
+"key": "Boosts.Crafted_Vigilant_Assault_D.Crafted_Vigilant_Assault_D"
+},
+{
+"name": "Vigilant Assault: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Vigilant_Assault_E.Crafted_Vigilant_Assault_E"
+},
+{
+"name": "Vigilant Assault: Rech/Chance for Minor PBAoE +Absorb",
+"key": "Boosts.Crafted_Vigilant_Assault_F.Crafted_Vigilant_Assault_F"
+}
+]
+},
+{
+"key": "superior_vigilant_assault",
+"name": "Superior Vigilant Assault",
+"group": "Defender",
+"conv": [
+"Rarity: Superior Archetype",
+"Category: Superior Defender"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Vigilant Assault: Acc/Dam",
+"key": "Boosts.Crafted_Superior_Vigilant_Assault_A.Crafted_Superior_Vigilant_Assault_A"
+},
+{
+"name": "Superior Vigilant Assault: Dam/Rech",
+"key": "Boosts.Crafted_Superior_Vigilant_Assault_B.Crafted_Superior_Vigilant_Assault_B"
+},
+{
+"name": "Superior Vigilant Assault: Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Vigilant_Assault_C.Crafted_Superior_Vigilant_Assault_C"
+},
+{
+"name": "Superior Vigilant Assault: Acc/Dam/End",
+"key": "Boosts.Crafted_Superior_Vigilant_Assault_D.Crafted_Superior_Vigilant_Assault_D"
+},
+{
+"name": "Superior Vigilant Assault: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Vigilant_Assault_E.Crafted_Superior_Vigilant_Assault_E"
+},
+{
+"name": "Superior Vigilant Assault: Rech/Chance for Minor PBAoE +Absorb",
+"key": "Boosts.Crafted_Superior_Vigilant_Assault_F.Crafted_Superior_Vigilant_Assault_F"
+}
+]
+},
+{
+"key": "ascendency_of_the_dominator",
+"name": "Ascendency of the Dominator",
+"group": "Dominator",
+"conv": [
+"Rarity: Archetype",
+"Category: Dominator"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Ascendency of the Dominator: Acc/Control",
+"key": "Boosts.Crafted_Ascendency_of_the_Dominator_A.Crafted_Ascendency_of_the_Dominator_A"
+},
+{
+"name": "Ascendency of the Dominator: Control/Rech",
+"key": "Boosts.Crafted_Ascendency_of_the_Dominator_B.Crafted_Ascendency_of_the_Dominator_B"
+},
+{
+"name": "Ascendency of the Dominator: End/Rech",
+"key": "Boosts.Crafted_Ascendency_of_the_Dominator_C.Crafted_Ascendency_of_the_Dominator_C"
+},
+{
+"name": "Ascendency of the Dominator: Acc/Control/End",
+"key": "Boosts.Crafted_Ascendency_of_the_Dominator_D.Crafted_Ascendency_of_the_Dominator_D"
+},
+{
+"name": "Ascendency of the Dominator: Acc/Control/End/Rech",
+"key": "Boosts.Crafted_Ascendency_of_the_Dominator_E.Crafted_Ascendency_of_the_Dominator_E"
+},
+{
+"name": "Ascendency of the Dominator: Rech/Chance +Damage",
+"key": "Boosts.Crafted_Ascendency_of_the_Dominator_F.Crafted_Ascendency_of_the_Dominator_F"
+}
+]
+},
+{
+"key": "superior_ascendency_of_the_dominator",
+"name": "Superior Ascendency of the Dominator",
+"group": "Dominator",
+"conv": [
+"Rarity: Superior Archetype",
+"Category: Superior Dominator"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Ascendency of the Dominator: Acc/Control",
+"key": "Boosts.Crafted_Superior_Ascendency_of_the_Dominator_A.Crafted_Superior_Ascendency_of_the_Dominator_A"
+},
+{
+"name": "Superior Ascendency of the Dominator: Control/Rech",
+"key": "Boosts.Crafted_Superior_Ascendency_of_the_Dominator_B.Crafted_Superior_Ascendency_of_the_Dominator_B"
+},
+{
+"name": "Superior Ascendency of the Dominator: End/Rech",
+"key": "Boosts.Crafted_Superior_Ascendency_of_the_Dominator_C.Crafted_Superior_Ascendency_of_the_Dominator_C"
+},
+{
+"name": "Superior Ascendency of the Dominator: Acc/Control/End",
+"key": "Boosts.Crafted_Superior_Ascendency_of_the_Dominator_D.Crafted_Superior_Ascendency_of_the_Dominator_D"
+},
+{
+"name": "Superior Ascendency of the Dominator: Acc/Control/End/Rech",
+"key": "Boosts.Crafted_Superior_Ascendency_of_the_Dominator_E.Crafted_Superior_Ascendency_of_the_Dominator_E"
+},
+{
+"name": "Superior Ascendency of the Dominator: Rech/Chance +Damage",
+"key": "Boosts.Crafted_Superior_Ascendency_of_the_Dominator_F.Crafted_Superior_Ascendency_of_the_Dominator_F"
+}
+]
+},
+{
+"key": "dominating_grasp",
+"name": "Dominating Grasp",
+"group": "Dominator",
+"conv": [
+"Rarity: Archetype",
+"Category: Dominator"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Dominating Grasp: Acc/Control",
+"key": "Boosts.Crafted_Dominating_Grasp_A.Crafted_Dominating_Grasp_A"
+},
+{
+"name": "Dominating Grasp: Control/Rech",
+"key": "Boosts.Crafted_Dominating_Grasp_B.Crafted_Dominating_Grasp_B"
+},
+{
+"name": "Dominating Grasp: End/Rech",
+"key": "Boosts.Crafted_Dominating_Grasp_C.Crafted_Dominating_Grasp_C"
+},
+{
+"name": "Dominating Grasp: Acc/Control/End",
+"key": "Boosts.Crafted_Dominating_Grasp_D.Crafted_Dominating_Grasp_D"
+},
+{
+"name": "Dominating Grasp: Acc/Control/End/Rech",
+"key": "Boosts.Crafted_Dominating_Grasp_E.Crafted_Dominating_Grasp_E"
+},
+{
+"name": "Dominating Grasp: Rech/Chance for Fiery Orb",
+"key": "Boosts.Crafted_Dominating_Grasp_F.Crafted_Dominating_Grasp_F"
+}
+]
+},
+{
+"key": "superior_dominating_grasp",
+"name": "Superior Dominating Grasp",
+"group": "Dominator",
+"conv": [
+"Rarity: Superior Archetype",
+"Category: Superior Dominator"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Dominating Grasp: Acc/Control",
+"key": "Boosts.Crafted_Superior_Dominating_Grasp_A.Crafted_Superior_Dominating_Grasp_A"
+},
+{
+"name": "Superior Dominating Grasp: Control/Rech",
+"key": "Boosts.Crafted_Superior_Dominating_Grasp_B.Crafted_Superior_Dominating_Grasp_B"
+},
+{
+"name": "Superior Dominating Grasp: End/Rech",
+"key": "Boosts.Crafted_Superior_Dominating_Grasp_C.Crafted_Superior_Dominating_Grasp_C"
+},
+{
+"name": "Superior Dominating Grasp: Acc/Control/End",
+"key": "Boosts.Crafted_Superior_Dominating_Grasp_D.Crafted_Superior_Dominating_Grasp_D"
+},
+{
+"name": "Superior Dominating Grasp: Acc/Control/End/Rech",
+"key": "Boosts.Crafted_Superior_Dominating_Grasp_E.Crafted_Superior_Dominating_Grasp_E"
+},
+{
+"name": "Superior Dominating Grasp: Rech/Chance for Fiery Orb",
+"key": "Boosts.Crafted_Superior_Dominating_Grasp_F.Crafted_Superior_Dominating_Grasp_F"
+}
+]
+},
+{
+"key": "kheldian_s_grace",
+"name": "Kheldian's Grace",
+"group": "Kheldian",
+"conv": [
+"Rarity: Archetype",
+"Category: Kheldian"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Kheldian's Grace: Acc/Dam",
+"key": "Boosts.Crafted_Kheldian_s_Grace_A.Crafted_Kheldian_s_Grace_A"
+},
+{
+"name": "Kheldian's Grace: Dam/Rech",
+"key": "Boosts.Crafted_Kheldian_s_Grace_B.Crafted_Kheldian_s_Grace_B"
+},
+{
+"name": "Kheldian's Grace: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Kheldian_s_Grace_C.Crafted_Kheldian_s_Grace_C"
+},
+{
+"name": "Kheldian's Grace: Dam/End/Rech",
+"key": "Boosts.Crafted_Kheldian_s_Grace_D.Crafted_Kheldian_s_Grace_D"
+},
+{
+"name": "Kheldian's Grace: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Kheldian_s_Grace_E.Crafted_Kheldian_s_Grace_E"
+},
+{
+"name": "Kheldian's Grace: Rech/Form Empowerment",
+"key": "Boosts.Crafted_Kheldian_s_Grace_F.Crafted_Kheldian_s_Grace_F"
+}
+]
+},
+{
+"key": "superior_kheldian_s_grace",
+"name": "Superior Kheldian's Grace",
+"group": "Kheldian",
+"conv": [
+"Rarity: Superior Archetype",
+"Category: Superior Kheldian"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Kheldian's Grace: Acc/Dam",
+"key": "Boosts.Crafted_Superior_Kheldian_s_Grace_A.Crafted_Superior_Kheldian_s_Grace_A"
+},
+{
+"name": "Superior Kheldian's Grace: Dam/Rech",
+"key": "Boosts.Crafted_Superior_Kheldian_s_Grace_B.Crafted_Superior_Kheldian_s_Grace_B"
+},
+{
+"name": "Superior Kheldian's Grace: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Superior_Kheldian_s_Grace_C.Crafted_Superior_Kheldian_s_Grace_C"
+},
+{
+"name": "Superior Kheldian's Grace: Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Kheldian_s_Grace_D.Crafted_Superior_Kheldian_s_Grace_D"
+},
+{
+"name": "Superior Kheldian's Grace: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Kheldian_s_Grace_E.Crafted_Superior_Kheldian_s_Grace_E"
+},
+{
+"name": "Superior Kheldian's Grace: Rech/Form Empowerment",
+"key": "Boosts.Crafted_Superior_Kheldian_s_Grace_F.Crafted_Superior_Kheldian_s_Grace_F"
+}
+]
+},
+{
+"key": "essence_transfer",
+"name": "Essence Transfer",
+"group": "Kheldian",
+"conv": [
+"Rarity: Archetype",
+"Category: Kheldian"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Essence Transfer: Acc/Dam",
+"key": "Boosts.Crafted_Essence_Transfer_A.Crafted_Essence_Transfer_A"
+},
+{
+"name": "Essence Transfer: Dam/Rech",
+"key": "Boosts.Crafted_Essence_Transfer_B.Crafted_Essence_Transfer_B"
+},
+{
+"name": "Essence Transfer: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Essence_Transfer_C.Crafted_Essence_Transfer_C"
+},
+{
+"name": "Essence Transfer: Dam/End/Rech",
+"key": "Boosts.Crafted_Essence_Transfer_D.Crafted_Essence_Transfer_D"
+},
+{
+"name": "Essence Transfer: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Essence_Transfer_E.Crafted_Essence_Transfer_E"
+},
+{
+"name": "Essence Transfer: Rech/Global Heal Proc",
+"key": "Boosts.Crafted_Essence_Transfer_F.Crafted_Essence_Transfer_F"
+}
+]
+},
+{
+"key": "superior_essence_transfer",
+"name": "Superior Essence Transfer",
+"group": "Kheldian",
+"conv": [
+"Rarity: Superior Archetype",
+"Category: Superior Kheldian"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Essence Transfer: Acc/Dam",
+"key": "Boosts.Crafted_Superior_Essence_Transfer_A.Crafted_Superior_Essence_Transfer_A"
+},
+{
+"name": "Superior Essence Transfer: Dam/Rech",
+"key": "Boosts.Crafted_Superior_Essence_Transfer_B.Crafted_Superior_Essence_Transfer_B"
+},
+{
+"name": "Superior Essence Transfer: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Superior_Essence_Transfer_C.Crafted_Superior_Essence_Transfer_C"
+},
+{
+"name": "Superior Essence Transfer: Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Essence_Transfer_D.Crafted_Superior_Essence_Transfer_D"
+},
+{
+"name": "Superior Essence Transfer: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Essence_Transfer_E.Crafted_Superior_Essence_Transfer_E"
+},
+{
+"name": "Superior Essence Transfer: Rech/Global Heal Proc",
+"key": "Boosts.Crafted_Superior_Essence_Transfer_F.Crafted_Superior_Essence_Transfer_F"
+}
+]
+},
+{
+"key": "command_of_the_mastermind",
+"name": "Command of the Mastermind",
+"group": "Mastermind",
+"conv": [
+"Rarity: Archetype",
+"Category: Mastermind"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Command of the Mastermind: Acc/Dam",
+"key": "Boosts.Crafted_Command_of_the_Mastermind_A.Crafted_Command_of_the_Mastermind_A"
+},
+{
+"name": "Command of the Mastermind: Dam/End",
+"key": "Boosts.Crafted_Command_of_the_Mastermind_B.Crafted_Command_of_the_Mastermind_B"
+},
+{
+"name": "Command of the Mastermind: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Command_of_the_Mastermind_C.Crafted_Command_of_the_Mastermind_C"
+},
+{
+"name": "Command of the Mastermind: Dam/End/Rech",
+"key": "Boosts.Crafted_Command_of_the_Mastermind_D.Crafted_Command_of_the_Mastermind_D"
+},
+{
+"name": "Command of the Mastermind: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Command_of_the_Mastermind_E.Crafted_Command_of_the_Mastermind_E"
+},
+{
+"name": "Command of the Mastermind: Rech/Pet AoE Def Aura",
+"key": "Boosts.Crafted_Command_of_the_Mastermind_F.Crafted_Command_of_the_Mastermind_F"
+}
+]
+},
+{
+"key": "superior_command_of_the_mastermind",
+"name": "Superior Command of the Mastermind",
+"group": "Mastermind",
+"conv": [
+"Rarity: Superior Archetype",
+"Category: Superior Mastermind"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Command of the Mastermind: Acc/Dam",
+"key": "Boosts.Crafted_Superior_Command_of_the_Mastermind_A.Crafted_Superior_Command_of_the_Mastermind_A"
+},
+{
+"name": "Superior Command of the Mastermind: Dam/End",
+"key": "Boosts.Crafted_Superior_Command_of_the_Mastermind_B.Crafted_Superior_Command_of_the_Mastermind_B"
+},
+{
+"name": "Superior Command of the Mastermind: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Superior_Command_of_the_Mastermind_C.Crafted_Superior_Command_of_the_Mastermind_C"
+},
+{
+"name": "Superior Command of the Mastermind: Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Command_of_the_Mastermind_D.Crafted_Superior_Command_of_the_Mastermind_D"
+},
+{
+"name": "Superior Command of the Mastermind: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Command_of_the_Mastermind_E.Crafted_Superior_Command_of_the_Mastermind_E"
+},
+{
+"name": "Superior Command of the Mastermind: Rech/Pet AoE Def Aura",
+"key": "Boosts.Crafted_Superior_Command_of_the_Mastermind_F.Crafted_Superior_Command_of_the_Mastermind_F"
+}
+]
+},
+{
+"key": "mark_of_supremacy",
+"name": "Mark of Supremacy",
+"group": "Mastermind",
+"conv": [
+"Rarity: Archetype",
+"Category: Mastermind"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Mark of Supremacy: Dam",
+"key": "Boosts.Crafted_Mark_of_Supremacy_A.Crafted_Mark_of_Supremacy_A"
+},
+{
+"name": "Mark of Supremacy: Dam/End",
+"key": "Boosts.Crafted_Mark_of_Supremacy_B.Crafted_Mark_of_Supremacy_B"
+},
+{
+"name": "Mark of Supremacy: Acc/Dam",
+"key": "Boosts.Crafted_Mark_of_Supremacy_C.Crafted_Mark_of_Supremacy_C"
+},
+{
+"name": "Mark of Supremacy: Acc/End",
+"key": "Boosts.Crafted_Mark_of_Supremacy_D.Crafted_Mark_of_Supremacy_D"
+},
+{
+"name": "Mark of Supremacy: Acc/Dam/End",
+"key": "Boosts.Crafted_Mark_of_Supremacy_E.Crafted_Mark_of_Supremacy_E"
+},
+{
+"name": "Mark of Supremacy: End/Pet + Resist(All) & +Regen Aura",
+"key": "Boosts.Crafted_Mark_of_Supremacy_F.Crafted_Mark_of_Supremacy_F"
+}
+]
+},
+{
+"key": "superior_mark_of_supremacy",
+"name": "Superior Mark of Supremacy",
+"group": "Mastermind",
+"conv": [
+"Rarity: Superior Archetype",
+"Category: Superior Mastermind"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Mark of Supremacy: Dam",
+"key": "Boosts.Crafted_Superior_Mark_of_Supremacy_A.Crafted_Superior_Mark_of_Supremacy_A"
+},
+{
+"name": "Superior Mark of Supremacy: Dam/End",
+"key": "Boosts.Crafted_Superior_Mark_of_Supremacy_B.Crafted_Superior_Mark_of_Supremacy_B"
+},
+{
+"name": "Superior Mark of Supremacy: Acc/Dam",
+"key": "Boosts.Crafted_Superior_Mark_of_Supremacy_C.Crafted_Superior_Mark_of_Supremacy_C"
+},
+{
+"name": "Superior Mark of Supremacy: Acc/End",
+"key": "Boosts.Crafted_Superior_Mark_of_Supremacy_D.Crafted_Superior_Mark_of_Supremacy_D"
+},
+{
+"name": "Superior Mark of Supremacy: Acc/Dam/End",
+"key": "Boosts.Crafted_Superior_Mark_of_Supremacy_E.Crafted_Superior_Mark_of_Supremacy_E"
+},
+{
+"name": "Superior Mark of Supremacy: End/Pet + Resist(All) & +Regen Aura",
+"key": "Boosts.Crafted_Superior_Mark_of_Supremacy_F.Crafted_Superior_Mark_of_Supremacy_F"
+}
+]
+},
+{
+"key": "scrapper_s_strike",
+"name": "Scrapper's Strike",
+"group": "Scrapper",
+"conv": [
+"Rarity: Archetype",
+"Category: Scrapper"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Scrapper's Strike: Acc/Dam",
+"key": "Boosts.Crafted_Scrapper_s_Strike_A.Crafted_Scrapper_s_Strike_A"
+},
+{
+"name": "Scrapper's Strike: Dam/Rech",
+"key": "Boosts.Crafted_Scrapper_s_Strike_B.Crafted_Scrapper_s_Strike_B"
+},
+{
+"name": "Scrapper's Strike: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Scrapper_s_Strike_C.Crafted_Scrapper_s_Strike_C"
+},
+{
+"name": "Scrapper's Strike: Dam/End/Rech",
+"key": "Boosts.Crafted_Scrapper_s_Strike_D.Crafted_Scrapper_s_Strike_D"
+},
+{
+"name": "Scrapper's Strike: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Scrapper_s_Strike_E.Crafted_Scrapper_s_Strike_E"
+},
+{
+"name": "Scrapper's Strike: Rech/Critical Hit Bonus",
+"key": "Boosts.Crafted_Scrapper_s_Strike_F.Crafted_Scrapper_s_Strike_F"
+}
+]
+},
+{
+"key": "superior_scrapper_s_strike",
+"name": "Superior Scrapper's Strike",
+"group": "Scrapper",
+"conv": [
+"Rarity: Superior Archetype",
+"Category: Superior Scrapper"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Scrapper's Strike: Acc/Dam",
+"key": "Boosts.Crafted_Superior_Scrapper_s_Strike_A.Crafted_Superior_Scrapper_s_Strike_A"
+},
+{
+"name": "Superior Scrapper's Strike: Dam/Rech",
+"key": "Boosts.Crafted_Superior_Scrapper_s_Strike_B.Crafted_Superior_Scrapper_s_Strike_B"
+},
+{
+"name": "Superior Scrapper's Strike: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Superior_Scrapper_s_Strike_C.Crafted_Superior_Scrapper_s_Strike_C"
+},
+{
+"name": "Superior Scrapper's Strike: Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Scrapper_s_Strike_D.Crafted_Superior_Scrapper_s_Strike_D"
+},
+{
+"name": "Superior Scrapper's Strike: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Scrapper_s_Strike_E.Crafted_Superior_Scrapper_s_Strike_E"
+},
+{
+"name": "Superior Scrapper's Strike: Rech/Critical Hit Bonus",
+"key": "Boosts.Crafted_Superior_Scrapper_s_Strike_F.Crafted_Superior_Scrapper_s_Strike_F"
+}
+]
+},
+{
+"key": "critical_strikes",
+"name": "Critical Strikes",
+"group": "Scrapper",
+"conv": [
+"Rarity: Archetype",
+"Category: Scrapper"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Critical Strikes: Acc/Dam",
+"key": "Boosts.Crafted_Critical_Strikes_A.Crafted_Critical_Strikes_A"
+},
+{
+"name": "Critical Strikes: Dam/Rech",
+"key": "Boosts.Crafted_Critical_Strikes_B.Crafted_Critical_Strikes_B"
+},
+{
+"name": "Critical Strikes: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Critical_Strikes_C.Crafted_Critical_Strikes_C"
+},
+{
+"name": "Critical Strikes: Dam/End/Rech",
+"key": "Boosts.Crafted_Critical_Strikes_D.Crafted_Critical_Strikes_D"
+},
+{
+"name": "Critical Strikes: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Critical_Strikes_E.Crafted_Critical_Strikes_E"
+},
+{
+"name": "Critical Strikes: Rech/+50% Critical Hit Chance Proc",
+"key": "Boosts.Crafted_Critical_Strikes_F.Crafted_Critical_Strikes_F"
+}
+]
+},
+{
+"key": "superior_critical_strikes",
+"name": "Superior Critical Strikes",
+"group": "Scrapper",
+"conv": [
+"Rarity: Superior Archetype",
+"Category: Superior Scrapper"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Critical Strikes: Acc/Dam",
+"key": "Boosts.Crafted_Superior_Critical_Strikes_A.Crafted_Superior_Critical_Strikes_A"
+},
+{
+"name": "Superior Critical Strikes: Dam/Rech",
+"key": "Boosts.Crafted_Superior_Critical_Strikes_B.Crafted_Superior_Critical_Strikes_B"
+},
+{
+"name": "Superior Critical Strikes: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Superior_Critical_Strikes_C.Crafted_Superior_Critical_Strikes_C"
+},
+{
+"name": "Superior Critical Strikes: Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Critical_Strikes_D.Crafted_Superior_Critical_Strikes_D"
+},
+{
+"name": "Superior Critical Strikes: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Critical_Strikes_E.Crafted_Superior_Critical_Strikes_E"
+},
+{
+"name": "Superior Critical Strikes: Rech/+50% Critical Hit Chance Proc",
+"key": "Boosts.Crafted_Superior_Critical_Strikes_F.Crafted_Superior_Critical_Strikes_F"
+}
+]
+},
+{
+"key": "sentinel_s_ward",
+"name": "Sentinel's Ward",
+"group": "Sentinel",
+"conv": [
+"Rarity: Archetype",
+"Category: Sentinel"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Sentinel's Ward: Acc/Dam",
+"key": "Boosts.Crafted_Sentinel_s_Ward_A.Crafted_Sentinel_s_Ward_A"
+},
+{
+"name": "Sentinel's Ward: Dam/Rech",
+"key": "Boosts.Crafted_Sentinel_s_Ward_B.Crafted_Sentinel_s_Ward_B"
+},
+{
+"name": "Sentinel's Ward: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Sentinel_s_Ward_C.Crafted_Sentinel_s_Ward_C"
+},
+{
+"name": "Sentinel's Ward: Acc/Dam/End",
+"key": "Boosts.Crafted_Sentinel_s_Ward_D.Crafted_Sentinel_s_Ward_D"
+},
+{
+"name": "Sentinel's Ward: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Sentinel_s_Ward_E.Crafted_Sentinel_s_Ward_E"
+},
+{
+"name": "Sentinel's Ward: Rech/Chance for Absorb",
+"key": "Boosts.Crafted_Sentinel_s_Ward_F.Crafted_Sentinel_s_Ward_F"
+}
+]
+},
+{
+"key": "superior_sentinel_s_ward",
+"name": "Superior Sentinel's Ward",
+"group": "Sentinel",
+"conv": [
+"Rarity: Superior Archetype",
+"Category: Superior Sentinel"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Sentinel's Ward: Acc/Dam",
+"key": "Boosts.Crafted_Superior_Sentinel_s_Ward_A.Crafted_Superior_Sentinel_s_Ward_A"
+},
+{
+"name": "Superior Sentinel's Ward: Dam/Rech",
+"key": "Boosts.Crafted_Superior_Sentinel_s_Ward_B.Crafted_Superior_Sentinel_s_Ward_B"
+},
+{
+"name": "Superior Sentinel's Ward: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Superior_Sentinel_s_Ward_C.Crafted_Superior_Sentinel_s_Ward_C"
+},
+{
+"name": "Superior Sentinel's Ward: Acc/Dam/End",
+"key": "Boosts.Crafted_Superior_Sentinel_s_Ward_D.Crafted_Superior_Sentinel_s_Ward_D"
+},
+{
+"name": "Superior Sentinel's Ward: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Sentinel_s_Ward_E.Crafted_Superior_Sentinel_s_Ward_E"
+},
+{
+"name": "Superior Sentinel's Ward: Rech/Chance for Absorb",
+"key": "Boosts.Crafted_Superior_Sentinel_s_Ward_F.Crafted_Superior_Sentinel_s_Ward_F"
+}
+]
+},
+{
+"key": "opportunity_strikes",
+"name": "Opportunity Strikes",
+"group": "Sentinel",
+"conv": [
+"Rarity: Archetype",
+"Category: Sentinel"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Opportunity Strikes: Acc/Dam",
+"key": "Boosts.Crafted_Opportunity_Strikes_A.Crafted_Opportunity_Strikes_A"
+},
+{
+"name": "Opportunity Strikes: Dam/Rech",
+"key": "Boosts.Crafted_Opportunity_Strikes_B.Crafted_Opportunity_Strikes_B"
+},
+{
+"name": "Opportunity Strikes: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Opportunity_Strikes_C.Crafted_Opportunity_Strikes_C"
+},
+{
+"name": "Opportunity Strikes: Acc/Dam/End",
+"key": "Boosts.Crafted_Opportunity_Strikes_D.Crafted_Opportunity_Strikes_D"
+},
+{
+"name": "Opportunity Strikes: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Opportunity_Strikes_E.Crafted_Opportunity_Strikes_E"
+},
+{
+"name": "Opportunity Strikes: Rech/Chance for +Opportunity",
+"key": "Boosts.Crafted_Opportunity_Strikes_F.Crafted_Opportunity_Strikes_F"
+}
+]
+},
+{
+"key": "superior_opportunity_strikes",
+"name": "Superior Opportunity Strikes",
+"group": "Sentinel",
+"conv": [
+"Rarity: Superior Archetype",
+"Category: Superior Sentinel"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Opportunity Strikes: Acc/Dam",
+"key": "Boosts.Crafted_Superior_Opportunity_Strikes_A.Crafted_Superior_Opportunity_Strikes_A"
+},
+{
+"name": "Superior Opportunity Strikes: Dam/Rech",
+"key": "Boosts.Crafted_Superior_Opportunity_Strikes_B.Crafted_Superior_Opportunity_Strikes_B"
+},
+{
+"name": "Superior Opportunity Strikes: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Superior_Opportunity_Strikes_C.Crafted_Superior_Opportunity_Strikes_C"
+},
+{
+"name": "Superior Opportunity Strikes: Acc/Dam/End",
+"key": "Boosts.Crafted_Superior_Opportunity_Strikes_D.Crafted_Superior_Opportunity_Strikes_D"
+},
+{
+"name": "Superior Opportunity Strikes: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Opportunity_Strikes_E.Crafted_Superior_Opportunity_Strikes_E"
+},
+{
+"name": "Superior Opportunity Strikes: Rech/Chance for +Opportunity",
+"key": "Boosts.Crafted_Superior_Opportunity_Strikes_F.Crafted_Superior_Opportunity_Strikes_F"
+}
+]
+},
+{
+"key": "dominion_of_arachnos",
+"name": "Dominion of Arachnos",
+"group": "Soldiers of Arachnos",
+"conv": [
+"Rarity: Archetype",
+"Category: Soldiers of Arachnos"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Dominion of Arachnos: Acc/Dam",
+"key": "Boosts.Crafted_Dominion_of_Arachnos_A.Crafted_Dominion_of_Arachnos_A"
+},
+{
+"name": "Dominion of Arachnos: Dam/Rech",
+"key": "Boosts.Crafted_Dominion_of_Arachnos_B.Crafted_Dominion_of_Arachnos_B"
+},
+{
+"name": "Dominion of Arachnos: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Dominion_of_Arachnos_C.Crafted_Dominion_of_Arachnos_C"
+},
+{
+"name": "Dominion of Arachnos: Dam/End/Rech",
+"key": "Boosts.Crafted_Dominion_of_Arachnos_D.Crafted_Dominion_of_Arachnos_D"
+},
+{
+"name": "Dominion of Arachnos: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Dominion_of_Arachnos_E.Crafted_Dominion_of_Arachnos_E"
+},
+{
+"name": "Dominion of Arachnos: Rech/Chance for -Dmg and Terrorize",
+"key": "Boosts.Crafted_Dominion_of_Arachnos_F.Crafted_Dominion_of_Arachnos_F"
+}
+]
+},
+{
+"key": "superior_dominion_of_arachnos",
+"name": "Superior Dominion of Arachnos",
+"group": "Soldiers of Arachnos",
+"conv": [
+"Rarity: Superior Archetype",
+"Category: Superior Soldiers of Arachnos"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Dominion of Arachnos: Acc/Dam",
+"key": "Boosts.Crafted_Superior_Dominion_of_Arachnos_A.Crafted_Superior_Dominion_of_Arachnos_A"
+},
+{
+"name": "Superior Dominion of Arachnos: Dam/Rech",
+"key": "Boosts.Crafted_Superior_Dominion_of_Arachnos_B.Crafted_Superior_Dominion_of_Arachnos_B"
+},
+{
+"name": "Superior Dominion of Arachnos: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Superior_Dominion_of_Arachnos_C.Crafted_Superior_Dominion_of_Arachnos_C"
+},
+{
+"name": "Superior Dominion of Arachnos: Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Dominion_of_Arachnos_D.Crafted_Superior_Dominion_of_Arachnos_D"
+},
+{
+"name": "Superior Dominion of Arachnos: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Dominion_of_Arachnos_E.Crafted_Superior_Dominion_of_Arachnos_E"
+},
+{
+"name": "Superior Dominion of Arachnos: Rech/Chance for -Dmg and Terrorize",
+"key": "Boosts.Crafted_Superior_Dominion_of_Arachnos_F.Crafted_Superior_Dominion_of_Arachnos_F"
+}
+]
+},
+{
+"key": "spider_s_bite",
+"name": "Spider's Bite",
+"group": "Soldiers of Arachnos",
+"conv": [
+"Rarity: Archetype",
+"Category: Soldiers of Arachnos"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Spider's Bite: Acc/Dam",
+"key": "Boosts.Crafted_Spider_s_Bite_A.Crafted_Spider_s_Bite_A"
+},
+{
+"name": "Spider's Bite: Dam/Rech",
+"key": "Boosts.Crafted_Spider_s_Bite_B.Crafted_Spider_s_Bite_B"
+},
+{
+"name": "Spider's Bite: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Spider_s_Bite_C.Crafted_Spider_s_Bite_C"
+},
+{
+"name": "Spider's Bite: Dam/End/Rech",
+"key": "Boosts.Crafted_Spider_s_Bite_D.Crafted_Spider_s_Bite_D"
+},
+{
+"name": "Spider's Bite: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Spider_s_Bite_E.Crafted_Spider_s_Bite_E"
+},
+{
+"name": "Spider's Bite: Rech/Global Chance for Toxic Damage",
+"key": "Boosts.Crafted_Spider_s_Bite_F.Crafted_Spider_s_Bite_F"
+}
+]
+},
+{
+"key": "superior_spider_s_bite",
+"name": "Superior Spider's Bite",
+"group": "Soldiers of Arachnos",
+"conv": [
+"Rarity: Superior Archetype",
+"Category: Superior Soldiers of Arachnos"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Spider's Bite: Acc/Dam",
+"key": "Boosts.Crafted_Superior_Spider_s_Bite_A.Crafted_Superior_Spider_s_Bite_A"
+},
+{
+"name": "Superior Spider's Bite: Dam/Rech",
+"key": "Boosts.Crafted_Superior_Spider_s_Bite_B.Crafted_Superior_Spider_s_Bite_B"
+},
+{
+"name": "Superior Spider's Bite: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Superior_Spider_s_Bite_C.Crafted_Superior_Spider_s_Bite_C"
+},
+{
+"name": "Superior Spider's Bite: Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Spider_s_Bite_D.Crafted_Superior_Spider_s_Bite_D"
+},
+{
+"name": "Superior Spider's Bite: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Spider_s_Bite_E.Crafted_Superior_Spider_s_Bite_E"
+},
+{
+"name": "Superior Spider's Bite: Rech/Global Chance for Toxic Damage",
+"key": "Boosts.Crafted_Superior_Spider_s_Bite_F.Crafted_Superior_Spider_s_Bite_F"
+}
+]
+},
+{
+"key": "stalker_s_guile",
+"name": "Stalker's Guile",
+"group": "Stalker",
+"conv": [
+"Rarity: Archetype",
+"Category: Stalker"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Stalker's Guile: Acc/Dam",
+"key": "Boosts.Crafted_Stalker_s_Guile_A.Crafted_Stalker_s_Guile_A"
+},
+{
+"name": "Stalker's Guile: Dam/Rech",
+"key": "Boosts.Crafted_Stalker_s_Guile_B.Crafted_Stalker_s_Guile_B"
+},
+{
+"name": "Stalker's Guile: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Stalker_s_Guile_C.Crafted_Stalker_s_Guile_C"
+},
+{
+"name": "Stalker's Guile: Dam/End/Rech",
+"key": "Boosts.Crafted_Stalker_s_Guile_D.Crafted_Stalker_s_Guile_D"
+},
+{
+"name": "Stalker's Guile: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Stalker_s_Guile_E.Crafted_Stalker_s_Guile_E"
+},
+{
+"name": "Stalker's Guile: Rech/Chance to Hide",
+"key": "Boosts.Crafted_Stalker_s_Guile_F.Crafted_Stalker_s_Guile_F"
+}
+]
+},
+{
+"key": "superior_stalker_s_guile",
+"name": "Superior Stalker's Guile",
+"group": "Stalker",
+"conv": [
+"Rarity: Superior Archetype",
+"Category: Superior Stalker"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Stalker's Guile: Acc/Dam",
+"key": "Boosts.Crafted_Superior_Stalker_s_Guile_A.Crafted_Superior_Stalker_s_Guile_A"
+},
+{
+"name": "Superior Stalker's Guile: Dam/Rech",
+"key": "Boosts.Crafted_Superior_Stalker_s_Guile_B.Crafted_Superior_Stalker_s_Guile_B"
+},
+{
+"name": "Superior Stalker's Guile: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Superior_Stalker_s_Guile_C.Crafted_Superior_Stalker_s_Guile_C"
+},
+{
+"name": "Superior Stalker's Guile: Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Stalker_s_Guile_D.Crafted_Superior_Stalker_s_Guile_D"
+},
+{
+"name": "Superior Stalker's Guile: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Stalker_s_Guile_E.Crafted_Superior_Stalker_s_Guile_E"
+},
+{
+"name": "Superior Stalker's Guile: Rech/Chance to Hide",
+"key": "Boosts.Crafted_Superior_Stalker_s_Guile_F.Crafted_Superior_Stalker_s_Guile_F"
+}
+]
+},
+{
+"key": "assassin_s_mark",
+"name": "Assassin's Mark",
+"group": "Stalker",
+"conv": [
+"Rarity: Archetype",
+"Category: Stalker"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Assassin's Mark: Acc/Dam",
+"key": "Boosts.Crafted_Assassin_s_Mark_A.Crafted_Assassin_s_Mark_A"
+},
+{
+"name": "Assassin's Mark: Dam/Rech",
+"key": "Boosts.Crafted_Assassin_s_Mark_B.Crafted_Assassin_s_Mark_B"
+},
+{
+"name": "Assassin's Mark: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Assassin_s_Mark_C.Crafted_Assassin_s_Mark_C"
+},
+{
+"name": "Assassin's Mark: Dam/End/Rech",
+"key": "Boosts.Crafted_Assassin_s_Mark_D.Crafted_Assassin_s_Mark_D"
+},
+{
+"name": "Assassin's Mark: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Assassin_s_Mark_E.Crafted_Assassin_s_Mark_E"
+},
+{
+"name": "Assassin's Mark: Rech/Chance to Recharge Build Up",
+"key": "Boosts.Crafted_Assassin_s_Mark_F.Crafted_Assassin_s_Mark_F"
+}
+]
+},
+{
+"key": "superior_assassin_s_mark",
+"name": "Superior Assassin's Mark",
+"group": "Stalker",
+"conv": [
+"Rarity: Superior Archetype",
+"Category: Superior Stalker"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Assassin's Mark: Acc/Dam",
+"key": "Boosts.Crafted_Superior_Assassin_s_Mark_A.Crafted_Superior_Assassin_s_Mark_A"
+},
+{
+"name": "Superior Assassin's Mark: Dam/Rech",
+"key": "Boosts.Crafted_Superior_Assassin_s_Mark_B.Crafted_Superior_Assassin_s_Mark_B"
+},
+{
+"name": "Superior Assassin's Mark: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Superior_Assassin_s_Mark_C.Crafted_Superior_Assassin_s_Mark_C"
+},
+{
+"name": "Superior Assassin's Mark: Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Assassin_s_Mark_D.Crafted_Superior_Assassin_s_Mark_D"
+},
+{
+"name": "Superior Assassin's Mark: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Assassin_s_Mark_E.Crafted_Superior_Assassin_s_Mark_E"
+},
+{
+"name": "Superior Assassin's Mark: Rech/Chance to Recharge Build Up",
+"key": "Boosts.Crafted_Superior_Assassin_s_Mark_F.Crafted_Superior_Assassin_s_Mark_F"
+}
+]
+},
+{
+"key": "might_of_the_tanker",
+"name": "Might of the Tanker",
+"group": "Tanker",
+"conv": [
+"Rarity: Archetype",
+"Category: Tanker"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Might of the Tanker: Acc/Dam",
+"key": "Boosts.Crafted_Might_of_the_Tanker_A.Crafted_Might_of_the_Tanker_A"
+},
+{
+"name": "Might of the Tanker: Dam/Rech",
+"key": "Boosts.Crafted_Might_of_the_Tanker_B.Crafted_Might_of_the_Tanker_B"
+},
+{
+"name": "Might of the Tanker: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Might_of_the_Tanker_C.Crafted_Might_of_the_Tanker_C"
+},
+{
+"name": "Might of the Tanker: Dam/End/Rech",
+"key": "Boosts.Crafted_Might_of_the_Tanker_D.Crafted_Might_of_the_Tanker_D"
+},
+{
+"name": "Might of the Tanker: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Might_of_the_Tanker_E.Crafted_Might_of_the_Tanker_E"
+},
+{
+"name": "Might of the Tanker: Rech/Chance for +Res(All)",
+"key": "Boosts.Crafted_Might_of_the_Tanker_F.Crafted_Might_of_the_Tanker_F"
+}
+]
+},
+{
+"key": "superior_might_of_the_tanker",
+"name": "Superior Might of the Tanker",
+"group": "Tanker",
+"conv": [
+"Rarity: Superior Archetype",
+"Category: Superior Tanker"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Might of the Tanker: Acc/Dam",
+"key": "Boosts.Crafted_Superior_Might_of_the_Tanker_A.Crafted_Superior_Might_of_the_Tanker_A"
+},
+{
+"name": "Superior Might of the Tanker: Dam/Rech",
+"key": "Boosts.Crafted_Superior_Might_of_the_Tanker_B.Crafted_Superior_Might_of_the_Tanker_B"
+},
+{
+"name": "Superior Might of the Tanker: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Superior_Might_of_the_Tanker_C.Crafted_Superior_Might_of_the_Tanker_C"
+},
+{
+"name": "Superior Might of the Tanker: Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Might_of_the_Tanker_D.Crafted_Superior_Might_of_the_Tanker_D"
+},
+{
+"name": "Superior Might of the Tanker: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Might_of_the_Tanker_E.Crafted_Superior_Might_of_the_Tanker_E"
+},
+{
+"name": "Superior Might of the Tanker: Rech/Chance for +Res(All)",
+"key": "Boosts.Crafted_Superior_Might_of_the_Tanker_F.Crafted_Superior_Might_of_the_Tanker_F"
+}
+]
+},
+{
+"key": "gauntleted_fist",
+"name": "Gauntleted Fist",
+"group": "Tanker",
+"conv": [
+"Rarity: Archetype",
+"Category: Tanker"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Gauntleted Fist: Acc/Dam",
+"key": "Boosts.Crafted_Gauntleted_Fist_A.Crafted_Gauntleted_Fist_A"
+},
+{
+"name": "Gauntleted Fist: Dam/Rech",
+"key": "Boosts.Crafted_Gauntleted_Fist_B.Crafted_Gauntleted_Fist_B"
+},
+{
+"name": "Gauntleted Fist: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Gauntleted_Fist_C.Crafted_Gauntleted_Fist_C"
+},
+{
+"name": "Gauntleted Fist: Dam/End/Rech",
+"key": "Boosts.Crafted_Gauntleted_Fist_D.Crafted_Gauntleted_Fist_D"
+},
+{
+"name": "Gauntleted Fist: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Gauntleted_Fist_E.Crafted_Gauntleted_Fist_E"
+},
+{
+"name": "Gauntleted Fist: Rech/Chance for +Absorb",
+"key": "Boosts.Crafted_Gauntleted_Fist_F.Crafted_Gauntleted_Fist_F"
+}
+]
+},
+{
+"key": "superior_gauntleted_fist",
+"name": "Superior Gauntleted Fist",
+"group": "Tanker",
+"conv": [
+"Rarity: Superior Archetype",
+"Category: Superior Tanker"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Gauntleted Fist: Acc/Dam",
+"key": "Boosts.Crafted_Superior_Gauntleted_Fist_A.Crafted_Superior_Gauntleted_Fist_A"
+},
+{
+"name": "Superior Gauntleted Fist: Dam/Rech",
+"key": "Boosts.Crafted_Superior_Gauntleted_Fist_B.Crafted_Superior_Gauntleted_Fist_B"
+},
+{
+"name": "Superior Gauntleted Fist: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Superior_Gauntleted_Fist_C.Crafted_Superior_Gauntleted_Fist_C"
+},
+{
+"name": "Superior Gauntleted Fist: Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Gauntleted_Fist_D.Crafted_Superior_Gauntleted_Fist_D"
+},
+{
+"name": "Superior Gauntleted Fist: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Superior_Gauntleted_Fist_E.Crafted_Superior_Gauntleted_Fist_E"
+},
+{
+"name": "Superior Gauntleted Fist: Rech/Chance for +Absorb",
+"key": "Boosts.Crafted_Superior_Gauntleted_Fist_F.Crafted_Superior_Gauntleted_Fist_F"
+}
+]
+},
+{
+"key": "theft_of_essence",
+"name": "Theft of Essence",
+"group": "Accurate Healing",
+"conv": [
+"Rarity: Rare",
+"Category: Accurate Healing"
+],
+"min": 10,
+"max": 30,
+"pieces": [
+{
+"name": "Theft of Essence: Heal",
+"key": "Boosts.Crafted_Theft_of_Essence_A.Crafted_Theft_of_Essence_A"
+},
+{
+"name": "Theft of Essence: Heal/Rech",
+"key": "Boosts.Crafted_Theft_of_Essence_B.Crafted_Theft_of_Essence_B"
+},
+{
+"name": "Theft of Essence: Acc/Heal",
+"key": "Boosts.Crafted_Theft_of_Essence_C.Crafted_Theft_of_Essence_C"
+},
+{
+"name": "Theft of Essence: Acc/End/Heal",
+"key": "Boosts.Crafted_Theft_of_Essence_D.Crafted_Theft_of_Essence_D"
+},
+{
+"name": "Theft of Essence: Acc/End/Rech",
+"key": "Boosts.Crafted_Theft_of_Essence_E.Crafted_Theft_of_Essence_E"
+},
+{
+"name": "Theft of Essence: Chance for +End",
+"key": "Boosts.Crafted_Theft_of_Essence_F.Crafted_Theft_of_Essence_F"
+}
+]
+},
+{
+"key": "touch_of_the_nictus",
+"name": "Touch of the Nictus",
+"group": "Accurate Healing",
+"conv": [
+"Rarity: Rare",
+"Category: Accurate Healing"
+],
+"min": 30,
+"max": 50,
+"pieces": [
+{
+"name": "Touch of the Nictus: Heal",
+"key": "Boosts.Crafted_Touch_of_the_Nictus_A.Crafted_Touch_of_the_Nictus_A"
+},
+{
+"name": "Touch of the Nictus: Heal/Rech",
+"key": "Boosts.Crafted_Touch_of_the_Nictus_B.Crafted_Touch_of_the_Nictus_B"
+},
+{
+"name": "Touch of the Nictus: Acc/Heal",
+"key": "Boosts.Crafted_Touch_of_the_Nictus_C.Crafted_Touch_of_the_Nictus_C"
+},
+{
+"name": "Touch of the Nictus: Acc/End/Heal",
+"key": "Boosts.Crafted_Touch_of_the_Nictus_D.Crafted_Touch_of_the_Nictus_D"
+},
+{
+"name": "Touch of the Nictus: Acc/End/Rech",
+"key": "Boosts.Crafted_Touch_of_the_Nictus_E.Crafted_Touch_of_the_Nictus_E"
+},
+{
+"name": "Touch of the Nictus: Chance for Neg Energy Damage",
+"key": "Boosts.Crafted_Touch_of_the_Nictus_F.Crafted_Touch_of_the_Nictus_F"
+}
+]
+},
+{
+"key": "triage",
+"name": "Triage",
+"group": "Healing",
+"conv": [
+"Rarity: Uncommon",
+"Category: Healing"
+],
+"min": 10,
+"max": 30,
+"pieces": [
+{
+"name": "Triage: Heal/End",
+"key": "Boosts.Crafted_Triage_A.Crafted_Triage_A"
+},
+{
+"name": "Triage: End/Rech",
+"key": "Boosts.Crafted_Triage_B.Crafted_Triage_B"
+},
+{
+"name": "Triage: Heal/Rech",
+"key": "Boosts.Crafted_Triage_C.Crafted_Triage_C"
+},
+{
+"name": "Triage: Heal/End/Rech",
+"key": "Boosts.Crafted_Triage_D.Crafted_Triage_D"
+}
+]
+},
+{
+"key": "regenerative_tissue",
+"name": "Regenerative Tissue",
+"group": "Healing",
+"conv": [
+"Rarity: Rare",
+"Category: Healing"
+],
+"min": 10,
+"max": 30,
+"pieces": [
+{
+"name": "Regenerative Tissue: Heal/End",
+"key": "Boosts.Crafted_Regenerative_Tissue_A.Crafted_Regenerative_Tissue_A"
+},
+{
+"name": "Regenerative Tissue: End/Rech",
+"key": "Boosts.Crafted_Regenerative_Tissue_B.Crafted_Regenerative_Tissue_B"
+},
+{
+"name": "Regenerative Tissue: Heal/Rech",
+"key": "Boosts.Crafted_Regenerative_Tissue_C.Crafted_Regenerative_Tissue_C"
+},
+{
+"name": "Regenerative Tissue: Heal/End/Rech",
+"key": "Boosts.Crafted_Regenerative_Tissue_D.Crafted_Regenerative_Tissue_D"
+},
+{
+"name": "Regenerative Tissue: 25% Regen",
+"key": "Boosts.Crafted_Regenerative_Tissue_E.Crafted_Regenerative_Tissue_E"
+}
+]
+},
+{
+"key": "harmonized_healing",
+"name": "Harmonized Healing",
+"group": "Healing",
+"conv": [
+"Rarity: Uncommon",
+"Category: Healing"
+],
+"min": 20,
+"max": 40,
+"pieces": [
+{
+"name": "Harmonized Healing: Heal/End",
+"key": "Boosts.Crafted_Harmonized_Healing_A.Crafted_Harmonized_Healing_A"
+},
+{
+"name": "Harmonized Healing: End/Rech",
+"key": "Boosts.Crafted_Harmonized_Healing_B.Crafted_Harmonized_Healing_B"
+},
+{
+"name": "Harmonized Healing: Heal/Rech",
+"key": "Boosts.Crafted_Harmonized_Healing_C.Crafted_Harmonized_Healing_C"
+},
+{
+"name": "Harmonized Healing: Heal/End/Rech",
+"key": "Boosts.Crafted_Harmonized_Healing_D.Crafted_Harmonized_Healing_D"
+},
+{
+"name": "Harmonized Healing: Heal",
+"key": "Boosts.Crafted_Harmonized_Healing_E.Crafted_Harmonized_Healing_E"
+},
+{
+"name": "Harmonized Healing: End",
+"key": "Boosts.Crafted_Harmonized_Healing_F.Crafted_Harmonized_Healing_F"
+}
+]
+},
+{
+"key": "miracle",
+"name": "Miracle",
+"group": "Healing",
+"conv": [
+"Rarity: Rare",
+"Category: Healing"
+],
+"min": 20,
+"max": 40,
+"pieces": [
+{
+"name": "Miracle: Heal/End",
+"key": "Boosts.Crafted_Miracle_A.Crafted_Miracle_A"
+},
+{
+"name": "Miracle: End/Rech",
+"key": "Boosts.Crafted_Miracle_B.Crafted_Miracle_B"
+},
+{
+"name": "Miracle: Heal/Rech",
+"key": "Boosts.Crafted_Miracle_C.Crafted_Miracle_C"
+},
+{
+"name": "Miracle: Heal/End/Rech",
+"key": "Boosts.Crafted_Miracle_D.Crafted_Miracle_D"
+},
+{
+"name": "Miracle: Heal",
+"key": "Boosts.Crafted_Miracle_E.Crafted_Miracle_E"
+},
+{
+"name": "Miracle: 15% Recovery",
+"key": "Boosts.Crafted_Miracle_F.Crafted_Miracle_F"
+}
+]
+},
+{
+"key": "preventive_medicine",
+"name": "Preventive Medicine",
+"group": "Healing",
+"conv": [
+"Rarity: Rare",
+"Category: Healing"
+],
+"min": 20,
+"max": 50,
+"pieces": [
+{
+"name": "Preventive Medicine: Heal",
+"key": "Boosts.Crafted_Preventive_Medicine_A.Crafted_Preventive_Medicine_A"
+},
+{
+"name": "Preventive Medicine: Heal/End",
+"key": "Boosts.Crafted_Preventive_Medicine_B.Crafted_Preventive_Medicine_B"
+},
+{
+"name": "Preventive Medicine: Rech/End",
+"key": "Boosts.Crafted_Preventive_Medicine_C.Crafted_Preventive_Medicine_C"
+},
+{
+"name": "Preventive Medicine: Heal/Rech",
+"key": "Boosts.Crafted_Preventive_Medicine_D.Crafted_Preventive_Medicine_D"
+},
+{
+"name": "Preventive Medicine: Heal/End/Rech",
+"key": "Boosts.Crafted_Preventive_Medicine_E.Crafted_Preventive_Medicine_E"
+},
+{
+"name": "Preventive Medicine: Chance for +Absorb",
+"key": "Boosts.Crafted_Preventive_Medicine_F.Crafted_Preventive_Medicine_F"
+}
+]
+},
+{
+"key": "doctored_wounds",
+"name": "Doctored Wounds",
+"group": "Healing",
+"conv": [
+"Rarity: Uncommon",
+"Category: Healing"
+],
+"min": 30,
+"max": 50,
+"pieces": [
+{
+"name": "Doctored Wounds: Heal/End",
+"key": "Boosts.Crafted_Doctored_Wounds_A.Crafted_Doctored_Wounds_A"
+},
+{
+"name": "Doctored Wounds: End/Rech",
+"key": "Boosts.Crafted_Doctored_Wounds_B.Crafted_Doctored_Wounds_B"
+},
+{
+"name": "Doctored Wounds: Heal/Rech",
+"key": "Boosts.Crafted_Doctored_Wounds_C.Crafted_Doctored_Wounds_C"
+},
+{
+"name": "Doctored Wounds: Heal/End/Rech",
+"key": "Boosts.Crafted_Doctored_Wounds_D.Crafted_Doctored_Wounds_D"
+},
+{
+"name": "Doctored Wounds: Heal",
+"key": "Boosts.Crafted_Doctored_Wounds_E.Crafted_Doctored_Wounds_E"
+},
+{
+"name": "Doctored Wounds: Rech",
+"key": "Boosts.Crafted_Doctored_Wounds_F.Crafted_Doctored_Wounds_F"
+}
+]
+},
+{
+"key": "numina_s_convalescence",
+"name": "Numina's Convalescence",
+"group": "Healing",
+"conv": [
+"Rarity: Rare",
+"Category: Healing"
+],
+"min": 30,
+"max": 50,
+"pieces": [
+{
+"name": "Numina's Convalescence: Heal/End",
+"key": "Boosts.Crafted_Numina_s_Convalescence_A.Crafted_Numina_s_Convalescence_A"
+},
+{
+"name": "Numina's Convalescence: End/Rech",
+"key": "Boosts.Crafted_Numina_s_Convalescence_B.Crafted_Numina_s_Convalescence_B"
+},
+{
+"name": "Numina's Convalescence: Heal/Rech",
+"key": "Boosts.Crafted_Numina_s_Convalescence_C.Crafted_Numina_s_Convalescence_C"
+},
+{
+"name": "Numina's Convalescence: Heal/End/Rech",
+"key": "Boosts.Crafted_Numina_s_Convalescence_D.Crafted_Numina_s_Convalescence_D"
+},
+{
+"name": "Numina's Convalescence: Heal",
+"key": "Boosts.Crafted_Numina_s_Convalescence_E.Crafted_Numina_s_Convalescence_E"
+},
+{
+"name": "Numina's Convalescence: 10% Recovery and 20% Regen",
+"key": "Boosts.Crafted_Numina_s_Convalescence_F.Crafted_Numina_s_Convalescence_F"
+}
+]
+},
+{
+"key": "panacea",
+"name": "Panacea",
+"group": "Healing",
+"conv": [
+"Rarity: PvP"
+],
+"min": 10,
+"max": 50,
+"pieces": [
+{
+"name": "Panacea: Heal/End",
+"key": "Boosts.Crafted_Panacea_A.Crafted_Panacea_A"
+},
+{
+"name": "Panacea: End/Rech",
+"key": "Boosts.Crafted_Panacea_B.Crafted_Panacea_B"
+},
+{
+"name": "Panacea: Heal/Rech",
+"key": "Boosts.Crafted_Panacea_C.Crafted_Panacea_C"
+},
+{
+"name": "Panacea: Heal/End/Rech",
+"key": "Boosts.Crafted_Panacea_D.Crafted_Panacea_D"
+},
+{
+"name": "Panacea: Heal",
+"key": "Boosts.Crafted_Panacea_E.Crafted_Panacea_E"
+},
+{
+"name": "Panacea: Chance for +HP and + End",
+"key": "Boosts.Crafted_Panacea_F.Crafted_Panacea_F"
+}
+]
+},
+{
+"key": "karma",
+"name": "Karma",
+"group": "Defense",
+"conv": [
+"Rarity: Uncommon",
+"Category: Defense"
+],
+"min": 10,
+"max": 30,
+"pieces": [
+{
+"name": "Karma: Def/End",
+"key": "Boosts.Crafted_Karma_A.Crafted_Karma_A"
+},
+{
+"name": "Karma: Def/Rech",
+"key": "Boosts.Crafted_Karma_B.Crafted_Karma_B"
+},
+{
+"name": "Karma: Mag 4 Knockback Prot",
+"key": "Boosts.Crafted_Karma_C.Crafted_Karma_C"
+}
+]
+},
+{
+"key": "kismet",
+"name": "Kismet",
+"group": "Defense",
+"conv": [
+"Rarity: Rare",
+"Category: Defense"
+],
+"min": 10,
+"max": 30,
+"pieces": [
+{
+"name": "Kismet: Def/End",
+"key": "Boosts.Crafted_Kismet_A.Crafted_Kismet_A"
+},
+{
+"name": "Kismet: Def/Rech",
+"key": "Boosts.Crafted_Kismet_B.Crafted_Kismet_B"
+},
+{
+"name": "Kismet: End/Rech",
+"key": "Boosts.Crafted_Kismet_C.Crafted_Kismet_C"
+},
+{
+"name": "Kismet: Def/End/Rech",
+"key": "Boosts.Crafted_Kismet_D.Crafted_Kismet_D"
+},
+{
+"name": "Kismet: 6% ToHit",
+"key": "Boosts.Crafted_Kismet_E.Crafted_Kismet_E"
+}
+]
+},
+{
+"key": "serendipity",
+"name": "Serendipity",
+"group": "Defense",
+"conv": [
+"Rarity: Uncommon",
+"Category: Defense"
+],
+"min": 15,
+"max": 40,
+"pieces": [
+{
+"name": "Serendipity: Def/End",
+"key": "Boosts.Crafted_Serendipity_A.Crafted_Serendipity_A"
+},
+{
+"name": "Serendipity: Def/Rech",
+"key": "Boosts.Crafted_Serendipity_B.Crafted_Serendipity_B"
+},
+{
+"name": "Serendipity: End/Rech",
+"key": "Boosts.Crafted_Serendipity_C.Crafted_Serendipity_C"
+},
+{
+"name": "Serendipity: Def/End/Rech",
+"key": "Boosts.Crafted_Serendipity_D.Crafted_Serendipity_D"
+},
+{
+"name": "Serendipity: Def",
+"key": "Boosts.Crafted_Serendipity_E.Crafted_Serendipity_E"
+},
+{
+"name": "Serendipity: End",
+"key": "Boosts.Crafted_Serendipity_F.Crafted_Serendipity_F"
+}
+]
+},
+{
+"key": "gift_of_the_ancients",
+"name": "Gift of the Ancients",
+"group": "Defense",
+"conv": [
+"Rarity: Rare",
+"Category: Defense"
+],
+"min": 15,
+"max": 40,
+"pieces": [
+{
+"name": "Gift of the Ancients: Def/End",
+"key": "Boosts.Crafted_Gift_of_the_Ancients_A.Crafted_Gift_of_the_Ancients_A"
+},
+{
+"name": "Gift of the Ancients: Def/Rech",
+"key": "Boosts.Crafted_Gift_of_the_Ancients_B.Crafted_Gift_of_the_Ancients_B"
+},
+{
+"name": "Gift of the Ancients: End/Rech",
+"key": "Boosts.Crafted_Gift_of_the_Ancients_C.Crafted_Gift_of_the_Ancients_C"
+},
+{
+"name": "Gift of the Ancients: Def/End/Rech",
+"key": "Boosts.Crafted_Gift_of_the_Ancients_D.Crafted_Gift_of_the_Ancients_D"
+},
+{
+"name": "Gift of the Ancients: Def",
+"key": "Boosts.Crafted_Gift_of_the_Ancients_E.Crafted_Gift_of_the_Ancients_E"
+},
+{
+"name": "Gift of the Ancients: Def/7.5% Run Speed",
+"key": "Boosts.Crafted_Gift_of_the_Ancients_F.Crafted_Gift_of_the_Ancients_F"
+}
+]
+},
+{
+"key": "reactive_defenses",
+"name": "Reactive Defenses",
+"group": "Defense",
+"conv": [
+"Rarity: Rare",
+"Category: Defense"
+],
+"min": 20,
+"max": 50,
+"pieces": [
+{
+"name": "Reactive Defenses: Def",
+"key": "Boosts.Crafted_Reactive_Defenses_A.Crafted_Reactive_Defenses_A"
+},
+{
+"name": "Reactive Defenses: Def/End",
+"key": "Boosts.Crafted_Reactive_Defenses_B.Crafted_Reactive_Defenses_B"
+},
+{
+"name": "Reactive Defenses: End/Rech",
+"key": "Boosts.Crafted_Reactive_Defenses_C.Crafted_Reactive_Defenses_C"
+},
+{
+"name": "Reactive Defenses: Def/Rech",
+"key": "Boosts.Crafted_Reactive_Defenses_D.Crafted_Reactive_Defenses_D"
+},
+{
+"name": "Reactive Defenses: Def/End/Rech",
+"key": "Boosts.Crafted_Reactive_Defenses_E.Crafted_Reactive_Defenses_E"
+},
+{
+"name": "Reactive Defenses: Scaling Dam Res (3% - 13%)",
+"key": "Boosts.Crafted_Reactive_Defenses_F.Crafted_Reactive_Defenses_F"
+}
+]
+},
+{
+"key": "red_fortune",
+"name": "Red Fortune",
+"group": "Defense",
+"conv": [
+"Rarity: Uncommon",
+"Category: Defense"
+],
+"min": 25,
+"max": 50,
+"pieces": [
+{
+"name": "Red Fortune: Def/End",
+"key": "Boosts.Crafted_Red_Fortune_A.Crafted_Red_Fortune_A"
+},
+{
+"name": "Red Fortune: Def/Rech",
+"key": "Boosts.Crafted_Red_Fortune_B.Crafted_Red_Fortune_B"
+},
+{
+"name": "Red Fortune: End/Rech",
+"key": "Boosts.Crafted_Red_Fortune_C.Crafted_Red_Fortune_C"
+},
+{
+"name": "Red Fortune: Def/End/Rech",
+"key": "Boosts.Crafted_Red_Fortune_D.Crafted_Red_Fortune_D"
+},
+{
+"name": "Red Fortune: Def",
+"key": "Boosts.Crafted_Red_Fortune_E.Crafted_Red_Fortune_E"
+},
+{
+"name": "Red Fortune: End",
+"key": "Boosts.Crafted_Red_Fortune_F.Crafted_Red_Fortune_F"
+}
+]
+},
+{
+"key": "luck_of_the_gambler",
+"name": "Luck of the Gambler",
+"group": "Defense",
+"conv": [
+"Rarity: Rare",
+"Category: Defense"
+],
+"min": 25,
+"max": 50,
+"pieces": [
+{
+"name": "Luck of the Gambler: Def/End",
+"key": "Boosts.Crafted_Luck_of_the_Gambler_A.Crafted_Luck_of_the_Gambler_A"
+},
+{
+"name": "Luck of the Gambler: Def/Rech",
+"key": "Boosts.Crafted_Luck_of_the_Gambler_B.Crafted_Luck_of_the_Gambler_B"
+},
+{
+"name": "Luck of the Gambler: End/Rech",
+"key": "Boosts.Crafted_Luck_of_the_Gambler_C.Crafted_Luck_of_the_Gambler_C"
+},
+{
+"name": "Luck of the Gambler: Def/End/Rech",
+"key": "Boosts.Crafted_Luck_of_the_Gambler_D.Crafted_Luck_of_the_Gambler_D"
+},
+{
+"name": "Luck of the Gambler: Def",
+"key": "Boosts.Crafted_Luck_of_the_Gambler_E.Crafted_Luck_of_the_Gambler_E"
+},
+{
+"name": "Luck of the Gambler: Def/7.5% Rech Time",
+"key": "Boosts.Crafted_Luck_of_the_Gambler_F.Crafted_Luck_of_the_Gambler_F"
+}
+]
+},
+{
+"key": "shield_wall",
+"name": "Shield Wall",
+"group": "Defense",
+"conv": [
+"Rarity: PvP"
+],
+"min": 10,
+"max": 50,
+"pieces": [
+{
+"name": "Shield Wall: Def/End",
+"key": "Boosts.Crafted_Shield_Wall_A.Crafted_Shield_Wall_A"
+},
+{
+"name": "Shield Wall: Def/Rech",
+"key": "Boosts.Crafted_Shield_Wall_B.Crafted_Shield_Wall_B"
+},
+{
+"name": "Shield Wall: End/Rech",
+"key": "Boosts.Crafted_Shield_Wall_C.Crafted_Shield_Wall_C"
+},
+{
+"name": "Shield Wall: Def/End/Rech",
+"key": "Boosts.Crafted_Shield_Wall_D.Crafted_Shield_Wall_D"
+},
+{
+"name": "Shield Wall: Defense",
+"key": "Boosts.Crafted_Shield_Wall_E.Crafted_Shield_Wall_E"
+},
+{
+"name": "Shield Wall: TP Prot/5% Res(All)",
+"key": "Boosts.Crafted_Shield_Wall_F.Crafted_Shield_Wall_F"
+}
+]
+},
+{
+"key": "steadfast_protection",
+"name": "Steadfast Protection",
+"group": "Resist Damage",
+"conv": [
+"Rarity: Uncommon",
+"Category: Resist"
+],
+"min": 10,
+"max": 30,
+"pieces": [
+{
+"name": "Steadfast Protection: Res/End",
+"key": "Boosts.Crafted_Steadfast_Protection_A.Crafted_Steadfast_Protection_A"
+},
+{
+"name": "Steadfast Protection: Res/3% Def(All)",
+"key": "Boosts.Crafted_Steadfast_Protection_B.Crafted_Steadfast_Protection_B"
+},
+{
+"name": "Steadfast Protection: Mag 4 Knockback Prot",
+"key": "Boosts.Crafted_Steadfast_Protection_C.Crafted_Steadfast_Protection_C"
+}
+]
+},
+{
+"key": "impervious_skin",
+"name": "Impervious Skin",
+"group": "Resist Damage",
+"conv": [
+"Rarity: Rare",
+"Category: Resist"
+],
+"min": 10,
+"max": 30,
+"pieces": [
+{
+"name": "Impervious Skin: Res/End",
+"key": "Boosts.Crafted_Impervious_Skin_A.Crafted_Impervious_Skin_A"
+},
+{
+"name": "Impervious Skin: Res/Rech",
+"key": "Boosts.Crafted_Impervious_Skin_B.Crafted_Impervious_Skin_B"
+},
+{
+"name": "Impervious Skin: End/Rech",
+"key": "Boosts.Crafted_Impervious_Skin_C.Crafted_Impervious_Skin_C"
+},
+{
+"name": "Impervious Skin: Res/End/Rech",
+"key": "Boosts.Crafted_Impervious_Skin_D.Crafted_Impervious_Skin_D"
+},
+{
+"name": "Impervious Skin: 7.5% Mez Res /25% Regen",
+"key": "Boosts.Crafted_Impervious_Skin_E.Crafted_Impervious_Skin_E"
+}
+]
+},
+{
+"key": "reactive_armor",
+"name": "Reactive Armor",
+"group": "Resist Damage",
+"conv": [
+"Rarity: Uncommon",
+"Category: Resist"
+],
+"min": 15,
+"max": 40,
+"pieces": [
+{
+"name": "Reactive Armor: Res/End",
+"key": "Boosts.Crafted_Reactive_Armor_A.Crafted_Reactive_Armor_A"
+},
+{
+"name": "Reactive Armor: Res/Rech",
+"key": "Boosts.Crafted_Reactive_Armor_B.Crafted_Reactive_Armor_B"
+},
+{
+"name": "Reactive Armor: End/Rech",
+"key": "Boosts.Crafted_Reactive_Armor_C.Crafted_Reactive_Armor_C"
+},
+{
+"name": "Reactive Armor: Res/End/Rech",
+"key": "Boosts.Crafted_Reactive_Armor_D.Crafted_Reactive_Armor_D"
+},
+{
+"name": "Reactive Armor: Res",
+"key": "Boosts.Crafted_Reactive_Armor_E.Crafted_Reactive_Armor_E"
+},
+{
+"name": "Reactive Armor: End",
+"key": "Boosts.Crafted_Reactive_Armor_F.Crafted_Reactive_Armor_F"
+}
+]
+},
+{
+"key": "impervium_armor",
+"name": "Impervium Armor",
+"group": "Resist Damage",
+"conv": [
+"Rarity: Rare",
+"Category: Resist"
+],
+"min": 15,
+"max": 40,
+"pieces": [
+{
+"name": "Impervium Armor: Res/End",
+"key": "Boosts.Crafted_Impervium_Armor_A.Crafted_Impervium_Armor_A"
+},
+{
+"name": "Impervium Armor: Res/Rech",
+"key": "Boosts.Crafted_Impervium_Armor_B.Crafted_Impervium_Armor_B"
+},
+{
+"name": "Impervium Armor: End/Rech",
+"key": "Boosts.Crafted_Impervium_Armor_C.Crafted_Impervium_Armor_C"
+},
+{
+"name": "Impervium Armor: Res/End/Rech",
+"key": "Boosts.Crafted_Impervium_Armor_D.Crafted_Impervium_Armor_D"
+},
+{
+"name": "Impervium Armor: Res",
+"key": "Boosts.Crafted_Impervium_Armor_E.Crafted_Impervium_Armor_E"
+},
+{
+"name": "Impervium Armor: 6% Psi Res",
+"key": "Boosts.Crafted_Impervium_Armor_F.Crafted_Impervium_Armor_F"
+}
+]
+},
+{
+"key": "unbreakable_guard",
+"name": "Unbreakable Guard",
+"group": "Resist Damage",
+"conv": [
+"Rarity: Rare",
+"Category: Resist"
+],
+"min": 20,
+"max": 50,
+"pieces": [
+{
+"name": "Unbreakable Guard: Res",
+"key": "Boosts.Crafted_Unbreakable_Guard_A.Crafted_Unbreakable_Guard_A"
+},
+{
+"name": "Unbreakable Guard: Res/End",
+"key": "Boosts.Crafted_Unbreakable_Guard_B.Crafted_Unbreakable_Guard_B"
+},
+{
+"name": "Unbreakable Guard: End/Rech",
+"key": "Boosts.Crafted_Unbreakable_Guard_C.Crafted_Unbreakable_Guard_C"
+},
+{
+"name": "Unbreakable Guard: Res/Rech",
+"key": "Boosts.Crafted_Unbreakable_Guard_D.Crafted_Unbreakable_Guard_D"
+},
+{
+"name": "Unbreakable Guard: Res/End/Rech",
+"key": "Boosts.Crafted_Unbreakable_Guard_E.Crafted_Unbreakable_Guard_E"
+},
+{
+"name": "Unbreakable Guard: 7.5% Max HP",
+"key": "Boosts.Crafted_Unbreakable_Guard_F.Crafted_Unbreakable_Guard_F"
+}
+]
+},
+{
+"key": "titanium_coating",
+"name": "Titanium Coating",
+"group": "Resist Damage",
+"conv": [
+"Rarity: Uncommon",
+"Category: Resist"
+],
+"min": 25,
+"max": 50,
+"pieces": [
+{
+"name": "Titanium Coating: Res/End",
+"key": "Boosts.Crafted_Titanium_Coating_A.Crafted_Titanium_Coating_A"
+},
+{
+"name": "Titanium Coating: Res/Rech",
+"key": "Boosts.Crafted_Titanium_Coating_B.Crafted_Titanium_Coating_B"
+},
+{
+"name": "Titanium Coating: End/Rech",
+"key": "Boosts.Crafted_Titanium_Coating_C.Crafted_Titanium_Coating_C"
+},
+{
+"name": "Titanium Coating: Res/End/Rech",
+"key": "Boosts.Crafted_Titanium_Coating_D.Crafted_Titanium_Coating_D"
+},
+{
+"name": "Titanium Coating: Res",
+"key": "Boosts.Crafted_Titanium_Coating_E.Crafted_Titanium_Coating_E"
+},
+{
+"name": "Titanium Coating: End",
+"key": "Boosts.Crafted_Titanium_Coating_F.Crafted_Titanium_Coating_F"
+}
+]
+},
+{
+"key": "aegis",
+"name": "Aegis",
+"group": "Resist Damage",
+"conv": [
+"Rarity: Rare",
+"Category: Resist"
+],
+"min": 25,
+"max": 50,
+"pieces": [
+{
+"name": "Aegis: Res/End",
+"key": "Boosts.Crafted_Aegis_A.Crafted_Aegis_A"
+},
+{
+"name": "Aegis: Res/Rech",
+"key": "Boosts.Crafted_Aegis_B.Crafted_Aegis_B"
+},
+{
+"name": "Aegis: End/Rech",
+"key": "Boosts.Crafted_Aegis_C.Crafted_Aegis_C"
+},
+{
+"name": "Aegis: Res/End/Rech",
+"key": "Boosts.Crafted_Aegis_D.Crafted_Aegis_D"
+},
+{
+"name": "Aegis: Res",
+"key": "Boosts.Crafted_Aegis_E.Crafted_Aegis_E"
+},
+{
+"name": "Aegis: 5% Psi Res/20% Mez Res",
+"key": "Boosts.Crafted_Aegis_F.Crafted_Aegis_F"
+}
+]
+},
+{
+"key": "gladiator_s_armor",
+"name": "Gladiator's Armor",
+"group": "Resist Damage",
+"conv": [
+"Rarity: PvP"
+],
+"min": 10,
+"max": 50,
+"pieces": [
+{
+"name": "Gladiator's Armor: Res/End",
+"key": "Boosts.Crafted_Gladiator_s_Armor_A.Crafted_Gladiator_s_Armor_A"
+},
+{
+"name": "Gladiator's Armor: Res/Rech",
+"key": "Boosts.Crafted_Gladiator_s_Armor_B.Crafted_Gladiator_s_Armor_B"
+},
+{
+"name": "Gladiator's Armor: End/Rech",
+"key": "Boosts.Crafted_Gladiator_s_Armor_C.Crafted_Gladiator_s_Armor_C"
+},
+{
+"name": "Gladiator's Armor: Res/End/Rech",
+"key": "Boosts.Crafted_Gladiator_s_Armor_D.Crafted_Gladiator_s_Armor_D"
+},
+{
+"name": "Gladiator's Armor: Resistance",
+"key": "Boosts.Crafted_Gladiator_s_Armor_E.Crafted_Gladiator_s_Armor_E"
+},
+{
+"name": "Gladiator's Armor: TP Prot/3% Def(All)",
+"key": "Boosts.Crafted_Gladiator_s_Armor_F.Crafted_Gladiator_s_Armor_F"
+}
+]
+},
+{
+"key": "befuddling_aura",
+"name": "Befuddling Aura",
+"group": "Confuse",
+"conv": [
+"Rarity: Uncommon",
+"Category: Confuse"
+],
+"min": 10,
+"max": 30,
+"pieces": [
+{
+"name": "Befuddling Aura: Acc/Rech",
+"key": "Boosts.Crafted_Befuddling_Aura_A.Crafted_Befuddling_Aura_A"
+},
+{
+"name": "Befuddling Aura: End/Conf",
+"key": "Boosts.Crafted_Befuddling_Aura_B.Crafted_Befuddling_Aura_B"
+},
+{
+"name": "Befuddling Aura: Acc/End",
+"key": "Boosts.Crafted_Befuddling_Aura_C.Crafted_Befuddling_Aura_C"
+},
+{
+"name": "Befuddling Aura: Conf/Range",
+"key": "Boosts.Crafted_Befuddling_Aura_D.Crafted_Befuddling_Aura_D"
+},
+{
+"name": "Befuddling Aura: Acc/Conf/Rech",
+"key": "Boosts.Crafted_Befuddling_Aura_E.Crafted_Befuddling_Aura_E"
+}
+]
+},
+{
+"key": "cacophony",
+"name": "Cacophony",
+"group": "Confuse",
+"conv": [
+"Rarity: Rare",
+"Category: Confuse"
+],
+"min": 10,
+"max": 30,
+"pieces": [
+{
+"name": "Cacophony: Acc/Rech",
+"key": "Boosts.Crafted_Cacophony_A.Crafted_Cacophony_A"
+},
+{
+"name": "Cacophony: End/Conf",
+"key": "Boosts.Crafted_Cacophony_B.Crafted_Cacophony_B"
+},
+{
+"name": "Cacophony: Acc/End",
+"key": "Boosts.Crafted_Cacophony_C.Crafted_Cacophony_C"
+},
+{
+"name": "Cacophony: Conf/Range",
+"key": "Boosts.Crafted_Cacophony_D.Crafted_Cacophony_D"
+},
+{
+"name": "Cacophony: Acc/Conf/Rech",
+"key": "Boosts.Crafted_Cacophony_E.Crafted_Cacophony_E"
+},
+{
+"name": "Cacophony: Chance for Energy Dam",
+"key": "Boosts.Crafted_Cacophony_F.Crafted_Cacophony_F"
+}
+]
+},
+{
+"key": "perplex",
+"name": "Perplex",
+"group": "Confuse",
+"conv": [
+"Rarity: Uncommon",
+"Category: Confuse"
+],
+"min": 20,
+"max": 50,
+"pieces": [
+{
+"name": "Perplex: Acc/Rech",
+"key": "Boosts.Crafted_Perplex_A.Crafted_Perplex_A"
+},
+{
+"name": "Perplex: End/Conf",
+"key": "Boosts.Crafted_Perplex_B.Crafted_Perplex_B"
+},
+{
+"name": "Perplex: Acc/End",
+"key": "Boosts.Crafted_Perplex_C.Crafted_Perplex_C"
+},
+{
+"name": "Perplex: Conf/Range",
+"key": "Boosts.Crafted_Perplex_D.Crafted_Perplex_D"
+},
+{
+"name": "Perplex: Acc/Conf/Rech",
+"key": "Boosts.Crafted_Perplex_E.Crafted_Perplex_E"
+},
+{
+"name": "Perplex: Rech/Conf",
+"key": "Boosts.Crafted_Perplex_F.Crafted_Perplex_F"
+}
+]
+},
+{
+"key": "malaise_s_illusions",
+"name": "Malaise's Illusions",
+"group": "Confuse",
+"conv": [
+"Rarity: Rare",
+"Category: Confuse"
+],
+"min": 20,
+"max": 50,
+"pieces": [
+{
+"name": "Malaise's Illusions: Acc/Rech",
+"key": "Boosts.Crafted_Malaise_s_Illusions_A.Crafted_Malaise_s_Illusions_A"
+},
+{
+"name": "Malaise's Illusions: End/Conf",
+"key": "Boosts.Crafted_Malaise_s_Illusions_B.Crafted_Malaise_s_Illusions_B"
+},
+{
+"name": "Malaise's Illusions: Acc/End",
+"key": "Boosts.Crafted_Malaise_s_Illusions_C.Crafted_Malaise_s_Illusions_C"
+},
+{
+"name": "Malaise's Illusions: Conf/Range",
+"key": "Boosts.Crafted_Malaise_s_Illusions_D.Crafted_Malaise_s_Illusions_D"
+},
+{
+"name": "Malaise's Illusions: Acc/Conf/Rech",
+"key": "Boosts.Crafted_Malaise_s_Illusions_E.Crafted_Malaise_s_Illusions_E"
+},
+{
+"name": "Malaise's Illusions: Chance for Psionic Dam",
+"key": "Boosts.Crafted_Malaise_s_Illusions_F.Crafted_Malaise_s_Illusions_F"
+}
+]
+},
+{
+"key": "coercive_persuasion",
+"name": "Coercive Persuasion",
+"group": "Confuse",
+"conv": [
+"Rarity: Very Rare"
+],
+"min": 50,
+"max": 50,
+"pieces": [
+{
+"name": "Coercive Persuasion: Conf (Superior)",
+"key": "Boosts.Crafted_Coercive_Persuasion_A.Crafted_Coercive_Persuasion_A"
+},
+{
+"name": "Coercive Persuasion: Conf/Rech (Superior)",
+"key": "Boosts.Crafted_Coercive_Persuasion_B.Crafted_Coercive_Persuasion_B"
+},
+{
+"name": "Coercive Persuasion: Conf/Rech/Acc (Superior)",
+"key": "Boosts.Crafted_Coercive_Persuasion_C.Crafted_Coercive_Persuasion_C"
+},
+{
+"name": "Coercive Persuasion: Rech/Acc (Superior)",
+"key": "Boosts.Crafted_Coercive_Persuasion_D.Crafted_Coercive_Persuasion_D"
+},
+{
+"name": "Coercive Persuasion: Conf/End (Superior)",
+"key": "Boosts.Crafted_Coercive_Persuasion_E.Crafted_Coercive_Persuasion_E"
+},
+{
+"name": "Coercive Persuasion: Contagious Confusion",
+"key": "Boosts.Crafted_Coercive_Persuasion_F.Crafted_Coercive_Persuasion_F"
+}
+]
+},
+{
+"key": "horror",
+"name": "Horror",
+"group": "Fear",
+"conv": [
+"Rarity: Uncommon",
+"Category: Fear"
+],
+"min": 10,
+"max": 30,
+"pieces": [
+{
+"name": "Horror: Acc/Rech",
+"key": "Boosts.Crafted_Horror_A.Crafted_Horror_A"
+},
+{
+"name": "Horror: End/Fear",
+"key": "Boosts.Crafted_Horror_B.Crafted_Horror_B"
+},
+{
+"name": "Horror: Acc/End",
+"key": "Boosts.Crafted_Horror_C.Crafted_Horror_C"
+},
+{
+"name": "Horror: Fear/Range",
+"key": "Boosts.Crafted_Horror_D.Crafted_Horror_D"
+},
+{
+"name": "Horror: Acc/Fear/Rech",
+"key": "Boosts.Crafted_Horror_E.Crafted_Horror_E"
+}
+]
+},
+{
+"key": "unspeakable_terror",
+"name": "Unspeakable Terror",
+"group": "Fear",
+"conv": [
+"Rarity: Rare",
+"Category: Fear"
+],
+"min": 10,
+"max": 30,
+"pieces": [
+{
+"name": "Unspeakable Terror: Acc/Rech",
+"key": "Boosts.Crafted_Unspeakable_Terror_A.Crafted_Unspeakable_Terror_A"
+},
+{
+"name": "Unspeakable Terror: End/Fear",
+"key": "Boosts.Crafted_Unspeakable_Terror_B.Crafted_Unspeakable_Terror_B"
+},
+{
+"name": "Unspeakable Terror: Acc/End",
+"key": "Boosts.Crafted_Unspeakable_Terror_C.Crafted_Unspeakable_Terror_C"
+},
+{
+"name": "Unspeakable Terror: Fear/Range",
+"key": "Boosts.Crafted_Unspeakable_Terror_D.Crafted_Unspeakable_Terror_D"
+},
+{
+"name": "Unspeakable Terror: Acc/Fear/Rech",
+"key": "Boosts.Crafted_Unspeakable_Terror_E.Crafted_Unspeakable_Terror_E"
+},
+{
+"name": "Unspeakable Terror: Chance for Stun",
+"key": "Boosts.Crafted_Unspeakable_Terror_F.Crafted_Unspeakable_Terror_F"
+}
+]
+},
+{
+"key": "nightmare",
+"name": "Nightmare",
+"group": "Fear",
+"conv": [
+"Rarity: Uncommon",
+"Category: Fear"
+],
+"min": 20,
+"max": 50,
+"pieces": [
+{
+"name": "Nightmare: Acc/Rech",
+"key": "Boosts.Crafted_Nightmare_A.Crafted_Nightmare_A"
+},
+{
+"name": "Nightmare: End/Fear",
+"key": "Boosts.Crafted_Nightmare_B.Crafted_Nightmare_B"
+},
+{
+"name": "Nightmare: Acc/End",
+"key": "Boosts.Crafted_Nightmare_C.Crafted_Nightmare_C"
+},
+{
+"name": "Nightmare: Fear/Range",
+"key": "Boosts.Crafted_Nightmare_D.Crafted_Nightmare_D"
+},
+{
+"name": "Nightmare: Acc/Fear/Rech",
+"key": "Boosts.Crafted_Nightmare_E.Crafted_Nightmare_E"
+},
+{
+"name": "Nightmare: Acc/Fear",
+"key": "Boosts.Crafted_Nightmare_F.Crafted_Nightmare_F"
+}
+]
+},
+{
+"key": "glimpse_of_the_abyss",
+"name": "Glimpse of the Abyss",
+"group": "Fear",
+"conv": [
+"Rarity: Rare",
+"Category: Fear"
+],
+"min": 20,
+"max": 50,
+"pieces": [
+{
+"name": "Glimpse of the Abyss: Acc/Rech",
+"key": "Boosts.Crafted_Glimpse_of_the_Abyss_A.Crafted_Glimpse_of_the_Abyss_A"
+},
+{
+"name": "Glimpse of the Abyss: End/Fear",
+"key": "Boosts.Crafted_Glimpse_of_the_Abyss_B.Crafted_Glimpse_of_the_Abyss_B"
+},
+{
+"name": "Glimpse of the Abyss: Acc/End",
+"key": "Boosts.Crafted_Glimpse_of_the_Abyss_C.Crafted_Glimpse_of_the_Abyss_C"
+},
+{
+"name": "Glimpse of the Abyss: Fear/Range",
+"key": "Boosts.Crafted_Glimpse_of_the_Abyss_D.Crafted_Glimpse_of_the_Abyss_D"
+},
+{
+"name": "Glimpse of the Abyss: Acc/Fear/Rech",
+"key": "Boosts.Crafted_Glimpse_of_the_Abyss_E.Crafted_Glimpse_of_the_Abyss_E"
+},
+{
+"name": "Glimpse of the Abyss: Chance for Psionic Damage",
+"key": "Boosts.Crafted_Glimpse_of_the_Abyss_F.Crafted_Glimpse_of_the_Abyss_F"
+}
+]
+},
+{
+"key": "paralytic",
+"name": "Paralytic",
+"group": "Hold",
+"conv": [
+"Rarity: Uncommon",
+"Category: Hold"
+],
+"min": 10,
+"max": 30,
+"pieces": [
+{
+"name": "Paralytic: Acc/Rech",
+"key": "Boosts.Crafted_Paralytic_A.Crafted_Paralytic_A"
+},
+{
+"name": "Paralytic: End/Hold",
+"key": "Boosts.Crafted_Paralytic_B.Crafted_Paralytic_B"
+},
+{
+"name": "Paralytic: Acc/End",
+"key": "Boosts.Crafted_Paralytic_C.Crafted_Paralytic_C"
+},
+{
+"name": "Paralytic: Hold/Range",
+"key": "Boosts.Crafted_Paralytic_D.Crafted_Paralytic_D"
+},
+{
+"name": "Paralytic: Acc/Hold/Rech",
+"key": "Boosts.Crafted_Paralytic_E.Crafted_Paralytic_E"
+}
+]
+},
+{
+"key": "neuronic_shutdown",
+"name": "Neuronic Shutdown",
+"group": "Hold",
+"conv": [
+"Rarity: Rare",
+"Category: Hold"
+],
+"min": 10,
+"max": 30,
+"pieces": [
+{
+"name": "Neuronic Shutdown: Acc/Rech",
+"key": "Boosts.Crafted_Neuronic_Shutdown_A.Crafted_Neuronic_Shutdown_A"
+},
+{
+"name": "Neuronic Shutdown: End/Hold",
+"key": "Boosts.Crafted_Neuronic_Shutdown_B.Crafted_Neuronic_Shutdown_B"
+},
+{
+"name": "Neuronic Shutdown: Acc/End",
+"key": "Boosts.Crafted_Neuronic_Shutdown_C.Crafted_Neuronic_Shutdown_C"
+},
+{
+"name": "Neuronic Shutdown: Hold/Range",
+"key": "Boosts.Crafted_Neuronic_Shutdown_D.Crafted_Neuronic_Shutdown_D"
+},
+{
+"name": "Neuronic Shutdown: Acc/Hold/Rech",
+"key": "Boosts.Crafted_Neuronic_Shutdown_E.Crafted_Neuronic_Shutdown_E"
+},
+{
+"name": "Neuronic Shutdown: Chance for Psionic Dam",
+"key": "Boosts.Crafted_Neuronic_Shutdown_F.Crafted_Neuronic_Shutdown_F"
+}
+]
+},
+{
+"key": "basilisk_s_gaze",
+"name": "Basilisk's Gaze",
+"group": "Hold",
+"conv": [
+"Rarity: Rare",
+"Category: Hold"
+],
+"min": 10,
+"max": 30,
+"pieces": [
+{
+"name": "Basilisk's Gaze: Acc/Hold",
+"key": "Boosts.Crafted_Basilisk_s_Gaze_A.Crafted_Basilisk_s_Gaze_A"
+},
+{
+"name": "Basilisk's Gaze: Acc/Rech",
+"key": "Boosts.Crafted_Basilisk_s_Gaze_B.Crafted_Basilisk_s_Gaze_B"
+},
+{
+"name": "Basilisk's Gaze: Rech/Hold",
+"key": "Boosts.Crafted_Basilisk_s_Gaze_C.Crafted_Basilisk_s_Gaze_C"
+},
+{
+"name": "Basilisk's Gaze: End/Rech/Hold",
+"key": "Boosts.Crafted_Basilisk_s_Gaze_D.Crafted_Basilisk_s_Gaze_D"
+},
+{
+"name": "Basilisk's Gaze: Acc/End/Rech/Hold",
+"key": "Boosts.Crafted_Basilisk_s_Gaze_E.Crafted_Basilisk_s_Gaze_E"
+},
+{
+"name": "Basilisk's Gaze: Chance for -Rech",
+"key": "Boosts.Crafted_Basilisk_s_Gaze_F.Crafted_Basilisk_s_Gaze_F"
+}
+]
+},
+{
+"key": "essence_of_curare",
+"name": "Essence of Curare",
+"group": "Hold",
+"conv": [
+"Rarity: Uncommon",
+"Category: Hold"
+],
+"min": 20,
+"max": 50,
+"pieces": [
+{
+"name": "Essence of Curare: Acc/Rech",
+"key": "Boosts.Crafted_Essence_of_Curare_A.Crafted_Essence_of_Curare_A"
+},
+{
+"name": "Essence of Curare: End/Hold",
+"key": "Boosts.Crafted_Essence_of_Curare_B.Crafted_Essence_of_Curare_B"
+},
+{
+"name": "Essence of Curare: Acc/End",
+"key": "Boosts.Crafted_Essence_of_Curare_C.Crafted_Essence_of_Curare_C"
+},
+{
+"name": "Essence of Curare: Hold/Range",
+"key": "Boosts.Crafted_Essence_of_Curare_D.Crafted_Essence_of_Curare_D"
+},
+{
+"name": "Essence of Curare: Acc/Hold",
+"key": "Boosts.Crafted_Essence_of_Curare_E.Crafted_Essence_of_Curare_E"
+},
+{
+"name": "Essence of Curare: Acc/Hold/Rech",
+"key": "Boosts.Crafted_Essence_of_Curare_F.Crafted_Essence_of_Curare_F"
+}
+]
+},
+{
+"key": "ghost_widow_s_embrace",
+"name": "Ghost Widow's Embrace",
+"group": "Hold",
+"conv": [
+"Rarity: Rare",
+"Category: Hold"
+],
+"min": 20,
+"max": 50,
+"pieces": [
+{
+"name": "Ghost Widow's Embrace: Acc/Rech",
+"key": "Boosts.Crafted_Ghost_Widow_s_Embrace_A.Crafted_Ghost_Widow_s_Embrace_A"
+},
+{
+"name": "Ghost Widow's Embrace: End/Hold",
+"key": "Boosts.Crafted_Ghost_Widow_s_Embrace_B.Crafted_Ghost_Widow_s_Embrace_B"
+},
+{
+"name": "Ghost Widow's Embrace: Acc/End",
+"key": "Boosts.Crafted_Ghost_Widow_s_Embrace_C.Crafted_Ghost_Widow_s_Embrace_C"
+},
+{
+"name": "Ghost Widow's Embrace: Hold/Range",
+"key": "Boosts.Crafted_Ghost_Widow_s_Embrace_D.Crafted_Ghost_Widow_s_Embrace_D"
+},
+{
+"name": "Ghost Widow's Embrace: Acc/Hold/Rech",
+"key": "Boosts.Crafted_Ghost_Widow_s_Embrace_E.Crafted_Ghost_Widow_s_Embrace_E"
+},
+{
+"name": "Ghost Widow's Embrace: Chance for Psionic Dam",
+"key": "Boosts.Crafted_Ghost_Widow_s_Embrace_F.Crafted_Ghost_Widow_s_Embrace_F"
+}
+]
+},
+{
+"key": "lockdown",
+"name": "Lockdown",
+"group": "Hold",
+"conv": [
+"Rarity: Rare",
+"Category: Hold"
+],
+"min": 30,
+"max": 50,
+"pieces": [
+{
+"name": "Lockdown: Acc/Hold",
+"key": "Boosts.Crafted_Lockdown_A.Crafted_Lockdown_A"
+},
+{
+"name": "Lockdown: Acc/Rech",
+"key": "Boosts.Crafted_Lockdown_B.Crafted_Lockdown_B"
+},
+{
+"name": "Lockdown: Rech/Hold",
+"key": "Boosts.Crafted_Lockdown_C.Crafted_Lockdown_C"
+},
+{
+"name": "Lockdown: End/Rech/Hold",
+"key": "Boosts.Crafted_Lockdown_D.Crafted_Lockdown_D"
+},
+{
+"name": "Lockdown: Acc/End/Rech/Hold",
+"key": "Boosts.Crafted_Lockdown_E.Crafted_Lockdown_E"
+},
+{
+"name": "Lockdown: Chance for Mag 2 Hold",
+"key": "Boosts.Crafted_Lockdown_F.Crafted_Lockdown_F"
+}
+]
+},
+{
+"key": "unbreakable_constraint",
+"name": "Unbreakable Constraint",
+"group": "Hold",
+"conv": [
+"Rarity: Very Rare"
+],
+"min": 50,
+"max": 50,
+"pieces": [
+{
+"name": "Unbreakable Constraint: Hold (Superior)",
+"key": "Boosts.Crafted_Unbreakable_Constraint_A.Crafted_Unbreakable_Constraint_A"
+},
+{
+"name": "Unbreakable Constraint: Hold/Rech (Superior)",
+"key": "Boosts.Crafted_Unbreakable_Constraint_B.Crafted_Unbreakable_Constraint_B"
+},
+{
+"name": "Unbreakable Constraint: Hold/Rech/Acc (Superior)",
+"key": "Boosts.Crafted_Unbreakable_Constraint_C.Crafted_Unbreakable_Constraint_C"
+},
+{
+"name": "Unbreakable Constraint: Rech/Acc (Superior)",
+"key": "Boosts.Crafted_Unbreakable_Constraint_D.Crafted_Unbreakable_Constraint_D"
+},
+{
+"name": "Unbreakable Constraint: Hold/End (Superior)",
+"key": "Boosts.Crafted_Unbreakable_Constraint_E.Crafted_Unbreakable_Constraint_E"
+},
+{
+"name": "Unbreakable Constraint: Chance for Smashing Dam",
+"key": "Boosts.Crafted_Unbreakable_Constraint_F.Crafted_Unbreakable_Constraint_F"
+}
+]
+},
+{
+"key": "gladiator_s_net",
+"name": "Gladiator's Net",
+"group": "Hold",
+"conv": [
+"Rarity: PvP"
+],
+"min": 10,
+"max": 50,
+"pieces": [
+{
+"name": "Gladiator's Net: Acc/Hold",
+"key": "Boosts.Crafted_Gladiator_s_Net_A.Crafted_Gladiator_s_Net_A"
+},
+{
+"name": "Gladiator's Net: Acc/Rech",
+"key": "Boosts.Crafted_Gladiator_s_Net_B.Crafted_Gladiator_s_Net_B"
+},
+{
+"name": "Gladiator's Net: Rech/Hold",
+"key": "Boosts.Crafted_Gladiator_s_Net_C.Crafted_Gladiator_s_Net_C"
+},
+{
+"name": "Gladiator's Net: End/Rech/Hold",
+"key": "Boosts.Crafted_Gladiator_s_Net_D.Crafted_Gladiator_s_Net_D"
+},
+{
+"name": "Gladiator's Net: Acc/End/Rech/Hold",
+"key": "Boosts.Crafted_Gladiator_s_Net_E.Crafted_Gladiator_s_Net_E"
+},
+{
+"name": "Gladiator's Net: Chance for Lethal Dam",
+"key": "Boosts.Crafted_Gladiator_s_Net_F.Crafted_Gladiator_s_Net_F"
+}
+]
+},
+{
+"key": "entomb",
+"name": "Entomb",
+"group": "Hold",
+"conv": [
+"Rarity: Winter Pack Series"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Entomb: Acc/Hold",
+"key": "Boosts.Crafted_Entomb_A.Crafted_Entomb_A"
+},
+{
+"name": "Entomb: Hold/Rech",
+"key": "Boosts.Crafted_Entomb_B.Crafted_Entomb_B"
+},
+{
+"name": "Entomb: End/Rech",
+"key": "Boosts.Crafted_Entomb_C.Crafted_Entomb_C"
+},
+{
+"name": "Entomb: Acc/Hold/End",
+"key": "Boosts.Crafted_Entomb_D.Crafted_Entomb_D"
+},
+{
+"name": "Entomb: Acc/Hold/End/Rech",
+"key": "Boosts.Crafted_Entomb_E.Crafted_Entomb_E"
+},
+{
+"name": "Entomb: Rech/Chance for +Absorb",
+"key": "Boosts.Crafted_Entomb_F.Crafted_Entomb_F"
+}
+]
+},
+{
+"key": "superior_entomb",
+"name": "Superior Entomb",
+"group": "Hold",
+"conv": [
+"Rarity: Superior Winter Pack Series"
+],
+"min": 1,
+"max": 1,
+"pieces": [
+{
+"name": "Superior Entomb: Acc/Hold",
+"key": "Boosts.Crafted_Superior_Entomb_A.Crafted_Superior_Entomb_A"
+},
+{
+"name": "Superior Entomb: Hold/Rech",
+"key": "Boosts.Crafted_Superior_Entomb_B.Crafted_Superior_Entomb_B"
+},
+{
+"name": "Superior Entomb: End/Rech",
+"key": "Boosts.Crafted_Superior_Entomb_C.Crafted_Superior_Entomb_C"
+},
+{
+"name": "Superior Entomb: Acc/Hold/End",
+"key": "Boosts.Crafted_Superior_Entomb_D.Crafted_Superior_Entomb_D"
+},
+{
+"name": "Superior Entomb: Acc/Hold/End/Rech",
+"key": "Boosts.Crafted_Superior_Entomb_E.Crafted_Superior_Entomb_E"
+},
+{
+"name": "Superior Entomb: Rech/Chance for +Absorb",
+"key": "Boosts.Crafted_Superior_Entomb_F.Crafted_Superior_Entomb_F"
+}
+]
+},
+{
+"key": "rooting_grasp",
+"name": "Rooting Grasp",
+"group": "Immobilize",
+"conv": [
+"Rarity: Uncommon",
+"Category: Immobilize"
+],
+"min": 10,
+"max": 30,
+"pieces": [
+{
+"name": "Rooting Grasp: Acc/Rech",
+"key": "Boosts.Crafted_Rooting_Grasp_A.Crafted_Rooting_Grasp_A"
+},
+{
+"name": "Rooting Grasp: End/Immob",
+"key": "Boosts.Crafted_Rooting_Grasp_B.Crafted_Rooting_Grasp_B"
+},
+{
+"name": "Rooting Grasp: Acc/End",
+"key": "Boosts.Crafted_Rooting_Grasp_C.Crafted_Rooting_Grasp_C"
+},
+{
+"name": "Rooting Grasp: Immob/Range",
+"key": "Boosts.Crafted_Rooting_Grasp_D.Crafted_Rooting_Grasp_D"
+},
+{
+"name": "Rooting Grasp: Acc/Immob/Rech",
+"key": "Boosts.Crafted_Rooting_Grasp_E.Crafted_Rooting_Grasp_E"
+}
+]
+},
+{
+"key": "debilitative_action",
+"name": "Debilitative Action",
+"group": "Immobilize",
+"conv": [
+"Rarity: Rare",
+"Category: Immobilize"
+],
+"min": 10,
+"max": 30,
+"pieces": [
+{
+"name": "Debilitative Action: Acc/Rech",
+"key": "Boosts.Crafted_Debilitative_Action_A.Crafted_Debilitative_Action_A"
+},
+{
+"name": "Debilitative Action: Immob/End",
+"key": "Boosts.Crafted_Debilitative_Action_B.Crafted_Debilitative_Action_B"
+},
+{
+"name": "Debilitative Action: Acc/End",
+"key": "Boosts.Crafted_Debilitative_Action_C.Crafted_Debilitative_Action_C"
+},
+{
+"name": "Debilitative Action: Immob/Range",
+"key": "Boosts.Crafted_Debilitative_Action_D.Crafted_Debilitative_Action_D"
+},
+{
+"name": "Debilitative Action: Acc/Immob/Rech",
+"key": "Boosts.Crafted_Debilitative_Action_E.Crafted_Debilitative_Action_E"
+},
+{
+"name": "Debilitative Action: Chance for Stun",
+"key": "Boosts.Crafted_Debilitative_Action_F.Crafted_Debilitative_Action_F"
+}
+]
+},
+{
+"key": "enfeebled_operation",
+"name": "Enfeebled Operation",
+"group": "Immobilize",
+"conv": [
+"Rarity: Uncommon",
+"Category: Immobilize"
+],
+"min": 20,
+"max": 50,
+"pieces": [
+{
+"name": "Enfeebled Operation: Acc/Rech",
+"key": "Boosts.Crafted_Enfeebled_Operation_A.Crafted_Enfeebled_Operation_A"
+},
+{
+"name": "Enfeebled Operation: End/Immob",
+"key": "Boosts.Crafted_Enfeebled_Operation_B.Crafted_Enfeebled_Operation_B"
+},
+{
+"name": "Enfeebled Operation: Acc/End",
+"key": "Boosts.Crafted_Enfeebled_Operation_C.Crafted_Enfeebled_Operation_C"
+},
+{
+"name": "Enfeebled Operation: Immob/Range",
+"key": "Boosts.Crafted_Enfeebled_Operation_D.Crafted_Enfeebled_Operation_D"
+},
+{
+"name": "Enfeebled Operation: Acc/Immob/Rech",
+"key": "Boosts.Crafted_Enfeebled_Operation_E.Crafted_Enfeebled_Operation_E"
+},
+{
+"name": "Enfeebled Operation: Acc/Immob",
+"key": "Boosts.Crafted_Enfeebled_Operation_F.Crafted_Enfeebled_Operation_F"
+}
+]
+},
+{
+"key": "trap_of_the_hunter",
+"name": "Trap of the Hunter",
+"group": "Immobilize",
+"conv": [
+"Rarity: Rare",
+"Category: Immobilize"
+],
+"min": 20,
+"max": 50,
+"pieces": [
+{
+"name": "Trap of the Hunter: Acc/Rech",
+"key": "Boosts.Crafted_Trap_of_the_Hunter_A.Crafted_Trap_of_the_Hunter_A"
+},
+{
+"name": "Trap of the Hunter: End/Immob",
+"key": "Boosts.Crafted_Trap_of_the_Hunter_B.Crafted_Trap_of_the_Hunter_B"
+},
+{
+"name": "Trap of the Hunter: Acc/End",
+"key": "Boosts.Crafted_Trap_of_the_Hunter_C.Crafted_Trap_of_the_Hunter_C"
+},
+{
+"name": "Trap of the Hunter: Immob/Acc",
+"key": "Boosts.Crafted_Trap_of_the_Hunter_D.Crafted_Trap_of_the_Hunter_D"
+},
+{
+"name": "Trap of the Hunter: Acc/Immob/Rech",
+"key": "Boosts.Crafted_Trap_of_the_Hunter_E.Crafted_Trap_of_the_Hunter_E"
+},
+{
+"name": "Trap of the Hunter: Chance for Lethal Dam",
+"key": "Boosts.Crafted_Trap_of_the_Hunter_F.Crafted_Trap_of_the_Hunter_F"
+}
+]
+},
+{
+"key": "gravitational_anchor",
+"name": "Gravitational Anchor",
+"group": "Immobilize",
+"conv": [
+"Rarity: Very Rare"
+],
+"min": 50,
+"max": 50,
+"pieces": [
+{
+"name": "Gravitational Anchor: Immob (Superior)",
+"key": "Boosts.Crafted_Gravitational_Anchor_A.Crafted_Gravitational_Anchor_A"
+},
+{
+"name": "Gravitational Anchor: Immob/Rech (Superior)",
+"key": "Boosts.Crafted_Gravitational_Anchor_B.Crafted_Gravitational_Anchor_B"
+},
+{
+"name": "Gravitational Anchor: Immob/Rech/Acc (Superior)",
+"key": "Boosts.Crafted_Gravitational_Anchor_C.Crafted_Gravitational_Anchor_C"
+},
+{
+"name": "Gravitational Anchor: Rech/Acc (Superior)",
+"key": "Boosts.Crafted_Gravitational_Anchor_D.Crafted_Gravitational_Anchor_D"
+},
+{
+"name": "Gravitational Anchor: Immob/End (Superior)",
+"key": "Boosts.Crafted_Gravitational_Anchor_E.Crafted_Gravitational_Anchor_E"
+},
+{
+"name": "Gravitational Anchor: Chance for Hold",
+"key": "Boosts.Crafted_Gravitational_Anchor_F.Crafted_Gravitational_Anchor_F"
+}
+]
+},
+{
+"key": "volley_of_velocity",
+"name": "Volley of Velocity",
+"group": "Knockback",
+"conv": [
+"Rarity: Uncommon",
+"Category: Knockback"
+],
+"min": 10,
+"max": 20,
+"pieces": [
+{
+"name": "Volley of Velocity: Knock/Dam",
+"key": "Boosts.Crafted_Volley_of_Velocity_A.Crafted_Volley_of_Velocity_A"
+},
+{
+"name": "Volley of Velocity: Knock/Acc",
+"key": "Boosts.Crafted_Volley_of_Velocity_B.Crafted_Volley_of_Velocity_B"
+},
+{
+"name": "Volley of Velocity: Knock/Rech",
+"key": "Boosts.Crafted_Volley_of_Velocity_C.Crafted_Volley_of_Velocity_C"
+}
+]
+},
+{
+"key": "explosive_strike",
+"name": "Explosive Strike",
+"group": "Knockback",
+"conv": [
+"Rarity: Rare",
+"Category: Knockback"
+],
+"min": 10,
+"max": 20,
+"pieces": [
+{
+"name": "Explosive Strike: Knock/Dam",
+"key": "Boosts.Crafted_Explosive_Strike_A.Crafted_Explosive_Strike_A"
+},
+{
+"name": "Explosive Strike: Knock/Acc",
+"key": "Boosts.Crafted_Explosive_Strike_B.Crafted_Explosive_Strike_B"
+},
+{
+"name": "Explosive Strike: Chance for Smashing Dam",
+"key": "Boosts.Crafted_Explosive_Strike_C.Crafted_Explosive_Strike_C"
+}
+]
+},
+{
+"key": "kinetic_crash",
+"name": "Kinetic Crash",
+"group": "Knockback",
+"conv": [
+"Rarity: Uncommon",
+"Category: Knockback"
+],
+"min": 21,
+"max": 50,
+"pieces": [
+{
+"name": "Kinetic Crash: Knock/Dam",
+"key": "Boosts.Crafted_Kinetic_Crash_A.Crafted_Kinetic_Crash_A"
+},
+{
+"name": "Kinetic Crash: Knock/Acc",
+"key": "Boosts.Crafted_Kinetic_Crash_B.Crafted_Kinetic_Crash_B"
+},
+{
+"name": "Kinetic Crash: Knock/Rech",
+"key": "Boosts.Crafted_Kinetic_Crash_C.Crafted_Kinetic_Crash_C"
+},
+{
+"name": "Kinetic Crash: Rech/End",
+"key": "Boosts.Crafted_Kinetic_Crash_D.Crafted_Kinetic_Crash_D"
+},
+{
+"name": "Kinetic Crash: Knock/Dam/End",
+"key": "Boosts.Crafted_Kinetic_Crash_E.Crafted_Kinetic_Crash_E"
+},
+{
+"name": "Kinetic Crash: Knock/Dam/Acc",
+"key": "Boosts.Crafted_Kinetic_Crash_F.Crafted_Kinetic_Crash_F"
+}
+]
+},
+{
+"key": "force_feedback",
+"name": "Force Feedback",
+"group": "Knockback",
+"conv": [
+"Rarity: Rare",
+"Category: Knockback"
+],
+"min": 21,
+"max": 50,
+"pieces": [
+{
+"name": "Force Feedback: Knock/Dam",
+"key": "Boosts.Crafted_Force_Feedback_A.Crafted_Force_Feedback_A"
+},
+{
+"name": "Force Feedback: Knock/Acc",
+"key": "Boosts.Crafted_Force_Feedback_B.Crafted_Force_Feedback_B"
+},
+{
+"name": "Force Feedback: Knock/Rech",
+"key": "Boosts.Crafted_Force_Feedback_C.Crafted_Force_Feedback_C"
+},
+{
+"name": "Force Feedback: Rech/End",
+"key": "Boosts.Crafted_Force_Feedback_D.Crafted_Force_Feedback_D"
+},
+{
+"name": "Force Feedback: Knock/Dam/End",
+"key": "Boosts.Crafted_Force_Feedback_E.Crafted_Force_Feedback_E"
+},
+{
+"name": "Force Feedback: Chance for +Rech",
+"key": "Boosts.Crafted_Force_Feedback_F.Crafted_Force_Feedback_F"
+}
+]
+},
+{
+"key": "sudden_acceleration",
+"name": "Sudden Acceleration",
+"group": "Knockback",
+"conv": [
+"Rarity: Rare",
+"Category: Knockback"
+],
+"min": 21,
+"max": 50,
+"pieces": [
+{
+"name": "Sudden Acceleration: Knock/Acc",
+"key": "Boosts.Crafted_Sudden_Acceleration_A.Crafted_Sudden_Acceleration_A"
+},
+{
+"name": "Sudden Acceleration: Knock/Rech",
+"key": "Boosts.Crafted_Sudden_Acceleration_B.Crafted_Sudden_Acceleration_B"
+},
+{
+"name": "Sudden Acceleration: Knock/Dam/End",
+"key": "Boosts.Crafted_Sudden_Acceleration_C.Crafted_Sudden_Acceleration_C"
+},
+{
+"name": "Sudden Acceleration: Knock/Dam/Rech",
+"key": "Boosts.Crafted_Sudden_Acceleration_D.Crafted_Sudden_Acceleration_D"
+},
+{
+"name": "Sudden Acceleration: Knock/Acc/Dam",
+"key": "Boosts.Crafted_Sudden_Acceleration_E.Crafted_Sudden_Acceleration_E"
+},
+{
+"name": "Sudden Acceleration: Knockback to Knockdown",
+"key": "Boosts.Crafted_Sudden_Acceleration_F.Crafted_Sudden_Acceleration_F"
+}
+]
+},
+{
+"key": "hibernation",
+"name": "Hibernation",
+"group": "Sleep",
+"conv": [
+"Rarity: Uncommon",
+"Category: Sleep"
+],
+"min": 10,
+"max": 30,
+"pieces": [
+{
+"name": "Hibernation: Acc/Rech",
+"key": "Boosts.Crafted_Hibernation_A.Crafted_Hibernation_A"
+},
+{
+"name": "Hibernation: End/Sleep",
+"key": "Boosts.Crafted_Hibernation_B.Crafted_Hibernation_B"
+},
+{
+"name": "Hibernation: Acc/End",
+"key": "Boosts.Crafted_Hibernation_C.Crafted_Hibernation_C"
+},
+{
+"name": "Hibernation: Sleep/Range",
+"key": "Boosts.Crafted_Hibernation_D.Crafted_Hibernation_D"
+},
+{
+"name": "Hibernation: Acc/Sleep/Rech",
+"key": "Boosts.Crafted_Hibernation_E.Crafted_Hibernation_E"
+}
+]
+},
+{
+"key": "induced_coma",
+"name": "Induced Coma",
+"group": "Sleep",
+"conv": [
+"Rarity: Rare",
+"Category: Sleep"
+],
+"min": 10,
+"max": 30,
+"pieces": [
+{
+"name": "Induced Coma: Acc/Rech",
+"key": "Boosts.Crafted_Induced_Coma_A.Crafted_Induced_Coma_A"
+},
+{
+"name": "Induced Coma: End/Sleep",
+"key": "Boosts.Crafted_Induced_Coma_B.Crafted_Induced_Coma_B"
+},
+{
+"name": "Induced Coma: Acc/End",
+"key": "Boosts.Crafted_Induced_Coma_C.Crafted_Induced_Coma_C"
+},
+{
+"name": "Induced Coma: Sleep/Range",
+"key": "Boosts.Crafted_Induced_Coma_D.Crafted_Induced_Coma_D"
+},
+{
+"name": "Induced Coma: Acc/Sleep/Rech",
+"key": "Boosts.Crafted_Induced_Coma_E.Crafted_Induced_Coma_E"
+},
+{
+"name": "Induced Coma: Chance for -Rech",
+"key": "Boosts.Crafted_Induced_Coma_F.Crafted_Induced_Coma_F"
+}
+]
+},
+{
+"key": "lethargic_repose",
+"name": "Lethargic Repose",
+"group": "Sleep",
+"conv": [
+"Rarity: Uncommon",
+"Category: Sleep"
+],
+"min": 20,
+"max": 50,
+"pieces": [
+{
+"name": "Lethargic Repose: Acc/Rech",
+"key": "Boosts.Crafted_Lethargic_Repose_A.Crafted_Lethargic_Repose_A"
+},
+{
+"name": "Lethargic Repose: End/Sleep",
+"key": "Boosts.Crafted_Lethargic_Repose_B.Crafted_Lethargic_Repose_B"
+},
+{
+"name": "Lethargic Repose: Acc/End",
+"key": "Boosts.Crafted_Lethargic_Repose_C.Crafted_Lethargic_Repose_C"
+},
+{
+"name": "Lethargic Repose: Sleep/Range",
+"key": "Boosts.Crafted_Lethargic_Repose_D.Crafted_Lethargic_Repose_D"
+},
+{
+"name": "Lethargic Repose: Acc/Sleep/Rech",
+"key": "Boosts.Crafted_Lethargic_Repose_E.Crafted_Lethargic_Repose_E"
+},
+{
+"name": "Lethargic Repose: Acc/Sleep",
+"key": "Boosts.Crafted_Lethargic_Repose_F.Crafted_Lethargic_Repose_F"
+}
+]
+},
+{
+"key": "call_of_the_sandman",
+"name": "Call of the Sandman",
+"group": "Sleep",
+"conv": [
+"Rarity: Rare",
+"Category: Sleep"
+],
+"min": 20,
+"max": 50,
+"pieces": [
+{
+"name": "Call of the Sandman: Acc/Rech",
+"key": "Boosts.Crafted_Call_of_the_Sandman_A.Crafted_Call_of_the_Sandman_A"
+},
+{
+"name": "Call of the Sandman: End/Sleep",
+"key": "Boosts.Crafted_Call_of_the_Sandman_B.Crafted_Call_of_the_Sandman_B"
+},
+{
+"name": "Call of the Sandman: Acc/End",
+"key": "Boosts.Crafted_Call_of_the_Sandman_C.Crafted_Call_of_the_Sandman_C"
+},
+{
+"name": "Call of the Sandman: Sleep/Range",
+"key": "Boosts.Crafted_Call_of_the_Sandman_D.Crafted_Call_of_the_Sandman_D"
+},
+{
+"name": "Call of the Sandman: Acc/Sleep/Rech",
+"key": "Boosts.Crafted_Call_of_the_Sandman_E.Crafted_Call_of_the_Sandman_E"
+},
+{
+"name": "Call of the Sandman: Chance for Self Heal",
+"key": "Boosts.Crafted_Call_of_the_Sandman_F.Crafted_Call_of_the_Sandman_F"
+}
+]
+},
+{
+"key": "fortunata_hypnosis",
+"name": "Fortunata Hypnosis",
+"group": "Sleep",
+"conv": [
+"Rarity: Very Rare"
+],
+"min": 50,
+"max": 50,
+"pieces": [
+{
+"name": "Fortunata Hypnosis: Sleep (Superior)",
+"key": "Boosts.Crafted_Fortunata_Hypnosis_A.Crafted_Fortunata_Hypnosis_A"
+},
+{
+"name": "Fortunata Hypnosis: Sleep/Rech (Superior)",
+"key": "Boosts.Crafted_Fortunata_Hypnosis_B.Crafted_Fortunata_Hypnosis_B"
+},
+{
+"name": "Fortunata Hypnosis: Sleep/Rech/Acc (Superior)",
+"key": "Boosts.Crafted_Fortunata_Hypnosis_C.Crafted_Fortunata_Hypnosis_C"
+},
+{
+"name": "Fortunata Hypnosis: Rech/Acc (Superior)",
+"key": "Boosts.Crafted_Fortunata_Hypnosis_D.Crafted_Fortunata_Hypnosis_D"
+},
+{
+"name": "Fortunata Hypnosis: Sleep/End (Superior)",
+"key": "Boosts.Crafted_Fortunata_Hypnosis_E.Crafted_Fortunata_Hypnosis_E"
+},
+{
+"name": "Fortunata Hypnosis: Chance for Placate",
+"key": "Boosts.Crafted_Fortunata_Hypnosis_F.Crafted_Fortunata_Hypnosis_F"
+}
+]
+},
+{
+"key": "stagger",
+"name": "Stagger",
+"group": "Stun",
+"conv": [
+"Rarity: Uncommon",
+"Category: Stun"
+],
+"min": 10,
+"max": 30,
+"pieces": [
+{
+"name": "Stagger: Acc/Rech",
+"key": "Boosts.Crafted_Stagger_A.Crafted_Stagger_A"
+},
+{
+"name": "Stagger: End/Stun",
+"key": "Boosts.Crafted_Stagger_B.Crafted_Stagger_B"
+},
+{
+"name": "Stagger: Acc/End",
+"key": "Boosts.Crafted_Stagger_C.Crafted_Stagger_C"
+},
+{
+"name": "Stagger: Stun/Range",
+"key": "Boosts.Crafted_Stagger_D.Crafted_Stagger_D"
+},
+{
+"name": "Stagger: Acc/Stun/Rech",
+"key": "Boosts.Crafted_Stagger_E.Crafted_Stagger_E"
+}
+]
+},
+{
+"key": "razzle_dazzle",
+"name": "Razzle Dazzle",
+"group": "Stun",
+"conv": [
+"Rarity: Rare",
+"Category: Stun"
+],
+"min": 10,
+"max": 30,
+"pieces": [
+{
+"name": "Razzle Dazzle: Acc/Rech",
+"key": "Boosts.Crafted_Razzle_Dazzle_A.Crafted_Razzle_Dazzle_A"
+},
+{
+"name": "Razzle Dazzle: End/Stun",
+"key": "Boosts.Crafted_Razzle_Dazzle_B.Crafted_Razzle_Dazzle_B"
+},
+{
+"name": "Razzle Dazzle: Acc/End",
+"key": "Boosts.Crafted_Razzle_Dazzle_C.Crafted_Razzle_Dazzle_C"
+},
+{
+"name": "Razzle Dazzle: Stun/Range",
+"key": "Boosts.Crafted_Razzle_Dazzle_D.Crafted_Razzle_Dazzle_D"
+},
+{
+"name": "Razzle Dazzle: Acc/Stun/Rech",
+"key": "Boosts.Crafted_Razzle_Dazzle_E.Crafted_Razzle_Dazzle_E"
+},
+{
+"name": "Razzle Dazzle: Chance for Immob",
+"key": "Boosts.Crafted_Razzle_Dazzle_F.Crafted_Razzle_Dazzle_F"
+}
+]
+},
+{
+"key": "rope_a_dope",
+"name": "Rope A Dope",
+"group": "Stun",
+"conv": [
+"Rarity: Uncommon",
+"Category: Stun"
+],
+"min": 20,
+"max": 50,
+"pieces": [
+{
+"name": "Rope A Dope: Acc/Rech",
+"key": "Boosts.Crafted_Rope_A_Dope_A.Crafted_Rope_A_Dope_A"
+},
+{
+"name": "Rope A Dope: End/Stun",
+"key": "Boosts.Crafted_Rope_A_Dope_B.Crafted_Rope_A_Dope_B"
+},
+{
+"name": "Rope A Dope: Acc/End",
+"key": "Boosts.Crafted_Rope_A_Dope_C.Crafted_Rope_A_Dope_C"
+},
+{
+"name": "Rope A Dope: Stun/Range",
+"key": "Boosts.Crafted_Rope_A_Dope_D.Crafted_Rope_A_Dope_D"
+},
+{
+"name": "Rope A Dope: Acc/Stun/Rech",
+"key": "Boosts.Crafted_Rope_A_Dope_E.Crafted_Rope_A_Dope_E"
+},
+{
+"name": "Rope A Dope: Acc/Stun",
+"key": "Boosts.Crafted_Rope_A_Dope_F.Crafted_Rope_A_Dope_F"
+}
+]
+},
+{
+"key": "stupefy",
+"name": "Stupefy",
+"group": "Stun",
+"conv": [
+"Rarity: Rare",
+"Category: Stun"
+],
+"min": 20,
+"max": 50,
+"pieces": [
+{
+"name": "Stupefy: Acc/Rech",
+"key": "Boosts.Crafted_Stupefy_A.Crafted_Stupefy_A"
+},
+{
+"name": "Stupefy: End/Stun",
+"key": "Boosts.Crafted_Stupefy_B.Crafted_Stupefy_B"
+},
+{
+"name": "Stupefy: Acc/End",
+"key": "Boosts.Crafted_Stupefy_C.Crafted_Stupefy_C"
+},
+{
+"name": "Stupefy: Stun/Range",
+"key": "Boosts.Crafted_Stupefy_D.Crafted_Stupefy_D"
+},
+{
+"name": "Stupefy: Acc/Stun/Rech",
+"key": "Boosts.Crafted_Stupefy_E.Crafted_Stupefy_E"
+},
+{
+"name": "Stupefy: Chance for Knockback",
+"key": "Boosts.Crafted_Stupefy_F.Crafted_Stupefy_F"
+}
+]
+},
+{
+"key": "absolute_amazement",
+"name": "Absolute Amazement",
+"group": "Stun",
+"conv": [
+"Rarity: Very Rare"
+],
+"min": 50,
+"max": 50,
+"pieces": [
+{
+"name": "Absolute Amazement: Stun (Superior)",
+"key": "Boosts.Crafted_Absolute_Amazement_A.Crafted_Absolute_Amazement_A"
+},
+{
+"name": "Absolute Amazement: Stun/Rech (Superior)",
+"key": "Boosts.Crafted_Absolute_Amazement_B.Crafted_Absolute_Amazement_B"
+},
+{
+"name": "Absolute Amazement: Stun/Rech/Acc (Superior)",
+"key": "Boosts.Crafted_Absolute_Amazement_C.Crafted_Absolute_Amazement_C"
+},
+{
+"name": "Absolute Amazement: Rech/Acc (Superior)",
+"key": "Boosts.Crafted_Absolute_Amazement_D.Crafted_Absolute_Amazement_D"
+},
+{
+"name": "Absolute Amazement: Stun/End (Superior)",
+"key": "Boosts.Crafted_Absolute_Amazement_E.Crafted_Absolute_Amazement_E"
+},
+{
+"name": "Absolute Amazement: Chance for -ToHit",
+"key": "Boosts.Crafted_Absolute_Amazement_F.Crafted_Absolute_Amazement_F"
+}
+]
+},
+{
+"key": "annoyance",
+"name": "Annoyance",
+"group": "Threat Duration",
+"conv": [
+"Rarity: Uncommon",
+"Category: Threat"
+],
+"min": 10,
+"max": 20,
+"pieces": [
+{
+"name": "Annoyance: Taunt/Placate",
+"key": "Boosts.Crafted_Annoyance_A.Crafted_Annoyance_A"
+},
+{
+"name": "Annoyance: Taunt/Placate/Rech",
+"key": "Boosts.Crafted_Annoyance_B.Crafted_Annoyance_B"
+},
+{
+"name": "Annoyance: Taunt/Placate/Rech/Range",
+"key": "Boosts.Crafted_Annoyance_C.Crafted_Annoyance_C"
+}
+]
+},
+{
+"key": "triumphant_insult",
+"name": "Triumphant Insult",
+"group": "Threat Duration",
+"conv": [
+"Rarity: Rare",
+"Category: Threat"
+],
+"min": 10,
+"max": 20,
+"pieces": [
+{
+"name": "Triumphant Insult: Taunt/Placate",
+"key": "Boosts.Crafted_Triumphant_Insult_A.Crafted_Triumphant_Insult_A"
+},
+{
+"name": "Triumphant Insult: Taunt/Placate/Rech",
+"key": "Boosts.Crafted_Triumphant_Insult_B.Crafted_Triumphant_Insult_B"
+},
+{
+"name": "Triumphant Insult: Chance for Stun",
+"key": "Boosts.Crafted_Triumphant_Insult_C.Crafted_Triumphant_Insult_C"
+}
+]
+},
+{
+"key": "mocking_beratement",
+"name": "Mocking Beratement",
+"group": "Threat Duration",
+"conv": [
+"Rarity: Uncommon",
+"Category: Threat"
+],
+"min": 21,
+"max": 50,
+"pieces": [
+{
+"name": "Mocking Beratement: Taunt/Placate",
+"key": "Boosts.Crafted_Mocking_Beratement_A.Crafted_Mocking_Beratement_A"
+},
+{
+"name": "Mocking Beratement: Taunt/Placate/Rech",
+"key": "Boosts.Crafted_Mocking_Beratement_B.Crafted_Mocking_Beratement_B"
+},
+{
+"name": "Mocking Beratement: Taunt/Placate/Rech/Range",
+"key": "Boosts.Crafted_Mocking_Beratement_C.Crafted_Mocking_Beratement_C"
+},
+{
+"name": "Mocking Beratement: Rech/Acc",
+"key": "Boosts.Crafted_Mocking_Beratement_D.Crafted_Mocking_Beratement_D"
+},
+{
+"name": "Mocking Beratement: Taunt/Placate/Range",
+"key": "Boosts.Crafted_Mocking_Beratement_E.Crafted_Mocking_Beratement_E"
+},
+{
+"name": "Mocking Beratement: Rech",
+"key": "Boosts.Crafted_Mocking_Beratement_F.Crafted_Mocking_Beratement_F"
+}
+]
+},
+{
+"key": "perfect_zinger",
+"name": "Perfect Zinger",
+"group": "Threat Duration",
+"conv": [
+"Rarity: Rare",
+"Category: Threat"
+],
+"min": 21,
+"max": 50,
+"pieces": [
+{
+"name": "Perfect Zinger: Taunt/Placate",
+"key": "Boosts.Crafted_Perfect_Zinger_A.Crafted_Perfect_Zinger_A"
+},
+{
+"name": "Perfect Zinger: Taunt/Placate/Rech",
+"key": "Boosts.Crafted_Perfect_Zinger_B.Crafted_Perfect_Zinger_B"
+},
+{
+"name": "Perfect Zinger: Taunt/Placate/Rech/Range",
+"key": "Boosts.Crafted_Perfect_Zinger_C.Crafted_Perfect_Zinger_C"
+},
+{
+"name": "Perfect Zinger: Rech/Acc",
+"key": "Boosts.Crafted_Perfect_Zinger_D.Crafted_Perfect_Zinger_D"
+},
+{
+"name": "Perfect Zinger: Taunt/Placate/Range",
+"key": "Boosts.Crafted_Perfect_Zinger_E.Crafted_Perfect_Zinger_E"
+},
+{
+"name": "Perfect Zinger: Chance for Psi Dam",
+"key": "Boosts.Crafted_Perfect_Zinger_F.Crafted_Perfect_Zinger_F"
+}
+]
+},
+{
+"key": "soaring",
+"name": "Soaring",
+"group": "Flight",
+"conv": [
+"Rarity: Uncommon",
+"Category: Flight"
+],
+"min": 15,
+"max": 50,
+"pieces": [
+{
+"name": "Soaring: Fly",
+"key": "Boosts.Crafted_Soaring_A.Crafted_Soaring_A"
+},
+{
+"name": "Soaring: End",
+"key": "Boosts.Crafted_Soaring_B.Crafted_Soaring_B"
+},
+{
+"name": "Soaring: End/Fly",
+"key": "Boosts.Crafted_Soaring_C.Crafted_Soaring_C"
+}
+]
+},
+{
+"key": "freebird",
+"name": "Freebird",
+"group": "Flight",
+"conv": [
+"Rarity: Rare",
+"Category: Flight"
+],
+"min": 15,
+"max": 50,
+"pieces": [
+{
+"name": "Freebird: End",
+"key": "Boosts.Crafted_Freebird_A.Crafted_Freebird_A"
+},
+{
+"name": "Freebird: Fly",
+"key": "Boosts.Crafted_Freebird_B.Crafted_Freebird_B"
+},
+{
+"name": "Freebird: Stealth",
+"key": "Boosts.Crafted_Freebird_C.Crafted_Freebird_C"
+}
+]
+},
+{
+"key": "hypersonic",
+"name": "Hypersonic",
+"group": "Flight",
+"conv": [
+"Rarity: Rare",
+"Category: Flight"
+],
+"min": 15,
+"max": 50,
+"pieces": [
+{
+"name": "Hypersonic: Fly",
+"key": "Boosts.Crafted_Hypersonic_A.Crafted_Hypersonic_A"
+},
+{
+"name": "Hypersonic: Fly/End",
+"key": "Boosts.Crafted_Hypersonic_B.Crafted_Hypersonic_B"
+},
+{
+"name": "Hypersonic: End",
+"key": "Boosts.Crafted_Hypersonic_C.Crafted_Hypersonic_C"
+},
+{
+"name": "Hypersonic: Fly/Fly Protection",
+"key": "Boosts.Crafted_Hypersonic_D.Crafted_Hypersonic_D"
+}
+]
+},
+{
+"key": "launch",
+"name": "Launch",
+"group": "Leaping",
+"conv": [
+"Rarity: Rare",
+"Category: Leaping"
+],
+"min": 15,
+"max": 50,
+"pieces": [
+{
+"name": "Launch: Jump",
+"key": "Boosts.Crafted_Launch_A.Crafted_Launch_A"
+},
+{
+"name": "Launch: Jump/End",
+"key": "Boosts.Crafted_Launch_B.Crafted_Launch_B"
+},
+{
+"name": "Launch: End",
+"key": "Boosts.Crafted_Launch_C.Crafted_Launch_C"
+},
+{
+"name": "Launch: Jump/Jump Height",
+"key": "Boosts.Crafted_Launch_D.Crafted_Launch_D"
+}
+]
+},
+{
+"key": "springfoot",
+"name": "Springfoot",
+"group": "Leaping & Sprints",
+"conv": [
+"Rarity: Uncommon",
+"Category: Leaping"
+],
+"min": 15,
+"max": 50,
+"pieces": [
+{
+"name": "Springfoot: Jump",
+"key": "Boosts.Crafted_Springfoot_A.Crafted_Springfoot_A"
+},
+{
+"name": "Springfoot: End",
+"key": "Boosts.Crafted_Springfoot_B.Crafted_Springfoot_B"
+},
+{
+"name": "Springfoot: End/Jump",
+"key": "Boosts.Crafted_Springfoot_C.Crafted_Springfoot_C"
+}
+]
+},
+{
+"key": "unbounded_leap",
+"name": "Unbounded Leap",
+"group": "Leaping & Sprints",
+"conv": [
+"Rarity: Rare",
+"Category: Leaping"
+],
+"min": 15,
+"max": 50,
+"pieces": [
+{
+"name": "Unbounded Leap: End",
+"key": "Boosts.Crafted_Unbounded_Leap_A.Crafted_Unbounded_Leap_A"
+},
+{
+"name": "Unbounded Leap: Jump",
+"key": "Boosts.Crafted_Unbounded_Leap_B.Crafted_Unbounded_Leap_B"
+},
+{
+"name": "Unbounded Leap: Stealth",
+"key": "Boosts.Crafted_Unbounded_Leap_C.Crafted_Unbounded_Leap_C"
+}
+]
+},
+{
+"key": "thrust",
+"name": "Thrust",
+"group": "Running",
+"conv": [
+"Rarity: Rare",
+"Category: Running"
+],
+"min": 15,
+"max": 50,
+"pieces": [
+{
+"name": "Thrust: Run",
+"key": "Boosts.Crafted_Thrust_A.Crafted_Thrust_A"
+},
+{
+"name": "Thrust: Run/End",
+"key": "Boosts.Crafted_Thrust_B.Crafted_Thrust_B"
+},
+{
+"name": "Thrust: End",
+"key": "Boosts.Crafted_Thrust_C.Crafted_Thrust_C"
+},
+{
+"name": "Thrust: Run/Run Speed",
+"key": "Boosts.Crafted_Thrust_D.Crafted_Thrust_D"
+}
+]
+},
+{
+"key": "quickfoot",
+"name": "Quickfoot",
+"group": "Running & Sprints",
+"conv": [
+"Rarity: Uncommon",
+"Category: Running"
+],
+"min": 15,
+"max": 50,
+"pieces": [
+{
+"name": "Quickfoot: Run",
+"key": "Boosts.Crafted_Quickfoot_A.Crafted_Quickfoot_A"
+},
+{
+"name": "Quickfoot: End",
+"key": "Boosts.Crafted_Quickfoot_B.Crafted_Quickfoot_B"
+},
+{
+"name": "Quickfoot: End/Run",
+"key": "Boosts.Crafted_Quickfoot_C.Crafted_Quickfoot_C"
+}
+]
+},
+{
+"key": "celerity",
+"name": "Celerity",
+"group": "Running & Sprints",
+"conv": [
+"Rarity: Rare",
+"Category: Running"
+],
+"min": 15,
+"max": 50,
+"pieces": [
+{
+"name": "Celerity: End",
+"key": "Boosts.Crafted_Celerity_A.Crafted_Celerity_A"
+},
+{
+"name": "Celerity: Run",
+"key": "Boosts.Crafted_Celerity_B.Crafted_Celerity_B"
+},
+{
+"name": "Celerity: Stealth",
+"key": "Boosts.Crafted_Celerity_C.Crafted_Celerity_C"
+}
+]
+},
+{
+"key": "jaunt",
+"name": "Jaunt",
+"group": "Teleport",
+"conv": [
+"Rarity: Uncommon",
+"Category: Teleport"
+],
+"min": 15,
+"max": 50,
+"pieces": [
+{
+"name": "Jaunt: Range",
+"key": "Boosts.Crafted_Jaunt_A.Crafted_Jaunt_A"
+},
+{
+"name": "Jaunt: End",
+"key": "Boosts.Crafted_Jaunt_B.Crafted_Jaunt_B"
+},
+{
+"name": "Jaunt: End/Range",
+"key": "Boosts.Crafted_Jaunt_C.Crafted_Jaunt_C"
+}
+]
+},
+{
+"key": "time_space_manipulation",
+"name": "Time & Space Manipulation",
+"group": "Teleport",
+"conv": [
+"Rarity: Rare",
+"Category: Teleport"
+],
+"min": 15,
+"max": 50,
+"pieces": [
+{
+"name": "Time & Space Manipulation: End",
+"key": "Boosts.Crafted_Time_Space_Manipulation_A.Crafted_Time_Space_Manipulation_A"
+},
+{
+"name": "Time & Space Manipulation: Range",
+"key": "Boosts.Crafted_Time_Space_Manipulation_B.Crafted_Time_Space_Manipulation_B"
+},
+{
+"name": "Time & Space Manipulation: Stealth",
+"key": "Boosts.Crafted_Time_Space_Manipulation_C.Crafted_Time_Space_Manipulation_C"
+}
+]
+},
+{
+"key": "warp",
+"name": "Warp",
+"group": "Teleport",
+"conv": [
+"Rarity: Rare",
+"Category: Teleport"
+],
+"min": 15,
+"max": 50,
+"pieces": [
+{
+"name": "Warp: Range",
+"key": "Boosts.Crafted_Warp_A.Crafted_Warp_A"
+},
+{
+"name": "Warp: Range/End",
+"key": "Boosts.Crafted_Warp_B.Crafted_Warp_B"
+},
+{
+"name": "Warp: End",
+"key": "Boosts.Crafted_Warp_C.Crafted_Warp_C"
+},
+{
+"name": "Warp: Range/Perception",
+"key": "Boosts.Crafted_Warp_D.Crafted_Warp_D"
+}
+]
+},
+{
+"key": "blessing_of_the_zephyr",
+"name": "Blessing of the Zephyr",
+"group": "Universal Travel",
+"conv": [
+"Rarity: Rare",
+"Category: Universal Travel"
+],
+"min": 10,
+"max": 50,
+"pieces": [
+{
+"name": "Blessing of the Zephyr: Run, Jump, Fly, Range",
+"key": "Boosts.Crafted_Blessing_of_the_Zephyr_A.Crafted_Blessing_of_the_Zephyr_A"
+},
+{
+"name": "Blessing of the Zephyr: Run, Jump, Fly, Range/End",
+"key": "Boosts.Crafted_Blessing_of_the_Zephyr_B.Crafted_Blessing_of_the_Zephyr_B"
+},
+{
+"name": "Blessing of the Zephyr: Mag 4 Knockback Prot",
+"key": "Boosts.Crafted_Blessing_of_the_Zephyr_C.Crafted_Blessing_of_the_Zephyr_C"
+}
+]
+},
+{
+"key": "winter_s_gift",
+"name": "Winter's Gift",
+"group": "Universal Travel",
+"conv": [
+"Rarity: Rare",
+"Category: Universal Travel"
+],
+"min": 10,
+"max": 50,
+"pieces": [
+{
+"name": "Winter's Gift: Run, Jump, Fly, Range",
+"key": "Boosts.Crafted_Winter_s_Gift_A.Crafted_Winter_s_Gift_A"
+},
+{
+"name": "Winter's Gift: Run, Jump, Fly, Range/End",
+"key": "Boosts.Crafted_Winter_s_Gift_B.Crafted_Winter_s_Gift_B"
+},
+{
+"name": "Winter's Gift: 20% Slow Res",
+"key": "Boosts.Crafted_Winter_s_Gift_C.Crafted_Winter_s_Gift_C"
+}
+]
+},
+{
+"key": "shield_breaker",
+"name": "Shield Breaker",
+"group": "Accurate Defense Debuff",
+"conv": [
+"Rarity: Rare",
+"Category: Accurate Defense Debuff"
+],
+"min": 10,
+"max": 30,
+"pieces": [
+{
+"name": "Shield Breaker: Def",
+"key": "Boosts.Crafted_Shield_Breaker_A.Crafted_Shield_Breaker_A"
+},
+{
+"name": "Shield Breaker: Acc/Def",
+"key": "Boosts.Crafted_Shield_Breaker_B.Crafted_Shield_Breaker_B"
+},
+{
+"name": "Shield Breaker: Acc/Rech",
+"key": "Boosts.Crafted_Shield_Breaker_C.Crafted_Shield_Breaker_C"
+},
+{
+"name": "Shield Breaker: Def/End/Rech",
+"key": "Boosts.Crafted_Shield_Breaker_D.Crafted_Shield_Breaker_D"
+},
+{
+"name": "Shield Breaker: Acc/End/Rech",
+"key": "Boosts.Crafted_Shield_Breaker_E.Crafted_Shield_Breaker_E"
+},
+{
+"name": "Shield Breaker: Chance for Lethal Dam",
+"key": "Boosts.Crafted_Shield_Breaker_F.Crafted_Shield_Breaker_F"
+}
+]
+},
+{
+"key": "analyze_weakness",
+"name": "Analyze Weakness",
+"group": "Accurate Defense Debuff",
+"conv": [
+"Rarity: Rare",
+"Category: Accurate Defense Debuff"
+],
+"min": 30,
+"max": 50,
+"pieces": [
+{
+"name": "Analyze Weakness: Def",
+"key": "Boosts.Crafted_Analyze_Weakness_A.Crafted_Analyze_Weakness_A"
+},
+{
+"name": "Analyze Weakness: Acc/Def",
+"key": "Boosts.Crafted_Analyze_Weakness_B.Crafted_Analyze_Weakness_B"
+},
+{
+"name": "Analyze Weakness: Acc/Rech",
+"key": "Boosts.Crafted_Analyze_Weakness_C.Crafted_Analyze_Weakness_C"
+},
+{
+"name": "Analyze Weakness: Def/End/Rech",
+"key": "Boosts.Crafted_Analyze_Weakness_D.Crafted_Analyze_Weakness_D"
+},
+{
+"name": "Analyze Weakness: Acc/End/Rech",
+"key": "Boosts.Crafted_Analyze_Weakness_E.Crafted_Analyze_Weakness_E"
+},
+{
+"name": "Analyze Weakness: Chance for +ToHit",
+"key": "Boosts.Crafted_Analyze_Weakness_F.Crafted_Analyze_Weakness_F"
+}
+]
+},
+{
+"key": "cloud_senses",
+"name": "Cloud Senses",
+"group": "Accurate To Hit Debuff",
+"conv": [
+"Rarity: Rare",
+"Category: Accurate To Hit Debuff"
+],
+"min": 10,
+"max": 30,
+"pieces": [
+{
+"name": "Cloud Senses: ToHit",
+"key": "Boosts.Crafted_Cloud_Senses_A.Crafted_Cloud_Senses_A"
+},
+{
+"name": "Cloud Senses: Acc/ToHit",
+"key": "Boosts.Crafted_Cloud_Senses_B.Crafted_Cloud_Senses_B"
+},
+{
+"name": "Cloud Senses: Acc/Rech",
+"key": "Boosts.Crafted_Cloud_Senses_C.Crafted_Cloud_Senses_C"
+},
+{
+"name": "Cloud Senses: ToHit/End/Rech",
+"key": "Boosts.Crafted_Cloud_Senses_D.Crafted_Cloud_Senses_D"
+},
+{
+"name": "Cloud Senses: Acc/End/Rech",
+"key": "Boosts.Crafted_Cloud_Senses_E.Crafted_Cloud_Senses_E"
+},
+{
+"name": "Cloud Senses: Chance for Neg Energy Dam",
+"key": "Boosts.Crafted_Cloud_Senses_F.Crafted_Cloud_Senses_F"
+}
+]
+},
+{
+"key": "siphon_insight",
+"name": "Siphon Insight",
+"group": "Accurate To Hit Debuff",
+"conv": [
+"Rarity: Rare",
+"Category: Accurate To Hit Debuff"
+],
+"min": 30,
+"max": 50,
+"pieces": [
+{
+"name": "Siphon Insight: ToHit",
+"key": "Boosts.Crafted_Siphon_Insight_A.Crafted_Siphon_Insight_A"
+},
+{
+"name": "Siphon Insight: Acc/ToHit",
+"key": "Boosts.Crafted_Siphon_Insight_B.Crafted_Siphon_Insight_B"
+},
+{
+"name": "Siphon Insight: Acc/Rech",
+"key": "Boosts.Crafted_Siphon_Insight_C.Crafted_Siphon_Insight_C"
+},
+{
+"name": "Siphon Insight: ToHit/End/Rech",
+"key": "Boosts.Crafted_Siphon_Insight_D.Crafted_Siphon_Insight_D"
+},
+{
+"name": "Siphon Insight: Acc/End/Rech",
+"key": "Boosts.Crafted_Siphon_Insight_E.Crafted_Siphon_Insight_E"
+},
+{
+"name": "Siphon Insight: Chance for +ToHit",
+"key": "Boosts.Crafted_Siphon_Insight_F.Crafted_Siphon_Insight_F"
+}
+]
+},
+{
+"key": "exploited_vulnerability",
+"name": "Exploited Vulnerability",
+"group": "Defense Debuff",
+"conv": [
+"Rarity: Uncommon",
+"Category: Defense Debuff"
+],
+"min": 10,
+"max": 20,
+"pieces": [
+{
+"name": "Exploited Vulnerability: Def",
+"key": "Boosts.Crafted_Exploited_Vulnerability_A.Crafted_Exploited_Vulnerability_A"
+},
+{
+"name": "Exploited Vulnerability: Def/Rech",
+"key": "Boosts.Crafted_Exploited_Vulnerability_B.Crafted_Exploited_Vulnerability_B"
+},
+{
+"name": "Exploited Vulnerability: Def/Rech/End",
+"key": "Boosts.Crafted_Exploited_Vulnerability_C.Crafted_Exploited_Vulnerability_C"
+}
+]
+},
+{
+"key": "achilles_heel",
+"name": "Achilles' Heel",
+"group": "Defense Debuff",
+"conv": [
+"Rarity: Rare",
+"Category: Defense Debuff"
+],
+"min": 10,
+"max": 20,
+"pieces": [
+{
+"name": "Achilles' Heel: Def",
+"key": "Boosts.Crafted_Achilles_Heel_A.Crafted_Achilles_Heel_A"
+},
+{
+"name": "Achilles' Heel: Def/Rech",
+"key": "Boosts.Crafted_Achilles_Heel_B.Crafted_Achilles_Heel_B"
+},
+{
+"name": "Achilles' Heel: Chance for -Res",
+"key": "Boosts.Crafted_Achilles_Heel_C.Crafted_Achilles_Heel_C"
+}
+]
+},
+{
+"key": "undermined_defenses",
+"name": "Undermined Defenses",
+"group": "Defense Debuff",
+"conv": [
+"Rarity: Uncommon",
+"Category: Defense Debuff"
+],
+"min": 21,
+"max": 50,
+"pieces": [
+{
+"name": "Undermined Defenses: Def",
+"key": "Boosts.Crafted_Undermined_Defenses_A.Crafted_Undermined_Defenses_A"
+},
+{
+"name": "Undermined Defenses: Def/Rech",
+"key": "Boosts.Crafted_Undermined_Defenses_B.Crafted_Undermined_Defenses_B"
+},
+{
+"name": "Undermined Defenses: Def/Rech/End",
+"key": "Boosts.Crafted_Undermined_Defenses_C.Crafted_Undermined_Defenses_C"
+},
+{
+"name": "Undermined Defenses: Rech/End",
+"key": "Boosts.Crafted_Undermined_Defenses_D.Crafted_Undermined_Defenses_D"
+},
+{
+"name": "Undermined Defenses: Def/End",
+"key": "Boosts.Crafted_Undermined_Defenses_E.Crafted_Undermined_Defenses_E"
+},
+{
+"name": "Undermined Defenses: Rech",
+"key": "Boosts.Crafted_Undermined_Defenses_F.Crafted_Undermined_Defenses_F"
+}
+]
+},
+{
+"key": "touch_of_lady_grey",
+"name": "Touch of Lady Grey",
+"group": "Defense Debuff",
+"conv": [
+"Rarity: Rare",
+"Category: Defense Debuff"
+],
+"min": 21,
+"max": 50,
+"pieces": [
+{
+"name": "Touch of Lady Grey: Def",
+"key": "Boosts.Crafted_Touch_of_Lady_Grey_A.Crafted_Touch_of_Lady_Grey_A"
+},
+{
+"name": "Touch of Lady Grey: Def/Rech",
+"key": "Boosts.Crafted_Touch_of_Lady_Grey_B.Crafted_Touch_of_Lady_Grey_B"
+},
+{
+"name": "Touch of Lady Grey: Def/Rech/End",
+"key": "Boosts.Crafted_Touch_of_Lady_Grey_C.Crafted_Touch_of_Lady_Grey_C"
+},
+{
+"name": "Touch of Lady Grey: Rech/End",
+"key": "Boosts.Crafted_Touch_of_Lady_Grey_D.Crafted_Touch_of_Lady_Grey_D"
+},
+{
+"name": "Touch of Lady Grey: Def/End",
+"key": "Boosts.Crafted_Touch_of_Lady_Grey_E.Crafted_Touch_of_Lady_Grey_E"
+},
+{
+"name": "Touch of Lady Grey: Chance for Neg Energy Dam",
+"key": "Boosts.Crafted_Touch_of_Lady_Grey_F.Crafted_Touch_of_Lady_Grey_F"
+}
+]
+},
+{
+"key": "adrenal_adjustment",
+"name": "Adrenal Adjustment",
+"group": "Endurance Modification",
+"conv": [
+"Rarity: Uncommon",
+"Category: Endurance Modification"
+],
+"min": 10,
+"max": 20,
+"pieces": [
+{
+"name": "Adrenal Adjustment: EndMod",
+"key": "Boosts.Crafted_Adrenal_Adjustment_A.Crafted_Adrenal_Adjustment_A"
+},
+{
+"name": "Adrenal Adjustment: EndMod/Rech",
+"key": "Boosts.Crafted_Adrenal_Adjustment_B.Crafted_Adrenal_Adjustment_B"
+},
+{
+"name": "Adrenal Adjustment: EndMod/Rech/Acc",
+"key": "Boosts.Crafted_Adrenal_Adjustment_C.Crafted_Adrenal_Adjustment_C"
+}
+]
+},
+{
+"key": "energy_manipulator",
+"name": "Energy Manipulator",
+"group": "Endurance Modification",
+"conv": [
+"Rarity: Rare",
+"Category: Endurance Modification"
+],
+"min": 10,
+"max": 20,
+"pieces": [
+{
+"name": "Energy Manipulator: EndMod",
+"key": "Boosts.Crafted_Energy_Manipulator_A.Crafted_Energy_Manipulator_A"
+},
+{
+"name": "Energy Manipulator: EndMod/Rech",
+"key": "Boosts.Crafted_Energy_Manipulator_B.Crafted_Energy_Manipulator_B"
+},
+{
+"name": "Energy Manipulator: Chance for Stun",
+"key": "Boosts.Crafted_Energy_Manipulator_C.Crafted_Energy_Manipulator_C"
+}
+]
+},
+{
+"key": "efficacy_adaptor",
+"name": "Efficacy Adaptor",
+"group": "Endurance Modification",
+"conv": [
+"Rarity: Uncommon",
+"Category: Endurance Modification"
+],
+"min": 21,
+"max": 50,
+"pieces": [
+{
+"name": "Efficacy Adaptor: EndMod",
+"key": "Boosts.Crafted_Efficacy_Adaptor_A.Crafted_Efficacy_Adaptor_A"
+},
+{
+"name": "Efficacy Adaptor: EndMod/Rech",
+"key": "Boosts.Crafted_Efficacy_Adaptor_B.Crafted_Efficacy_Adaptor_B"
+},
+{
+"name": "Efficacy Adaptor: EndMod/Rech/Acc",
+"key": "Boosts.Crafted_Efficacy_Adaptor_C.Crafted_Efficacy_Adaptor_C"
+},
+{
+"name": "Efficacy Adaptor: Rech/Acc",
+"key": "Boosts.Crafted_Efficacy_Adaptor_D.Crafted_Efficacy_Adaptor_D"
+},
+{
+"name": "Efficacy Adaptor: EndMod/Acc",
+"key": "Boosts.Crafted_Efficacy_Adaptor_E.Crafted_Efficacy_Adaptor_E"
+},
+{
+"name": "Efficacy Adaptor: EndMod/End",
+"key": "Boosts.Crafted_Efficacy_Adaptor_F.Crafted_Efficacy_Adaptor_F"
+}
+]
+},
+{
+"key": "preemptive_optimization",
+"name": "Preemptive Optimization",
+"group": "Endurance Modification",
+"conv": [
+"Rarity: Uncommon",
+"Category: Endurance Modification"
+],
+"min": 21,
+"max": 50,
+"pieces": [
+{
+"name": "Preemptive Optimization: Acc/Rech",
+"key": "Boosts.Crafted_Preemptive_Optimization_A.Crafted_Preemptive_Optimization_A"
+},
+{
+"name": "Preemptive Optimization: EndMod/End",
+"key": "Boosts.Crafted_Preemptive_Optimization_B.Crafted_Preemptive_Optimization_B"
+},
+{
+"name": "Preemptive Optimization: EndMod/Rech",
+"key": "Boosts.Crafted_Preemptive_Optimization_C.Crafted_Preemptive_Optimization_C"
+},
+{
+"name": "Preemptive Optimization: EndMod/Acc/End",
+"key": "Boosts.Crafted_Preemptive_Optimization_D.Crafted_Preemptive_Optimization_D"
+},
+{
+"name": "Preemptive Optimization: EndMod/Acc/Rech",
+"key": "Boosts.Crafted_Preemptive_Optimization_E.Crafted_Preemptive_Optimization_E"
+},
+{
+"name": "Preemptive Optimization: EndMod/End/Rech",
+"key": "Boosts.Crafted_Preemptive_Optimization_F.Crafted_Preemptive_Optimization_F"
+}
+]
+},
+{
+"key": "performance_shifter",
+"name": "Performance Shifter",
+"group": "Endurance Modification",
+"conv": [
+"Rarity: Rare",
+"Category: Endurance Modification"
+],
+"min": 21,
+"max": 50,
+"pieces": [
+{
+"name": "Performance Shifter: EndMod",
+"key": "Boosts.Crafted_Performance_Shifter_A.Crafted_Performance_Shifter_A"
+},
+{
+"name": "Performance Shifter: EndMod/Rech",
+"key": "Boosts.Crafted_Performance_Shifter_B.Crafted_Performance_Shifter_B"
+},
+{
+"name": "Performance Shifter: EndMod/Rech/Acc",
+"key": "Boosts.Crafted_Performance_Shifter_C.Crafted_Performance_Shifter_C"
+},
+{
+"name": "Performance Shifter: Rech/Acc",
+"key": "Boosts.Crafted_Performance_Shifter_D.Crafted_Performance_Shifter_D"
+},
+{
+"name": "Performance Shifter: EndMod/Acc",
+"key": "Boosts.Crafted_Performance_Shifter_E.Crafted_Performance_Shifter_E"
+},
+{
+"name": "Performance Shifter: Chance for +End",
+"key": "Boosts.Crafted_Performance_Shifter_F.Crafted_Performance_Shifter_F"
+}
+]
+},
+{
+"key": "power_transfer",
+"name": "Power Transfer",
+"group": "Endurance Modification",
+"conv": [
+"Rarity: Rare",
+"Category: Endurance Modification"
+],
+"min": 21,
+"max": 50,
+"pieces": [
+{
+"name": "Power Transfer: EndMod",
+"key": "Boosts.Crafted_Power_Transfer_A.Crafted_Power_Transfer_A"
+},
+{
+"name": "Power Transfer: Dam/Rech",
+"key": "Boosts.Crafted_Power_Transfer_B.Crafted_Power_Transfer_B"
+},
+{
+"name": "Power Transfer: Dam/EndMod",
+"key": "Boosts.Crafted_Power_Transfer_C.Crafted_Power_Transfer_C"
+},
+{
+"name": "Power Transfer: Acc/Dam/End",
+"key": "Boosts.Crafted_Power_Transfer_D.Crafted_Power_Transfer_D"
+},
+{
+"name": "Power Transfer: Acc/Dam/Rech/End",
+"key": "Boosts.Crafted_Power_Transfer_E.Crafted_Power_Transfer_E"
+},
+{
+"name": "Power Transfer: Chance for Self Heal",
+"key": "Boosts.Crafted_Power_Transfer_F.Crafted_Power_Transfer_F"
+}
+]
+},
+{
+"key": "synapse_s_shock",
+"name": "Synapse's Shock",
+"group": "Endurance Modification",
+"conv": [
+"Rarity: Rare",
+"Category: Endurance Modification"
+],
+"min": 21,
+"max": 50,
+"pieces": [
+{
+"name": "Synapse's Shock: EndMod",
+"key": "Boosts.Crafted_Synapse_s_Shock_A.Crafted_Synapse_s_Shock_A"
+},
+{
+"name": "Synapse's Shock: Dam/Rech",
+"key": "Boosts.Crafted_Synapse_s_Shock_B.Crafted_Synapse_s_Shock_B"
+},
+{
+"name": "Synapse's Shock: EndMod/Rech",
+"key": "Boosts.Crafted_Synapse_s_Shock_C.Crafted_Synapse_s_Shock_C"
+},
+{
+"name": "Synapse's Shock: Acc/Dam/Rech",
+"key": "Boosts.Crafted_Synapse_s_Shock_D.Crafted_Synapse_s_Shock_D"
+},
+{
+"name": "Synapse's Shock: Acc/Dam/End",
+"key": "Boosts.Crafted_Synapse_s_Shock_E.Crafted_Synapse_s_Shock_E"
+},
+{
+"name": "Synapse's Shock: EndMod/15% Run Speed",
+"key": "Boosts.Crafted_Synapse_s_Shock_F.Crafted_Synapse_s_Shock_F"
+}
+]
+},
+{
+"key": "curtail_speed",
+"name": "Curtail Speed",
+"group": "Slow Movement",
+"conv": [
+"Rarity: Uncommon",
+"Category: Slow"
+],
+"min": 10,
+"max": 30,
+"pieces": [
+{
+"name": "Curtail Speed: Acc/Slow",
+"key": "Boosts.Crafted_Curtail_Speed_A.Crafted_Curtail_Speed_A"
+},
+{
+"name": "Curtail Speed: Dam/Slow",
+"key": "Boosts.Crafted_Curtail_Speed_B.Crafted_Curtail_Speed_B"
+},
+{
+"name": "Curtail Speed: Acc/End",
+"key": "Boosts.Crafted_Curtail_Speed_C.Crafted_Curtail_Speed_C"
+},
+{
+"name": "Curtail Speed: Range/Slow",
+"key": "Boosts.Crafted_Curtail_Speed_D.Crafted_Curtail_Speed_D"
+},
+{
+"name": "Curtail Speed: End/Rech/Slow",
+"key": "Boosts.Crafted_Curtail_Speed_E.Crafted_Curtail_Speed_E"
+}
+]
+},
+{
+"key": "impeded_swiftness",
+"name": "Impeded Swiftness",
+"group": "Slow Movement",
+"conv": [
+"Rarity: Rare",
+"Category: Slow"
+],
+"min": 10,
+"max": 30,
+"pieces": [
+{
+"name": "Impeded Swiftness: Acc/Slow",
+"key": "Boosts.Crafted_Impeded_Swiftness_A.Crafted_Impeded_Swiftness_A"
+},
+{
+"name": "Impeded Swiftness: Dam/Slow",
+"key": "Boosts.Crafted_Impeded_Swiftness_B.Crafted_Impeded_Swiftness_B"
+},
+{
+"name": "Impeded Swiftness: Acc/End",
+"key": "Boosts.Crafted_Impeded_Swiftness_C.Crafted_Impeded_Swiftness_C"
+},
+{
+"name": "Impeded Swiftness: Range/Slow",
+"key": "Boosts.Crafted_Impeded_Swiftness_D.Crafted_Impeded_Swiftness_D"
+},
+{
+"name": "Impeded Swiftness: End/Rech/Slow",
+"key": "Boosts.Crafted_Impeded_Swiftness_E.Crafted_Impeded_Swiftness_E"
+},
+{
+"name": "Impeded Swiftness: Chance for Smashing Dam",
+"key": "Boosts.Crafted_Impeded_Swiftness_F.Crafted_Impeded_Swiftness_F"
+}
+]
+},
+{
+"key": "tempered_readiness",
+"name": "Tempered Readiness",
+"group": "Slow Movement",
+"conv": [
+"Rarity: Uncommon",
+"Category: Slow"
+],
+"min": 20,
+"max": 50,
+"pieces": [
+{
+"name": "Tempered Readiness: Acc/Slow",
+"key": "Boosts.Crafted_Tempered_Readiness_A.Crafted_Tempered_Readiness_A"
+},
+{
+"name": "Tempered Readiness: Dam/Slow",
+"key": "Boosts.Crafted_Tempered_Readiness_B.Crafted_Tempered_Readiness_B"
+},
+{
+"name": "Tempered Readiness: Acc/End",
+"key": "Boosts.Crafted_Tempered_Readiness_C.Crafted_Tempered_Readiness_C"
+},
+{
+"name": "Tempered Readiness: Range/Slow",
+"key": "Boosts.Crafted_Tempered_Readiness_D.Crafted_Tempered_Readiness_D"
+},
+{
+"name": "Tempered Readiness: End/Rech/Slow",
+"key": "Boosts.Crafted_Tempered_Readiness_E.Crafted_Tempered_Readiness_E"
+},
+{
+"name": "Tempered Readiness: Acc/Dam/Slow",
+"key": "Boosts.Crafted_Tempered_Readiness_F.Crafted_Tempered_Readiness_F"
+}
+]
+},
+{
+"key": "ice_mistral_s_torment",
+"name": "Ice Mistral's Torment",
+"group": "Slow Movement",
+"conv": [
+"Rarity: Rare",
+"Category: Slow"
+],
+"min": 20,
+"max": 50,
+"pieces": [
+{
+"name": "Ice Mistral's Torment: Slow/End",
+"key": "Boosts.Crafted_Ice_Mistral_s_Torment_A.Crafted_Ice_Mistral_s_Torment_A"
+},
+{
+"name": "Ice Mistral's Torment: Dam/Rech",
+"key": "Boosts.Crafted_Ice_Mistral_s_Torment_B.Crafted_Ice_Mistral_s_Torment_B"
+},
+{
+"name": "Ice Mistral's Torment: Dam/Slow",
+"key": "Boosts.Crafted_Ice_Mistral_s_Torment_C.Crafted_Ice_Mistral_s_Torment_C"
+},
+{
+"name": "Ice Mistral's Torment: Acc/Dam/End",
+"key": "Boosts.Crafted_Ice_Mistral_s_Torment_D.Crafted_Ice_Mistral_s_Torment_D"
+},
+{
+"name": "Ice Mistral's Torment: Acc/Dam/End/Rech",
+"key": "Boosts.Crafted_Ice_Mistral_s_Torment_E.Crafted_Ice_Mistral_s_Torment_E"
+},
+{
+"name": "Ice Mistral's Torment: Chance for Cold Dam",
+"key": "Boosts.Crafted_Ice_Mistral_s_Torment_F.Crafted_Ice_Mistral_s_Torment_F"
+}
+]
+},
+{
+"key": "pacing_of_the_turtle",
+"name": "Pacing of the Turtle",
+"group": "Slow Movement",
+"conv": [
+"Rarity: Rare",
+"Category: Slow"
+],
+"min": 20,
+"max": 50,
+"pieces": [
+{
+"name": "Pacing of the Turtle: Acc/Slow",
+"key": "Boosts.Crafted_Pacing_of_the_Turtle_A.Crafted_Pacing_of_the_Turtle_A"
+},
+{
+"name": "Pacing of the Turtle: Dam/Slow",
+"key": "Boosts.Crafted_Pacing_of_the_Turtle_B.Crafted_Pacing_of_the_Turtle_B"
+},
+{
+"name": "Pacing of the Turtle: Acc/End",
+"key": "Boosts.Crafted_Pacing_of_the_Turtle_C.Crafted_Pacing_of_the_Turtle_C"
+},
+{
+"name": "Pacing of the Turtle: Range/Slow",
+"key": "Boosts.Crafted_Pacing_of_the_Turtle_D.Crafted_Pacing_of_the_Turtle_D"
+},
+{
+"name": "Pacing of the Turtle: End/Rech/Slow",
+"key": "Boosts.Crafted_Pacing_of_the_Turtle_E.Crafted_Pacing_of_the_Turtle_E"
+},
+{
+"name": "Pacing of the Turtle: Chance for -Rech",
+"key": "Boosts.Crafted_Pacing_of_the_Turtle_F.Crafted_Pacing_of_the_Turtle_F"
+}
+]
+},
+{
+"key": "encouraged_accuracy",
+"name": "Encouraged Accuracy",
+"group": "To Hit Buff",
+"conv": [
+"Rarity: Uncommon",
+"Category: To Hit Buff"
+],
+"min": 10,
+"max": 20,
+"pieces": [
+{
+"name": "Encouraged Accuracy: ToHit",
+"key": "Boosts.Crafted_Encouraged_Accuracy_A.Crafted_Encouraged_Accuracy_A"
+},
+{
+"name": "Encouraged Accuracy: ToHit/Rech",
+"key": "Boosts.Crafted_Encouraged_Accuracy_B.Crafted_Encouraged_Accuracy_B"
+},
+{
+"name": "Encouraged Accuracy: ToHit/Rech/End",
+"key": "Boosts.Crafted_Encouraged_Accuracy_C.Crafted_Encouraged_Accuracy_C"
+}
+]
+},
+{
+"key": "rectified_reticle",
+"name": "Rectified Reticle",
+"group": "To Hit Buff",
+"conv": [
+"Rarity: Rare",
+"Category: To Hit Buff"
+],
+"min": 10,
+"max": 20,
+"pieces": [
+{
+"name": "Rectified Reticle: ToHit",
+"key": "Boosts.Crafted_Rectified_Reticle_A.Crafted_Rectified_Reticle_A"
+},
+{
+"name": "Rectified Reticle: ToHit/Rech",
+"key": "Boosts.Crafted_Rectified_Reticle_B.Crafted_Rectified_Reticle_B"
+},
+{
+"name": "Rectified Reticle: Increased Perception",
+"key": "Boosts.Crafted_Rectified_Reticle_C.Crafted_Rectified_Reticle_C"
+}
+]
+},
+{
+"key": "adjusted_targeting",
+"name": "Adjusted Targeting",
+"group": "To Hit Buff",
+"conv": [
+"Rarity: Uncommon",
+"Category: To Hit Buff"
+],
+"min": 21,
+"max": 50,
+"pieces": [
+{
+"name": "Adjusted Targeting: ToHit",
+"key": "Boosts.Crafted_Adjusted_Targeting_A.Crafted_Adjusted_Targeting_A"
+},
+{
+"name": "Adjusted Targeting: ToHit/Rech",
+"key": "Boosts.Crafted_Adjusted_Targeting_B.Crafted_Adjusted_Targeting_B"
+},
+{
+"name": "Adjusted Targeting: ToHit/Rech/End",
+"key": "Boosts.Crafted_Adjusted_Targeting_C.Crafted_Adjusted_Targeting_C"
+},
+{
+"name": "Adjusted Targeting: Rech/End",
+"key": "Boosts.Crafted_Adjusted_Targeting_D.Crafted_Adjusted_Targeting_D"
+},
+{
+"name": "Adjusted Targeting: ToHit/End",
+"key": "Boosts.Crafted_Adjusted_Targeting_E.Crafted_Adjusted_Targeting_E"
+},
+{
+"name": "Adjusted Targeting: Rech",
+"key": "Boosts.Crafted_Adjusted_Targeting_F.Crafted_Adjusted_Targeting_F"
+}
+]
+},
+{
+"key": "gaussian_s_synchronized_fire_control",
+"name": "Gaussian's Synchronized Fire-Control",
+"group": "To Hit Buff",
+"conv": [
+"Rarity: Rare",
+"Category: To Hit Buff"
+],
+"min": 21,
+"max": 50,
+"pieces": [
+{
+"name": "Gaussian's Synchronized Fire-Control: ToHit",
+"key": "Boosts.Crafted_Gaussian_s_Synchronized_Fire_Control_A.Crafted_Gaussian_s_Synchronized_Fire_Control_A"
+},
+{
+"name": "Gaussian's Synchronized Fire-Control: ToHit/Rech",
+"key": "Boosts.Crafted_Gaussian_s_Synchronized_Fire_Control_B.Crafted_Gaussian_s_Synchronized_Fire_Control_B"
+},
+{
+"name": "Gaussian's Synchronized Fire-Control: ToHit/Rech/End",
+"key": "Boosts.Crafted_Gaussian_s_Synchronized_Fire_Control_C.Crafted_Gaussian_s_Synchronized_Fire_Control_C"
+},
+{
+"name": "Gaussian's Synchronized Fire-Control: Rech/End",
+"key": "Boosts.Crafted_Gaussian_s_Synchronized_Fire_Control_D.Crafted_Gaussian_s_Synchronized_Fire_Control_D"
+},
+{
+"name": "Gaussian's Synchronized Fire-Control: ToHit/End",
+"key": "Boosts.Crafted_Gaussian_s_Synchronized_Fire_Control_E.Crafted_Gaussian_s_Synchronized_Fire_Control_E"
+},
+{
+"name": "Gaussian's Synchronized Fire-Control: Chance for Build Up",
+"key": "Boosts.Crafted_Gaussian_s_Synchronized_Fire_Control_F.Crafted_Gaussian_s_Synchronized_Fire_Control_F"
+}
+]
+},
+{
+"key": "discouraging_words",
+"name": "Discouraging Words",
+"group": "To Hit Debuff",
+"conv": [
+"Rarity: Uncommon",
+"Category: To Hit Debuff"
+],
+"min": 10,
+"max": 20,
+"pieces": [
+{
+"name": "Discouraging Words: ToHit",
+"key": "Boosts.Crafted_Discouraging_Words_A.Crafted_Discouraging_Words_A"
+},
+{
+"name": "Discouraging Words: ToHit/Rech",
+"key": "Boosts.Crafted_Discouraging_Words_B.Crafted_Discouraging_Words_B"
+},
+{
+"name": "Discouraging Words: ToHit/Rech/End",
+"key": "Boosts.Crafted_Discouraging_Words_C.Crafted_Discouraging_Words_C"
+}
+]
+},
+{
+"key": "deflated_ego",
+"name": "Deflated Ego",
+"group": "To Hit Debuff",
+"conv": [
+"Rarity: Rare",
+"Category: To Hit Debuff"
+],
+"min": 10,
+"max": 20,
+"pieces": [
+{
+"name": "Deflated Ego: ToHit",
+"key": "Boosts.Crafted_Deflated_Ego_A.Crafted_Deflated_Ego_A"
+},
+{
+"name": "Deflated Ego: ToHit/Rech",
+"key": "Boosts.Crafted_Deflated_Ego_B.Crafted_Deflated_Ego_B"
+},
+{
+"name": "Deflated Ego: Chance for -Recovery",
+"key": "Boosts.Crafted_Deflated_Ego_C.Crafted_Deflated_Ego_C"
+}
+]
+},
+{
+"key": "dampened_spirits",
+"name": "Dampened Spirits",
+"group": "To Hit Debuff",
+"conv": [
+"Rarity: Uncommon",
+"Category: To Hit Debuff"
+],
+"min": 21,
+"max": 50,
+"pieces": [
+{
+"name": "Dampened Spirits: ToHit",
+"key": "Boosts.Crafted_Dampened_Spirits_A.Crafted_Dampened_Spirits_A"
+},
+{
+"name": "Dampened Spirits: ToHit/Rech",
+"key": "Boosts.Crafted_Dampened_Spirits_B.Crafted_Dampened_Spirits_B"
+},
+{
+"name": "Dampened Spirits: ToHit/Rech/End",
+"key": "Boosts.Crafted_Dampened_Spirits_C.Crafted_Dampened_Spirits_C"
+},
+{
+"name": "Dampened Spirits: Rech/End",
+"key": "Boosts.Crafted_Dampened_Spirits_D.Crafted_Dampened_Spirits_D"
+},
+{
+"name": "Dampened Spirits: ToHit/End",
+"key": "Boosts.Crafted_Dampened_Spirits_E.Crafted_Dampened_Spirits_E"
+},
+{
+"name": "Dampened Spirits: Rech",
+"key": "Boosts.Crafted_Dampened_Spirits_F.Crafted_Dampened_Spirits_F"
+}
+]
+},
+{
+"key": "dark_watcher_s_despair",
+"name": "Dark Watcher's Despair",
+"group": "To Hit Debuff",
+"conv": [
+"Rarity: Rare",
+"Category: To Hit Debuff"
+],
+"min": 21,
+"max": 50,
+"pieces": [
+{
+"name": "Dark Watcher's Despair: ToHit",
+"key": "Boosts.Crafted_Dark_Watcher_s_Despair_A.Crafted_Dark_Watcher_s_Despair_A"
+},
+{
+"name": "Dark Watcher's Despair: ToHit/Rech",
+"key": "Boosts.Crafted_Dark_Watcher_s_Despair_B.Crafted_Dark_Watcher_s_Despair_B"
+},
+{
+"name": "Dark Watcher's Despair: ToHit/Rech/End",
+"key": "Boosts.Crafted_Dark_Watcher_s_Despair_C.Crafted_Dark_Watcher_s_Despair_C"
+},
+{
+"name": "Dark Watcher's Despair: Rech/End",
+"key": "Boosts.Crafted_Dark_Watcher_s_Despair_D.Crafted_Dark_Watcher_s_Despair_D"
+},
+{
+"name": "Dark Watcher's Despair: ToHit/End",
+"key": "Boosts.Crafted_Dark_Watcher_s_Despair_E.Crafted_Dark_Watcher_s_Despair_E"
+},
+{
+"name": "Dark Watcher's Despair: Chance for -Rech",
+"key": "Boosts.Crafted_Dark_Watcher_s_Despair_F.Crafted_Dark_Watcher_s_Despair_F"
+}
+]
+}
+]
+}

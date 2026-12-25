@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CohConverter.App/CohConverter.App.csproj" />
+    <Project Path="src/CohConverter.Core/CohConverter.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CohConverter.Tests/CohConverter.Tests.csproj" />
+  </Folder>
+</Solution>
