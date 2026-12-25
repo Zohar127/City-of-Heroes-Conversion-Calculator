@@ -1,0 +1,24 @@
+# Build output
+bin/
+obj/
+publish/
+out/
+*.user
+*.suo
+.vs/
+.idea/
+*.swp
+
+# Game files: this app reads them from the user's own Homecoming install at runtime.
+# Never commit any of them, or anything extracted from them.
+*.pigg
+*.bin
+*.texture
+*.dds
+*.tga
+assets/
+extracted/
+
+# Local settings and caches
+settings.json
+cache/
