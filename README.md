@@ -144,7 +144,7 @@ These steps assume you have never used Visual Studio or Git. They take about 30 
 2. In **Repository location**, paste `https://github.com/Zohar127/City-of-Heroes-Conversion-Calculator`.
 3. In **Path**, pick a folder, such as `C:\Source\City-of-Heroes-Conversion-Calculator`, then press **Clone**.
 4. If Visual Studio says Git isn't installed, accept its offer to install it, then try again.
-5. If Visual Studio asks you to sign in to GitHub, sign in with a GitHub account that can see this repository. While the repository is private, only accounts the owner has invited can clone it.
+5. The repository is public, so you don't need a GitHub account or an invitation to clone it. If Visual Studio offers a GitHub sign-in, you can skip it.
 
 Visual Studio then opens the project. If it shows a folder view instead, double-click `CohConverter.slnx` in **Solution Explorer**. Solution Explorer is the panel on the right; if it's hidden, open it from **View → Solution Explorer**.
 
