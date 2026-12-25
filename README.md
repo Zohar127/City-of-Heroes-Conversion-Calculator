@@ -170,6 +170,8 @@ The ▶ button runs a debug build from inside Visual Studio. To get a single `.e
 
 3. When it finishes, open the new `publish` folder inside the project folder. `EnhancementConverterCalc.exe` is the whole app. It includes the .NET runtime, so the person running it doesn't need to install anything.
 
+Share the `.exe` from the `publish` folder, not one from a `Debug` folder. Release builds leave out debug symbols, so they don't contain the path of the folder you built them in, which often includes your Windows account name. Debug builds do contain it.
+
 ### 5. Get the latest changes later
 
 Open the project in Visual Studio, then choose **Git → Pull**. Run it or publish again to use the new version.
