@@ -1,80 +1,107 @@
+using System.IO.Compression;
+using System.Net;
+using System.Net.Http.Headers;
 using System.Text.Json;
-using System.Text.Json.Serialization;
 
 namespace CohConverter.Core.Data;
 
 /// <summary>
-/// Loads enhancement set definitions (conversion groups, level ranges, pieces) from City of Data,
-/// which publishes the Homecoming server's own data files. Results are cached on disk per data revision.
+/// Loads enhancement set definitions (conversion groups, level ranges, pieces) from City of Data on Homecoming's
+/// CityVault, which publishes the live server's own data files. The Vault offers them as one zip of about 18 MB, so
+/// only the parts the calculator needs are kept on disk, and the zip is downloaded again only when it has changed.
+/// No API token is needed.
 /// </summary>
 public sealed class CityOfDataClient
 {
-    public const string DefaultBaseUrl = "https://cod.uberguy.net/homecoming/";
+    public const string DefaultExportUrl = "https://hcvault.cityofheroes.dev/cod/export.zip?branch=live";
 
     private readonly HttpClient _http;
     private readonly string _cacheDir;
-    private readonly string _baseUrl;
+    private readonly string _exportUrl;
 
-    public CityOfDataClient(HttpClient http, string cacheDir, string? baseUrl = null)
+    public CityOfDataClient(HttpClient http, string cacheDir, string? exportUrl = null)
     {
         _http = http;
         _cacheDir = cacheDir;
-        _baseUrl = (baseUrl ?? DefaultBaseUrl).TrimEnd('/') + "/";
+        _exportUrl = exportUrl ?? DefaultExportUrl;
     }
 
     private string CacheFile => Path.Combine(_cacheDir, "cod_sets.json");
 
+    /// <summary>
+    /// The current set data. Asks the Vault whether its export changed and falls back to the copy on disk when the
+    /// Vault can't be reached or sends something unusable.
+    /// </summary>
     public async Task<GameData> LoadAsync(bool forceRefresh = false, IProgress<string>? progress = null, CancellationToken ct = default)
     {
         Directory.CreateDirectory(_cacheDir);
         var cached = TryReadCache();
-
-        string? revision = null;
-        IndexDto? index = null;
         try
         {
-            progress?.Report("Checking City of Data revision…");
-            index = await GetJsonAsync<IndexDto>("boost_sets/index.json", ct);
-            revision = index?.Revision;
+            return ToGameData(await FetchAsync(forceRefresh ? null : cached, progress, ct));
         }
-        catch (Exception) when (cached is not null)
+        catch (Exception ex) when (cached is { Sets.Count: > 0 } && !ct.IsCancellationRequested)
         {
-            progress?.Report("City of Data unreachable; using cached set data.");
+            progress?.Report($"Couldn't update set data from the Vault ({ex.Message}). Using the saved copy.");
             return ToGameData(cached);
         }
+    }
 
-        if (!forceRefresh && cached is not null && cached.Revision == revision && cached.Format >= CacheFormat)
-            return ToGameData(cached);
+    private async Task<CacheDto> FetchAsync(CacheDto? cached, IProgress<string>? progress, CancellationToken ct)
+    {
+        progress?.Report("Checking the Vault for new set data…");
+        // Older caches came from another site, so they can stand in while offline but never count as current.
+        var current = cached is { Format: >= CacheFormat } ? cached : null;
+        using var req = new HttpRequestMessage(HttpMethod.Get, _exportUrl);
+        if (current?.ETag is { } known && EntityTagHeaderValue.TryParse(known, out var tag))
+            req.Headers.IfNoneMatch.Add(tag);
+        using var resp = await _http.SendAsync(req, HttpCompletionOption.ResponseHeadersRead, ct);
+        if (resp.StatusCode == HttpStatusCode.NotModified && current is not null) return current;
+        resp.EnsureSuccessStatusCode();
 
-        if (index?.SetNames is null || index.SetNames.Count == 0)
-            throw new InvalidOperationException("City of Data returned an empty set index.");
-
-        var sets = new SetDto?[index.SetNames.Count];
-        var done = 0;
-        using var gate = new SemaphoreSlim(6);
-        var tasks = index.SetNames.Select(async (name, i) =>
+        var tmp = CacheFile + "." + Guid.NewGuid().ToString("N") + ".part";
+        try
         {
-            await gate.WaitAsync(ct);
-            try
-            {
-                sets[i] = await GetJsonAsync<SetDto>($"boost_sets/{Uri.EscapeDataString(name)}.json", ct);
-                var n = Interlocked.Increment(ref done);
-                if (n % 20 == 0) progress?.Report($"Downloading set data {n}/{index.SetNames.Count}…");
-            }
-            finally { gate.Release(); }
-        });
-        await Task.WhenAll(tasks);
+            progress?.Report("Downloading set data from the Vault (about 18 MB)…");
+            await using (var fs = File.Create(tmp))
+                await resp.Content.CopyToAsync(fs, ct);
+            progress?.Report("Reading set data…");
+            var fresh = await ReadExportAsync(tmp, ct);
+            fresh.ETag = resp.Headers.ETag?.ToString();
+            await File.WriteAllTextAsync(tmp, JsonSerializer.Serialize(fresh, JsonOpts), ct);
+            File.Move(tmp, CacheFile, overwrite: true);
+            progress?.Report($"Loaded {fresh.Sets.Count} sets from the Vault, version {fresh.Revision}.");
+            return fresh;
+        }
+        finally { if (File.Exists(tmp)) File.Delete(tmp); }
+    }
 
-        var cache = new CacheDto
+    private static async Task<CacheDto> ReadExportAsync(string path, CancellationToken ct)
+    {
+        await using var zip = await ZipFile.OpenReadAsync(path, ct);
+        var entry = zip.GetEntry("city-of-data.json") ?? throw new InvalidDataException("The Vault export has no city-of-data.json.");
+        // The JSON is over 300 MB unpacked. Reading it as a stream keeps only the fields named in the DTOs below.
+        await using var json = await entry.OpenAsync(ct);
+        var export = await JsonSerializer.DeserializeAsync<ExportDto>(json, ExportOpts, ct)
+                     ?? throw new InvalidDataException("The Vault export is empty.");
+
+        if (export.FormatVersion != 1 || export.Source?.Branch != "live")
+            throw new InvalidDataException("The Vault export is in a format this version doesn't know.");
+        if (export.EnhancementSets is not { Count: > 0 } sets || export.Powers is not { Count: > 0 } powers)
+            throw new InvalidDataException("The Vault export has no enhancement sets.");
+
+        var boosts = new Dictionary<string, PowerDto>(StringComparer.OrdinalIgnoreCase);
+        foreach (var p in powers)
+            if (p.FullName is { } name && name.StartsWith("Boosts.", StringComparison.OrdinalIgnoreCase)) boosts[name] = p;
+
+        var revision = export.Source.Ref is { Length: >= 7 } r ? r[..7] : "unknown";
+        return new CacheDto
         {
             Format = CacheFormat,
-            Revision = revision ?? "unknown",
+            Revision = export.GeneratedAt is { } at ? $"{at:yyyy-MM-dd} ({revision})" : revision,
             FetchedUtc = DateTime.UtcNow,
-            Sets = sets.Where(s => s is not null).Select(s => s!).Select(ToCompact).ToList(),
+            Sets = sets.Select(s => ToCompact(s, boosts)).ToList(),
         };
-        await File.WriteAllTextAsync(CacheFile, JsonSerializer.Serialize(cache, JsonOpts), ct);
-        progress?.Report($"Loaded {cache.Sets.Count} sets (revision {cache.Revision}).");
-        return ToGameData(cache);
     }
 
     /// <summary>Load from a JSON file in the cache format (used for tests and offline snapshots).</summary>
@@ -94,33 +121,31 @@ public sealed class CityOfDataClient
         catch { return null; }
     }
 
-    private async Task<T?> GetJsonAsync<T>(string relative, CancellationToken ct)
+    private static CompactSet ToCompact(SetDto d, Dictionary<string, PowerDto> boosts)
     {
-        using var resp = await _http.GetAsync(_baseUrl + relative, ct);
-        resp.EnsureSuccessStatusCode();
-        var bytes = await resp.Content.ReadAsByteArrayAsync(ct);
-        return JsonSerializer.Deserialize<T>(HttpBody.Decode(bytes), JsonOpts);
-    }
-
-    private static CompactSet ToCompact(SetDto d)
-    {
+        if (string.IsNullOrEmpty(d.Name) || d.Members is not { Count: > 0 } || d.ConversionGroups is null)
+            throw new InvalidDataException($"The Vault export has an incomplete enhancement set ({d.Name ?? "no name"}).");
         var pieces = new List<CompactPiece>();
-        for (var i = 0; i < (d.BoostLists?.Count ?? 0); i++)
+        string? icon = null;
+        foreach (var variants in d.Members)
         {
-            var key = d.BoostLists![i].FirstOrDefault() ?? "";
-            var name = d.Computed?.Boosts is { } b && i < b.Count ? b[i].FirstOrDefault() : null;
-            pieces.Add(new CompactPiece { Name = name ?? key, Key = key });
+            // The crafted version is listed first, then the attuned one.
+            var key = variants.FirstOrDefault() ?? "";
+            if (!boosts.TryGetValue(key, out var boost) || string.IsNullOrEmpty(boost.DisplayName))
+                throw new InvalidDataException($"The Vault export has no name for {key}.");
+            icon ??= boost.IconName;
+            pieces.Add(new CompactPiece { Name = boost.DisplayName, Key = key });
         }
         return new CompactSet
         {
-            Key = d.Name ?? "",
-            Name = d.DisplayName ?? d.Name ?? "",
-            Group = d.GroupName ?? "",
-            Conv = d.ConversionGroups ?? new(),
+            Key = d.Name,
+            Name = VaultLabels.SetName(d.Name, pieces.Select(p => p.Name)),
+            Group = VaultLabels.Group(d.Categories ?? new()),
+            Conv = d.ConversionGroups.Select(VaultLabels.ConversionGroup).ToList(),
             Min = d.MinLevel,
             Max = d.MaxLevel,
             Pieces = pieces,
-            Icon = d.Computed?.Icons?.FirstOrDefault(),
+            Icon = icon,
         };
     }
 
@@ -134,36 +159,49 @@ public sealed class CityOfDataClient
         WriteIndented = false,
     };
 
-    private sealed class IndexDto
+    // ---- export file shape (formatVersion 1); its names are camelCase ----
+
+    private static readonly JsonSerializerOptions ExportOpts = new() { PropertyNamingPolicy = JsonNamingPolicy.CamelCase };
+
+    private sealed class ExportDto
     {
-        public string? Revision { get; set; }
-        public List<string>? SetNames { get; set; }
+        public int FormatVersion { get; set; }
+        public DateTime? GeneratedAt { get; set; }
+        public SourceDto? Source { get; set; }
+        public List<SetDto>? EnhancementSets { get; set; }
+        public List<PowerDto>? Powers { get; set; }
+    }
+
+    private sealed class SourceDto
+    {
+        public string? Branch { get; set; }
+        public string? Ref { get; set; }
     }
 
     private sealed class SetDto
     {
         public string? Name { get; set; }
-        public string? DisplayName { get; set; }
-        public string? GroupName { get; set; }
+        public List<string>? Categories { get; set; }
         public List<string>? ConversionGroups { get; set; }
-        public List<List<string>>? BoostLists { get; set; }
+        public List<List<string>>? Members { get; set; }
         public int MinLevel { get; set; }
         public int MaxLevel { get; set; }
-        public ComputedDto? Computed { get; set; }
     }
 
-    private sealed class ComputedDto
+    private sealed class PowerDto
     {
-        public List<List<string>>? Boosts { get; set; }
-        public List<string>? Icons { get; set; }
+        public string? FullName { get; set; }
+        public string? DisplayName { get; set; }
+        public string? IconName { get; set; }
     }
 
-    private const int CacheFormat = 2;
+    private const int CacheFormat = 3;
 
     public sealed class CacheDto
     {
         public int Format { get; set; }
         public string Revision { get; set; } = "";
+        public string? ETag { get; set; }
         public DateTime FetchedUtc { get; set; }
         public List<CompactSet> Sets { get; set; } = new();
     }

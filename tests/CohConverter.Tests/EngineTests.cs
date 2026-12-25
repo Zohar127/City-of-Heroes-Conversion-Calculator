@@ -734,19 +734,6 @@ public class EngineTests
     }
 }
 
-public class HttpBodyTests
-{
-    [Fact]
-    public void GzipBodyIsUnpacked()
-    {
-        var json = System.Text.Encoding.UTF8.GetBytes("{\"revision\":\"x\"}");
-        using var ms = new MemoryStream();
-        using (var gz = new System.IO.Compression.GZipStream(ms, System.IO.Compression.CompressionLevel.Fastest, true)) gz.Write(json);
-        Assert.Equal(json, CohConverter.Core.Data.HttpBody.Decode(ms.ToArray()));
-        Assert.Equal(json, CohConverter.Core.Data.HttpBody.Decode(json));
-    }
-}
-
 public class IconTests
 {
     /// <summary>Runs only when COH_INSTALL points at a Homecoming install (game files are never part of the repo).</summary>

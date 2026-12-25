@@ -83,7 +83,7 @@
                     <TextBlock Text="Enhancement Converter Calculator" FontSize="18" FontWeight="Bold" Foreground="{DynamicResource Accent}" />
                     <TextBlock Text="Homecoming" Classes="muted" VerticalAlignment="Center" />
                 </StackPanel>
-                <TextBlock Grid.Column="1" Text="{Binding DataRevision}" ToolTip.Tip="Version of the set data from City of Data (Homecoming's server files). It refreshes itself when Homecoming updates." Classes="muted" VerticalAlignment="Center" Margin="0,0,12,0" />
+                <TextBlock Grid.Column="1" Text="{Binding DataRevision}" ToolTip.Tip="Date and version of the set data from the Homecoming Vault's City of Data. It refreshes itself when the Vault updates." Classes="muted" VerticalAlignment="Center" Margin="0,0,12,0" />
                 <ComboBox Grid.Column="2" ItemsSource="{Binding Themes}" SelectedIndex="{Binding ThemeIndex}" Margin="0,0,8,0" MinWidth="130"
                           ToolTip.Tip="Colour theme. Pick the side you play; it only changes the colours.">
                     <ComboBox.ItemTemplate>
@@ -938,8 +938,8 @@
                                 <HyperlinkButton Content="CityVault API" Padding="0"
                                                  NavigateUri="https://hcvault.cityofheroes.dev/api/v1/docs" />
                                 <TextBlock TextWrapping="Wrap" Foreground="{DynamicResource Body}" Margin="0,6,0,0"
-                                           Text="Enhancement set data comes from City of Data. Icons and recipes are read from your own Homecoming install." />
-                                <HyperlinkButton Content="City of Data" Padding="0" NavigateUri="https://cod.uberguy.net/" />
+                                           Text="Enhancement set data comes from City of Data on the Homecoming Vault. Icons and recipes are read from your own Homecoming install." />
+                                <HyperlinkButton Content="City of Data" Padding="0" NavigateUri="https://hcvault.cityofheroes.dev/cod" />
                             </StackPanel>
                         </Border>
                         </StackPanel>
@@ -1079,8 +1079,8 @@
                                      NavigateUri="{Binding Settings.AuctionSourceUrl}"
                                      ToolTip.Tip="Prices and sales history come from Homecoming's Vault, with the API token you save in Settings." />
                     <TextBlock Text="· Set data:" Classes="muted" VerticalAlignment="Center" />
-                    <HyperlinkButton Content="City of Data" Padding="4,0" FontSize="12" NavigateUri="https://cod.uberguy.net/"
-                                     ToolTip.Tip="Enhancement sets and level ranges come from City of Data's copy of Homecoming's server data." />
+                    <HyperlinkButton Content="City of Data" Padding="4,0" FontSize="12" NavigateUri="https://hcvault.cityofheroes.dev/cod"
+                                     ToolTip.Tip="Enhancement sets and level ranges come from City of Data on the Homecoming Vault. No token is needed for these." />
                 </StackPanel>
             </Grid>
         </Border>
